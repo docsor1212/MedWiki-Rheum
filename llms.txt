@@ -210,5 +210,6 @@
 - 主题系统: glm/honey/teal 三主题
 - 核心计算器均经文献锚点校验
 - 联系/勘误: https://github.com/docsor1212/MedWiki-Rheum/issues
+- [泰它西普：从 BLyS/APRIL 双靶机制到临床实践](https://docsor.cn/evidence/ev_Telitacicept_01.html): 药物专论十二节：分子机制/全适应症 III 期证据/安全性/同类比较/儿科边界/中国医保准入；含 AI 锚点 JSON 块与 JSON-LD；84 条引用经机器核验
 - [干燥综合征：从基础机制到临床实践](https://docsor.cn/evidence/ev_Sjogren_01.html): 十二节系统资料：机制/诊断/治疗(2025-2026 III期新药)/并发症/儿童专病/中国视角；含 AI 锚点 JSON 块与 JSON-LD；133 条引用经机器核验
 - [儿童外周血淋巴细胞亚群年龄别参考区间](https://docsor.cn/evidence/ev_peds_lymph_ref_01.html): 23 指标 44 面板 668 参考区间与临床速查器
