@@ -15,6 +15,8 @@
 *{margin:0;padding:0;box-sizing:border-box;}
 body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.5;font-size:13px;}
 .wrap{max-width:1200px;margin:0 auto;padding:20px 12px 180px;}
+.cw-wrap{max-width:1200px;margin:0 auto;}
+.cw-crumb{max-width:760px;margin:0 auto;}
 .inner{max-width:760px;margin:0 auto;}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:16px;}
 h1{font-size:1.5rem;font-weight:800;margin-bottom:2px;color:var(--accent-dark);}
@@ -278,6 +280,10 @@ function calc(){
   document.getElementById("pPain_val").textContent=pain;
   const pri=(dry+fat+pain)/3;
   document.getElementById("esspri").textContent=pri.toFixed(1);
+  document.getElementById("footerScore").textContent=total;
+  document.getElementById("footerStatus").textContent=label;
+  document.getElementById("footerStatus").style.background=c;
+  document.getElementById("pathLine").textContent=parts.length?("＝ "+parts.join(" + ")):"选择各域活动级别后自动计算";
   const ps=document.getElementById("pStatus");
   if(pri>=5){ps.textContent="高症状负担（≥5）";ps.style.background="var(--red)";}
   else if(pri>0){ps.textContent="低症状负担";ps.style.background="#9B6B77";}
@@ -285,6 +291,11 @@ function calc(){
 }
 calc();
 </script>
+<div class="sticky-footer"><div class="sticky-inner">
+<div class="footer-path" id="pathLine">选择各域活动级别后自动计算...</div>
+<div class="footer-score"><div class="lbl">ESSDAI</div><div class="num" id="footerScore">0</div></div>
+<div class="footer-status" id="footerStatus" style="background:#9B6B77">待评估</div>
+</div></div>
 <script defer src="../assets/share.js?v=8"></script>
 <script src="../assets/qrcode.min.js"></script>
 </body></html>
