@@ -1,0 +1,2274 @@
+<svg aria-label="图7 脉冲振荡检查常用指标及在不同疾病中的表现" class="fx-m" data-n="181.8" role="img" version="1.1" viewbox="19.200 20.640 515.280 272.640" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:rdf xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<cc:work>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+<dc:date>2026-12-22T16:48:31.559680</dc:date>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:agent>
+<dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+</cc:agent>
+</dc:creator>
+</cc:work>
+</rdf:rdf>
+</metadata>
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="fig8_ios_patterns-m-figure_1">
+<g id="fig8_ios_patterns-m-patch_1">
+<path d="M 0 313.92 
+L 553.68 313.92 
+L 553.68 0 
+L 0 0 
+z
+" style="fill: none"></path>
+</g>
+<g id="fig8_ios_patterns-m-axes_1">
+<g id="fig8_ios_patterns-m-patch_2">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 292.32 
+L 151.704 292.32 
+L 151.704 259.2 
+L 20.16 259.2 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_3">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 292.32 
+L 274.176 292.32 
+L 274.176 259.2 
+L 154.152 259.2 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_4">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 292.32 
+L 396.72 292.32 
+L 396.72 259.2 
+L 276.696 259.2 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_5">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 292.32 
+L 533.52 292.32 
+L 533.52 259.2 
+L 399.24 259.2 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_6">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 259.2 
+L 151.704 259.2 
+L 151.704 226.08 
+L 20.16 226.08 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_7">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 259.2 
+L 274.176 259.2 
+L 274.176 226.08 
+L 154.152 226.08 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_8">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 259.2 
+L 396.72 259.2 
+L 396.72 226.08 
+L 276.696 226.08 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_9">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 259.2 
+L 533.52 259.2 
+L 533.52 226.08 
+L 399.24 226.08 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_10">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 226.08 
+L 151.704 226.08 
+L 151.704 192.96 
+L 20.16 192.96 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_11">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 226.08 
+L 274.176 226.08 
+L 274.176 192.96 
+L 154.152 192.96 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_12">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 226.08 
+L 396.72 226.08 
+L 396.72 192.96 
+L 276.696 192.96 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_13">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 226.08 
+L 533.52 226.08 
+L 533.52 192.96 
+L 399.24 192.96 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_14">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 192.96 
+L 151.704 192.96 
+L 151.704 159.84 
+L 20.16 159.84 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_15">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 192.96 
+L 274.176 192.96 
+L 274.176 159.84 
+L 154.152 159.84 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_16">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 192.96 
+L 396.72 192.96 
+L 396.72 159.84 
+L 276.696 159.84 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_17">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 192.96 
+L 533.52 192.96 
+L 533.52 159.84 
+L 399.24 159.84 
+z
+" style="fill: #ece0cb; stroke: #b8af9e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_18">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 159.84 
+L 151.704 159.84 
+L 151.704 126.72 
+L 20.16 126.72 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_19">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 159.84 
+L 274.176 159.84 
+L 274.176 126.72 
+L 154.152 126.72 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_20">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 159.84 
+L 396.72 159.84 
+L 396.72 126.72 
+L 276.696 126.72 
+z
+" style="fill: #ece0cb; stroke: #b8af9e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_21">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 159.84 
+L 533.52 159.84 
+L 533.52 126.72 
+L 399.24 126.72 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_22">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 126.72 
+L 151.704 126.72 
+L 151.704 93.6 
+L 20.16 93.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_23">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 126.72 
+L 274.176 126.72 
+L 274.176 93.6 
+L 154.152 93.6 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_24">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 126.72 
+L 396.72 126.72 
+L 396.72 93.6 
+L 276.696 93.6 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_25">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 126.72 
+L 533.52 126.72 
+L 533.52 93.6 
+L 399.24 93.6 
+z
+" style="fill: #ece0cb; stroke: #b8af9e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_26">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 93.6 
+L 151.704 93.6 
+L 151.704 60.48 
+L 20.16 60.48 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_27">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 93.6 
+L 274.176 93.6 
+L 274.176 60.48 
+L 154.152 60.48 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_28">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 93.6 
+L 396.72 93.6 
+L 396.72 60.48 
+L 276.696 60.48 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_29">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 93.6 
+L 533.52 93.6 
+L 533.52 60.48 
+L 399.24 60.48 
+z
+" style="fill: #ece0cb; stroke: #b8af9e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_30">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 20.16 53.28 
+L 151.704 53.28 
+L 151.704 21.6 
+L 20.16 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_31">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 154.152 53.28 
+L 274.176 53.28 
+L 274.176 21.6 
+L 154.152 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_32">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 276.696 53.28 
+L 396.72 53.28 
+L 396.72 21.6 
+L 276.696 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-patch_33">
+<path clip-path="url(#fig8_ios_patterns-m-p3f8da11ecf)" d="M 399.24 53.28 
+L 533.52 53.28 
+L 533.52 21.6 
+L 399.24 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig8_ios_patterns-m-text_1">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.683328 275.76) scale(0.11 -0.11)">
+<defs>
+<path id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-1" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_2">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.915328 275.76) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_3">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.459328 275.76) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_4">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.131328 275.76) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_5">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.683328 242.64) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_6">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.915328 242.64) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_7">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.459328 242.64) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_8">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.131328 242.64) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_9">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.683328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_10">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.915328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_11">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.459328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_12">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.131328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_13">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.683328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_14">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.915328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_15">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.459328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_16">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.131328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_17">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.683328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_18">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.915328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_19">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.459328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_20">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.131328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_21">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.683328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_22">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.915328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_23">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.459328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_24">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.131328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_25">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.683328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_26">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.915328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_27">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.459328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_28">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.131328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_29">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(84.740086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_30">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(212.972086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_31">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(335.516086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_32">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(465.188086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_33">
+<!-- AX -->
+<g style="fill: #1e1918" transform="translate(78.944516 279.94) scale(0.11 -0.11)">
+<defs>
+<path d="M -26 0 
+L 934 0 
+L 1267 1216 
+L 2797 1216 
+L 3130 0 
+L 4128 0 
+L 2611 4742 
+L 1491 4742 
+L -26 0 
+z
+M 1472 1952 
+L 1613 2470 
+C 1754 2963 1888 3501 2016 4019 
+L 2042 4019 
+C 2182 3514 2310 2963 2458 2470 
+L 2598 1952 
+L 1472 1952 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-22" transform="scale(0.015625)"></path>
+<path d="M 96 0 
+L 1094 0 
+L 1600 1050 
+C 1715 1293 1824 1542 1946 1830 
+L 1971 1830 
+C 2106 1542 2227 1293 2342 1050 
+L 2874 0 
+L 3923 0 
+L 2592 2400 
+L 3840 4742 
+L 2842 4742 
+L 2394 3757 
+C 2291 3539 2189 3309 2074 3014 
+L 2048 3014 
+C 1907 3309 1811 3539 1696 3757 
+L 1222 4742 
+L 166 4742 
+L 1421 2438 
+L 96 0 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-39" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-22"></use>
+<use transform="translate(63.6875 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-39"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_34">
+<!-- 正常 -->
+<g style="fill: #416c42" transform="translate(203.2 279.94) scale(0.11 -0.11)">
+<defs>
+<path d="M 1075 3277 
+L 1075 416 
+L 282 416 
+L 282 -333 
+L 6131 -333 
+L 6131 416 
+L 3802 416 
+L 3802 2112 
+L 5626 2112 
+L 5626 2861 
+L 3802 2861 
+L 3802 4275 
+L 5952 4275 
+L 5952 5024 
+L 499 5024 
+L 499 4275 
+L 2989 4275 
+L 2989 416 
+L 1875 416 
+L 1875 3277 
+L 1075 3277 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c" transform="scale(0.015625)"></path>
+<path d="M 2227 3053 
+L 4141 3053 
+L 4141 2650 
+L 2227 2650 
+L 2227 3053 
+z
+M 877 1728 
+L 877 -288 
+L 1658 -288 
+L 1658 1043 
+L 2874 1043 
+L 2874 -576 
+L 3667 -576 
+L 3667 1043 
+L 4819 1043 
+L 4819 422 
+C 4819 346 4794 326 4691 326 
+C 4602 326 4262 326 3974 339 
+C 4077 141 4186 -154 4224 -358 
+C 4678 -358 5024 -358 5286 -250 
+C 5542 -134 5613 58 5613 410 
+L 5613 1728 
+L 3667 1728 
+L 3667 2112 
+L 4922 2112 
+L 4922 3590 
+L 1491 3590 
+L 1491 2112 
+L 2874 2112 
+L 2874 1728 
+L 877 1728 
+z
+M 4704 5389 
+C 4602 5184 4403 4883 4243 4685 
+L 4589 4563 
+L 3590 4563 
+L 3590 5440 
+L 2797 5440 
+L 2797 4563 
+L 1792 4563 
+L 2125 4710 
+C 2035 4909 1850 5197 1664 5402 
+L 960 5126 
+C 1088 4960 1222 4742 1318 4563 
+L 454 4563 
+L 454 3014 
+L 1190 3014 
+L 1190 3898 
+L 5210 3898 
+L 5210 3014 
+L 5978 3014 
+L 5978 4563 
+L 5005 4563 
+C 5165 4723 5350 4928 5536 5146 
+L 4704 5389 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_35">
+<!-- 增大 -->
+<g style="fill: #b9121f" transform="translate(325.744 279.94) scale(0.11 -0.11)">
+<defs>
+<path d="M 3021 3770 
+C 3187 3488 3341 3110 3379 2861 
+L 3802 3027 
+C 3757 3270 3590 3635 3418 3910 
+L 3021 3770 
+z
+M 179 966 
+L 422 205 
+C 966 422 1638 691 2259 954 
+L 2118 1632 
+L 1581 1440 
+L 1581 3206 
+L 2150 3206 
+L 2150 3910 
+L 1581 3910 
+L 1581 5350 
+L 877 5350 
+L 877 3910 
+L 288 3910 
+L 288 3206 
+L 877 3206 
+L 877 1190 
+C 614 1101 378 1024 179 966 
+z
+M 2362 4512 
+L 2362 2285 
+L 5926 2285 
+L 5926 4512 
+L 5184 4512 
+L 5683 5210 
+L 4883 5453 
+C 4774 5171 4576 4781 4410 4512 
+L 3418 4512 
+L 3846 4710 
+C 3750 4922 3565 5229 3386 5446 
+L 2733 5184 
+C 2880 4979 3027 4717 3123 4512 
+L 2362 4512 
+z
+M 2970 4013 
+L 3840 4013 
+L 3840 2790 
+L 2970 2790 
+L 2970 4013 
+z
+M 4403 4013 
+L 5280 4013 
+L 5280 2790 
+L 4403 2790 
+L 4403 4013 
+z
+M 3360 589 
+L 4928 589 
+L 4928 294 
+L 3360 294 
+L 3360 589 
+z
+M 3360 1114 
+L 3360 1459 
+L 4928 1459 
+L 4928 1114 
+L 3360 1114 
+z
+M 2669 2016 
+L 2669 -570 
+L 3360 -570 
+L 3360 -262 
+L 4928 -262 
+L 4928 -570 
+L 5658 -570 
+L 5658 2016 
+L 2669 2016 
+z
+M 4813 3898 
+C 4730 3635 4563 3251 4429 3014 
+L 4787 2867 
+C 4934 3091 5107 3437 5280 3738 
+L 4813 3898 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d" transform="scale(0.015625)"></path>
+<path d="M 2765 5434 
+C 2758 4909 2765 4314 2701 3712 
+L 358 3712 
+L 358 2918 
+L 2573 2918 
+C 2317 1811 1709 755 237 96 
+C 461 -70 691 -346 813 -550 
+C 2176 102 2867 1101 3219 2176 
+C 3718 928 4461 -13 5626 -550 
+C 5747 -333 6003 6 6195 173 
+C 4992 659 4218 1670 3789 2918 
+L 6054 2918 
+L 6054 3712 
+L 3526 3712 
+C 3590 4314 3597 4902 3603 5434 
+L 2765 5434 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-36fb" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-36fb"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_36">
+<!-- 增大 -->
+<g style="fill: #b9121f" transform="translate(455.344 279.94) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-36fb"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_37">
+<!-- Fres -->
+<g style="fill: #1e1918" transform="translate(74.555687 246.82) scale(0.11 -0.11)">
+<defs>
+<path d="M 582 0 
+L 1530 0 
+L 1530 1920 
+L 3213 1920 
+L 3213 2714 
+L 1530 2714 
+L 1530 3949 
+L 3501 3949 
+L 3501 4742 
+L 582 4742 
+L 582 0 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-27" transform="scale(0.015625)"></path>
+<path d="M 506 0 
+L 1446 0 
+L 1446 2138 
+C 1651 2656 1984 2842 2259 2842 
+C 2413 2842 2515 2822 2643 2784 
+L 2797 3597 
+C 2694 3642 2579 3674 2381 3674 
+C 2010 3674 1626 3418 1363 2950 
+L 1344 2950 
+L 1274 3584 
+L 506 3584 
+L 506 0 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-53" transform="scale(0.015625)"></path>
+<path d="M 2067 -90 
+C 2509 -90 2963 64 3315 307 
+L 2995 883 
+C 2733 723 2483 640 2195 640 
+C 1658 640 1274 941 1197 1523 
+L 3405 1523 
+C 3430 1613 3450 1786 3450 1958 
+C 3450 2957 2938 3674 1952 3674 
+C 1101 3674 282 2950 282 1792 
+C 282 608 1062 -90 2067 -90 
+z
+M 1178 2157 
+C 1254 2675 1587 2944 1965 2944 
+C 2432 2944 2643 2637 2643 2157 
+L 1178 2157 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-46" transform="scale(0.015625)"></path>
+<path d="M 1530 -90 
+C 2458 -90 2957 410 2957 1043 
+C 2957 1702 2432 1946 1958 2125 
+C 1574 2266 1248 2362 1248 2624 
+C 1248 2829 1402 2970 1728 2970 
+C 1990 2970 2240 2842 2496 2662 
+L 2918 3232 
+C 2624 3462 2221 3674 1702 3674 
+C 883 3674 365 3219 365 2579 
+C 365 1978 870 1702 1325 1530 
+C 1702 1382 2074 1261 2074 992 
+C 2074 768 1914 614 1555 614 
+C 1216 614 915 762 595 1005 
+L 166 410 
+C 525 115 1050 -90 1530 -90 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-54" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-27"></use>
+<use transform="translate(56.203125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-53"></use>
+<use transform="translate(98.59375 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-46"></use>
+<use transform="translate(156.6875 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-54"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_38">
+<!-- 正常 -->
+<g style="fill: #416c42" transform="translate(203.2 246.82) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_39">
+<!-- 增大 -->
+<g style="fill: #b9121f" transform="translate(325.744 246.82) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-36fb"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_40">
+<!-- 增大 -->
+<g style="fill: #b9121f" transform="translate(455.344 246.82) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-36fb"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_41">
+<!-- X5 -->
+<g style="fill: #1e1918" transform="translate(79.202328 213.7) scale(0.11 -0.11)">
+<defs>
+<path d="M 1773 -90 
+C 2637 -90 3424 518 3424 1574 
+C 3424 2605 2765 3072 1965 3072 
+C 1747 3072 1581 3034 1395 2944 
+L 1485 3949 
+L 3206 3949 
+L 3206 4742 
+L 672 4742 
+L 544 2438 
+L 973 2163 
+C 1254 2342 1408 2406 1683 2406 
+C 2157 2406 2483 2099 2483 1549 
+C 2483 992 2138 678 1645 678 
+C 1210 678 870 896 602 1158 
+L 166 557 
+C 525 205 1018 -90 1773 -90 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-16" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-39"></use>
+<use transform="translate(62.703125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-16"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_42">
+<!-- 正常 -->
+<g style="fill: #416c42" transform="translate(203.2 213.7) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_43">
+<!-- 负值增大 -->
+<g style="fill: #b9121f" transform="translate(314.744 213.7) scale(0.11 -0.11)">
+<defs>
+<path d="M 3296 467 
+C 4102 134 4941 -294 5440 -582 
+L 6035 -58 
+C 5491 224 4576 640 3770 960 
+L 3296 467 
+z
+M 2874 2515 
+C 2778 1094 2618 390 256 83 
+C 390 -83 563 -378 621 -563 
+C 3232 -154 3552 794 3674 2515 
+L 2874 2515 
+z
+M 2208 4198 
+L 3654 4198 
+C 3539 3994 3398 3782 3251 3590 
+L 1715 3590 
+C 1894 3789 2054 3994 2208 4198 
+z
+M 2048 5434 
+C 1722 4717 1101 3878 205 3258 
+C 390 3142 653 2893 781 2720 
+C 909 2816 1030 2918 1146 3021 
+L 1146 774 
+L 1920 774 
+L 1920 2925 
+L 4621 2925 
+L 4621 774 
+L 5427 774 
+L 5427 3590 
+L 4134 3590 
+C 4358 3898 4570 4224 4710 4506 
+L 4179 4845 
+L 4058 4813 
+L 2611 4813 
+C 2707 4973 2797 5126 2880 5286 
+L 2048 5434 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-9846" transform="scale(0.015625)"></path>
+<path d="M 3744 5427 
+C 3731 5248 3718 5056 3693 4851 
+L 2144 4851 
+L 2144 4198 
+L 3603 4198 
+L 3526 3757 
+L 2419 3757 
+L 2419 192 
+L 1862 192 
+L 1862 -454 
+L 6195 -454 
+L 6195 192 
+L 5702 192 
+L 5702 3757 
+L 4224 3757 
+L 4333 4198 
+L 6048 4198 
+L 6048 4851 
+L 4461 4851 
+L 4557 5402 
+L 3744 5427 
+z
+M 3091 192 
+L 3091 557 
+L 4998 557 
+L 4998 192 
+L 3091 192 
+z
+M 3091 2317 
+L 4998 2317 
+L 4998 1958 
+L 3091 1958 
+L 3091 2317 
+z
+M 3091 2842 
+L 3091 3194 
+L 4998 3194 
+L 4998 2842 
+L 3091 2842 
+z
+M 3091 1440 
+L 4998 1440 
+L 4998 1082 
+L 3091 1082 
+L 3091 1440 
+z
+M 1510 5421 
+C 1203 4506 678 3597 128 3014 
+C 256 2822 461 2400 531 2214 
+C 653 2349 768 2496 883 2650 
+L 883 -570 
+L 1594 -570 
+L 1594 3789 
+C 1837 4243 2048 4723 2221 5190 
+L 1510 5421 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-286c" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-9846"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-286c"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-36fb"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_44">
+<!-- 负值增大 -->
+<g style="fill: #b9121f" transform="translate(444.344 213.7) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-9846"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-286c"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-36fb"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_45">
+<!-- R5－R20 -->
+<g style="fill: #1e1918" transform="translate(63.158656 180.58) scale(0.11 -0.11)">
+<defs>
+<path d="M 1530 2541 
+L 1530 3987 
+L 2144 3987 
+C 2752 3987 3085 3814 3085 3302 
+C 3085 2797 2752 2541 2144 2541 
+L 1530 2541 
+z
+M 3162 0 
+L 4218 0 
+L 3110 1939 
+C 3654 2150 4013 2592 4013 3302 
+C 4013 4390 3226 4742 2227 4742 
+L 582 4742 
+L 582 0 
+L 1530 0 
+L 1530 1792 
+L 2189 1792 
+L 3162 0 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-33" transform="scale(0.015625)"></path>
+<path d="M 5472 2752 
+L 928 2752 
+L 928 2099 
+L 5472 2099 
+L 5472 2752 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-e6b3" transform="scale(0.015625)"></path>
+<path d="M 275 0 
+L 3450 0 
+L 3450 794 
+L 2426 794 
+C 2202 794 1888 768 1645 736 
+C 2509 1587 3226 2509 3226 3366 
+C 3226 4250 2630 4826 1734 4826 
+C 1088 4826 666 4576 224 4102 
+L 749 3597 
+C 986 3859 1267 4083 1613 4083 
+C 2067 4083 2323 3789 2323 3322 
+C 2323 2586 1568 1696 275 544 
+L 275 0 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-13" transform="scale(0.015625)"></path>
+<path d="M 1888 -90 
+C 2854 -90 3494 755 3494 2394 
+C 3494 4019 2854 4826 1888 4826 
+C 922 4826 282 4026 282 2394 
+C 282 755 922 -90 1888 -90 
+z
+M 1888 646 
+C 1478 646 1171 1056 1171 2394 
+C 1171 3712 1478 4102 1888 4102 
+C 2298 4102 2598 3712 2598 2394 
+C 2598 1056 2298 646 1888 646 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-11" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(68.203125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-16"></use>
+<use transform="translate(127.203125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-e6b3"></use>
+<use transform="translate(227.203125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(295.40625 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-13"></use>
+<use transform="translate(354.40625 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-11"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_46">
+<!-- 正常 -->
+<g style="fill: #416c42" transform="translate(203.2 180.58) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_47">
+<!-- 增高 -->
+<g style="fill: #b9121f" transform="translate(325.744 180.58) scale(0.11 -0.11)">
+<defs>
+<path d="M 1971 3437 
+L 4461 3437 
+L 4461 3085 
+L 1971 3085 
+L 1971 3437 
+z
+M 1203 3949 
+L 1203 2573 
+L 5267 2573 
+L 5267 3949 
+L 1203 3949 
+z
+M 2669 5293 
+L 2822 4838 
+L 352 4838 
+L 352 4192 
+L 6029 4192 
+L 6029 4838 
+L 3718 4838 
+L 3462 5485 
+L 2669 5293 
+z
+M 1760 1453 
+L 1760 -243 
+L 2470 -243 
+L 2470 19 
+L 4307 19 
+C 4397 -134 4493 -358 4525 -525 
+C 4979 -525 5318 -525 5555 -442 
+C 5798 -346 5882 -205 5882 128 
+L 5882 2317 
+L 525 2317 
+L 525 -570 
+L 1274 -570 
+L 1274 1690 
+L 5107 1690 
+L 5107 134 
+C 5107 51 5069 26 4979 26 
+L 4557 26 
+L 4557 1453 
+L 1760 1453 
+z
+M 2470 922 
+L 3885 922 
+L 3885 550 
+L 2470 550 
+L 2470 922 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_48">
+<!-- 正常或轻度增高 -->
+<g style="fill: #7c601e" transform="translate(427.844 180.58) scale(0.11 -0.11)">
+<defs>
+<path d="M 1350 2688 
+L 2304 2688 
+L 2304 1952 
+L 1350 1952 
+L 1350 2688 
+z
+M 646 3334 
+L 646 1306 
+L 3053 1306 
+L 3053 3334 
+L 646 3334 
+z
+M 314 563 
+L 461 -224 
+C 1222 -64 2246 160 3194 371 
+C 3014 224 2816 90 2611 -32 
+C 2784 -166 3098 -467 3219 -621 
+C 3584 -378 3917 -83 4224 250 
+C 4486 -269 4826 -582 5235 -582 
+C 5837 -582 6099 -294 6221 909 
+C 6003 992 5722 1184 5555 1363 
+C 5517 557 5446 224 5312 224 
+C 5133 224 4954 499 4787 954 
+C 5248 1613 5613 2387 5882 3245 
+L 5107 3424 
+C 4954 2906 4755 2419 4512 1971 
+C 4403 2496 4320 3098 4262 3738 
+L 6074 3738 
+L 6074 4493 
+L 5594 4493 
+L 5926 4845 
+C 5709 5050 5280 5299 4941 5453 
+L 4480 4979 
+C 4736 4851 5037 4666 5254 4493 
+L 4218 4493 
+C 4205 4800 4198 5114 4205 5421 
+L 3379 5421 
+C 3379 5114 3392 4806 3405 4493 
+L 346 4493 
+L 346 3738 
+L 3456 3738 
+C 3533 2758 3680 1824 3904 1075 
+C 3706 832 3488 614 3251 416 
+L 3181 1114 
+C 2157 902 1043 685 314 563 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-485d" transform="scale(0.015625)"></path>
+<path d="M 467 1984 
+C 518 2042 762 2080 966 2080 
+L 1466 2080 
+L 1466 1363 
+C 979 1293 531 1229 179 1184 
+L 333 448 
+L 1466 653 
+L 1466 -538 
+L 2170 -538 
+L 2170 781 
+L 2739 883 
+L 2701 1549 
+L 2170 1466 
+L 2170 2080 
+L 2675 2080 
+L 2675 2771 
+L 2170 2771 
+L 2170 3693 
+L 1466 3693 
+L 1466 2771 
+L 1101 2771 
+C 1254 3149 1408 3578 1542 4026 
+L 2733 4026 
+L 2733 4742 
+L 1741 4742 
+C 1786 4928 1824 5120 1862 5306 
+L 1133 5440 
+C 1101 5210 1062 4973 1011 4742 
+L 262 4742 
+L 262 4026 
+L 845 4026 
+C 730 3610 621 3277 570 3142 
+C 454 2854 371 2675 237 2637 
+C 314 2458 429 2118 467 1984 
+z
+M 2957 5120 
+L 2957 4429 
+L 4774 4429 
+C 4269 3750 3443 3194 2573 2899 
+C 2733 2739 2950 2445 3046 2253 
+C 3526 2445 3994 2694 4410 3002 
+C 4890 2752 5402 2458 5677 2246 
+L 6138 2854 
+C 5875 3040 5421 3277 4979 3488 
+C 5376 3878 5702 4346 5926 4883 
+L 5389 5152 
+L 5248 5120 
+L 2957 5120 
+z
+M 2957 2157 
+L 2957 1459 
+L 4058 1459 
+L 4058 282 
+L 2637 282 
+L 2637 -429 
+L 6157 -429 
+L 6157 282 
+L 4832 282 
+L 4832 1459 
+L 5882 1459 
+L 5882 2157 
+L 2957 2157 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-9c07" transform="scale(0.015625)"></path>
+<path d="M 2470 4026 
+L 2470 3603 
+L 1606 3603 
+L 1606 2995 
+L 2470 2995 
+L 2470 1990 
+L 5120 1990 
+L 5120 2995 
+L 6048 2995 
+L 6048 3603 
+L 5120 3603 
+L 5120 4026 
+L 4371 4026 
+L 4371 3603 
+L 3194 3603 
+L 3194 4026 
+L 2470 4026 
+z
+M 4371 2995 
+L 4371 2573 
+L 3194 2573 
+L 3194 2995 
+L 4371 2995 
+z
+M 4570 1139 
+C 4339 928 4051 755 3725 614 
+C 3386 762 3104 934 2880 1139 
+L 4570 1139 
+z
+M 1651 1734 
+L 1651 1139 
+L 2349 1139 
+L 2080 1037 
+C 2304 768 2560 531 2861 333 
+C 2387 224 1875 147 1338 109 
+C 1453 -58 1594 -346 1651 -531 
+C 2381 -448 3078 -314 3686 -96 
+C 4288 -339 4986 -493 5773 -570 
+C 5869 -371 6061 -64 6221 96 
+C 5632 134 5088 211 4595 333 
+C 5075 627 5466 1018 5734 1523 
+L 5254 1766 
+L 5120 1734 
+L 1651 1734 
+z
+M 2963 5312 
+C 3021 5184 3072 5030 3117 4883 
+L 710 4883 
+L 710 3174 
+C 710 2195 672 755 154 -230 
+C 352 -288 704 -448 858 -563 
+C 1395 486 1472 2099 1472 3174 
+L 1472 4173 
+L 6112 4173 
+L 6112 4883 
+L 3987 4883 
+C 3923 5082 3834 5306 3744 5485 
+L 2963 5312 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-4232" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-485d"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-9c07"></use>
+<use transform="translate(400 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-4232"></use>
+<use transform="translate(500 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(600 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_49">
+<!-- R20 -->
+<g style="fill: #1e1918" transform="translate(75.654828 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(68.203125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-13"></use>
+<use transform="translate(127.203125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-11"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_50">
+<!-- 增高 -->
+<g style="fill: #b9121f" transform="translate(203.2 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_51">
+<!-- 增高或正常 -->
+<g style="fill: #7c601e" transform="translate(309.244 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-485d"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(400 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_52">
+<!-- 正常 -->
+<g style="fill: #416c42" transform="translate(455.344 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_53">
+<!-- R5 -->
+<g style="fill: #1e1918" transform="translate(78.899828 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(68.203125 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-16"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_54">
+<!-- 增高 -->
+<g style="fill: #b9121f" transform="translate(203.2 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_55">
+<!-- 增高 -->
+<g style="fill: #b9121f" transform="translate(325.744 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_56">
+<!-- 正常或轻度增高 -->
+<g style="fill: #7c601e" transform="translate(427.844 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-485d"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-9c07"></use>
+<use transform="translate(400 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-4232"></use>
+<use transform="translate(500 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(600 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_57">
+<!-- Z5 -->
+<g style="fill: #1e1918" transform="translate(79.279672 81.22) scale(0.11 -0.11)">
+<defs>
+<path d="M 275 0 
+L 3667 0 
+L 3667 794 
+L 1440 794 
+L 3648 4173 
+L 3648 4742 
+L 486 4742 
+L 486 3949 
+L 2483 3949 
+L 275 570 
+L 275 0 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-3b" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-3b"></use>
+<use transform="translate(61.296875 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-16"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_58">
+<!-- 增高 -->
+<g style="fill: #b9121f" transform="translate(203.2 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_59">
+<!-- 增高 -->
+<g style="fill: #b9121f" transform="translate(325.744 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_60">
+<!-- 正常或轻度增高 -->
+<g style="fill: #7c601e" transform="translate(427.844 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-417b"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-485d"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-9c07"></use>
+<use transform="translate(400 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-4232"></use>
+<use transform="translate(500 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(600 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_61">
+<!-- 指标 -->
+<g style="fill: #1e1918" transform="translate(75.396 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 5248 5158 
+C 4826 4960 4179 4755 3539 4595 
+L 3539 5434 
+L 2771 5434 
+L 2771 3686 
+C 2771 2950 3008 2733 3904 2733 
+C 4083 2733 4954 2733 5146 2733 
+C 5882 2733 6106 2976 6202 3885 
+C 5990 3923 5670 4045 5504 4160 
+C 5459 3526 5408 3424 5094 3424 
+C 4877 3424 4147 3424 3974 3424 
+C 3603 3424 3539 3456 3539 3693 
+L 3539 3968 
+C 4307 4122 5165 4339 5818 4602 
+L 5248 5158 
+z
+M 3488 742 
+L 5126 742 
+L 5126 320 
+L 3488 320 
+L 3488 742 
+z
+M 3488 1338 
+L 3488 1734 
+L 5126 1734 
+L 5126 1338 
+L 3488 1338 
+z
+M 2758 2362 
+L 2758 -570 
+L 3488 -570 
+L 3488 -294 
+L 5126 -294 
+L 5126 -538 
+L 5888 -538 
+L 5888 2362 
+L 2758 2362 
+z
+M 1037 5440 
+L 1037 4230 
+L 237 4230 
+L 237 3520 
+L 1037 3520 
+L 1037 2374 
+L 141 2170 
+L 320 1434 
+L 1037 1619 
+L 1037 250 
+C 1037 160 998 134 915 128 
+C 832 128 570 128 320 141 
+C 410 -58 506 -371 531 -563 
+C 986 -563 1286 -544 1504 -429 
+C 1722 -307 1786 -122 1786 256 
+L 1786 1824 
+L 2547 2029 
+L 2451 2733 
+L 1786 2560 
+L 1786 3520 
+L 2445 3520 
+L 2445 4230 
+L 1786 4230 
+L 1786 5440 
+L 1037 5440 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-49d7" transform="scale(0.015625)"></path>
+<path d="M 2989 5043 
+L 2989 4326 
+L 5811 4326 
+L 5811 5043 
+L 2989 5043 
+z
+M 4947 2016 
+C 5222 1357 5478 499 5542 -26 
+L 6234 224 
+C 6150 762 5869 1587 5581 2234 
+L 4947 2016 
+z
+M 2976 2208 
+C 2822 1542 2554 845 2227 403 
+C 2394 320 2694 115 2829 6 
+C 3162 506 3482 1299 3667 2048 
+L 2976 2208 
+z
+M 2694 3514 
+L 2694 2797 
+L 3949 2797 
+L 3949 346 
+C 3949 262 3923 243 3840 243 
+C 3757 243 3488 237 3232 250 
+C 3334 26 3430 -314 3450 -538 
+C 3885 -538 4198 -525 4435 -397 
+C 4678 -269 4730 -51 4730 326 
+L 4730 2797 
+L 6170 2797 
+L 6170 3514 
+L 2694 3514 
+z
+M 1107 5440 
+L 1107 4173 
+L 218 4173 
+L 218 3462 
+L 960 3462 
+C 794 2746 474 1907 102 1446 
+C 237 1248 422 909 493 698 
+C 723 1030 934 1523 1107 2054 
+L 1107 -570 
+L 1869 -570 
+L 1869 2464 
+C 2042 2189 2214 1894 2304 1702 
+L 2714 2310 
+C 2598 2464 2054 3130 1869 3328 
+L 1869 3462 
+L 2618 3462 
+L 2618 4173 
+L 1869 4173 
+L 1869 5440 
+L 1107 5440 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-525d" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-49d7"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-525d"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_62">
+<!-- 中心气道阻塞 -->
+<g style="fill: #1e1918" transform="translate(182.7 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 2778 5440 
+L 2778 4326 
+L 563 4326 
+L 563 1082 
+L 1331 1082 
+L 1331 1434 
+L 2778 1434 
+L 2778 -570 
+L 3590 -570 
+L 3590 1434 
+L 5043 1434 
+L 5043 1114 
+L 5850 1114 
+L 5850 4326 
+L 3590 4326 
+L 3590 5440 
+L 2778 5440 
+z
+M 1331 2189 
+L 1331 3571 
+L 2778 3571 
+L 2778 2189 
+L 1331 2189 
+z
+M 5043 2189 
+L 3590 2189 
+L 3590 3571 
+L 5043 3571 
+L 5043 2189 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-2548" transform="scale(0.015625)"></path>
+<path d="M 1882 3603 
+L 1882 627 
+C 1882 -192 2118 -448 2950 -448 
+C 3117 -448 3846 -448 4026 -448 
+C 4813 -448 5024 -64 5114 1152 
+C 4902 1203 4570 1344 4390 1478 
+C 4346 474 4288 269 3962 269 
+C 3795 269 3194 269 3046 269 
+C 2739 269 2688 314 2688 627 
+L 2688 3603 
+L 1882 3603 
+z
+M 723 3232 
+C 646 2368 461 1408 230 730 
+L 1011 410 
+C 1229 1139 1389 2253 1478 3085 
+L 723 3232 
+z
+M 4717 3142 
+C 5056 2387 5382 1370 5485 717 
+L 6266 1037 
+C 6131 1702 5798 2675 5434 3437 
+L 4717 3142 
+z
+M 2106 4819 
+C 2701 4416 3494 3802 3846 3405 
+L 4410 4006 
+C 4026 4403 3213 4973 2624 5338 
+L 2106 4819 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-4450" transform="scale(0.015625)"></path>
+<path d="M 1664 3859 
+L 1664 3232 
+L 5427 3232 
+L 5427 3859 
+L 1664 3859 
+z
+M 1530 5440 
+C 1235 4550 698 3693 64 3174 
+C 256 3072 602 2842 749 2714 
+C 1133 3078 1504 3584 1811 4160 
+L 5958 4160 
+L 5958 4806 
+L 2125 4806 
+C 2189 4954 2246 5101 2298 5254 
+L 1530 5440 
+z
+M 966 2893 
+L 966 2234 
+L 4256 2234 
+C 4320 672 4570 -557 5530 -557 
+C 6022 -557 6170 -211 6227 576 
+C 6061 685 5869 870 5715 1050 
+C 5709 531 5677 211 5574 211 
+C 5165 205 5030 1459 5024 2893 
+L 966 2893 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-59b0" transform="scale(0.015625)"></path>
+<path d="M 288 4819 
+C 608 4486 1011 4019 1171 3718 
+L 1805 4147 
+C 1619 4448 1203 4890 877 5203 
+L 288 4819 
+z
+M 3142 2298 
+L 4877 2298 
+L 4877 1952 
+L 3142 1952 
+L 3142 2298 
+z
+M 3142 1459 
+L 4877 1459 
+L 4877 1107 
+L 3142 1107 
+L 3142 1459 
+z
+M 3142 3130 
+L 4877 3130 
+L 4877 2784 
+L 3142 2784 
+L 3142 3130 
+z
+M 2419 3674 
+L 2419 563 
+L 5632 563 
+L 5632 3674 
+L 4179 3674 
+L 4365 4051 
+L 6099 4051 
+L 6099 4672 
+L 5062 4672 
+L 5453 5235 
+L 4717 5440 
+C 4621 5210 4454 4902 4301 4672 
+L 3296 4672 
+L 3622 4813 
+C 3546 5005 3354 5286 3200 5491 
+L 2554 5222 
+C 2662 5056 2790 4845 2880 4672 
+L 1997 4672 
+L 1997 4051 
+L 3546 4051 
+L 3456 3674 
+L 2419 3674 
+z
+M 1786 3142 
+L 288 3142 
+L 288 2432 
+L 1050 2432 
+L 1050 678 
+C 768 550 454 326 160 51 
+L 621 -595 
+C 915 -230 1242 147 1466 147 
+C 1626 147 1837 -32 2138 -186 
+C 2611 -416 3174 -493 3942 -493 
+C 4563 -493 5600 -454 6022 -429 
+C 6035 -224 6144 122 6227 314 
+C 5606 224 4621 173 3968 173 
+C 3277 173 2688 218 2259 429 
+C 2054 531 1914 621 1786 691 
+L 1786 3142 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-9dfa" transform="scale(0.015625)"></path>
+<path d="M 2829 5114 
+L 2829 333 
+L 2182 333 
+L 2182 -378 
+L 6208 -378 
+L 6208 333 
+L 5709 333 
+L 5709 5114 
+L 2829 5114 
+z
+M 3552 333 
+L 3552 1261 
+L 4947 1261 
+L 4947 333 
+L 3552 333 
+z
+M 3552 2854 
+L 4947 2854 
+L 4947 1952 
+L 3552 1952 
+L 3552 2854 
+z
+M 3552 3539 
+L 3552 4403 
+L 4947 4403 
+L 4947 3539 
+L 3552 3539 
+z
+M 474 5184 
+L 474 -550 
+L 1190 -550 
+L 1190 4499 
+L 1792 4499 
+C 1683 4083 1542 3558 1408 3168 
+C 1792 2720 1875 2304 1875 1997 
+C 1875 1811 1843 1670 1766 1613 
+C 1715 1574 1651 1562 1581 1562 
+C 1504 1555 1408 1555 1293 1568 
+C 1395 1382 1459 1094 1459 909 
+C 1613 902 1766 902 1888 922 
+C 2029 947 2157 986 2259 1062 
+C 2470 1222 2554 1498 2554 1914 
+C 2554 2291 2470 2746 2061 3251 
+C 2253 3744 2470 4384 2643 4928 
+L 2138 5216 
+L 2029 5184 
+L 474 5184 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-a862" transform="scale(0.015625)"></path>
+<path d="M 2650 5370 
+L 2803 5062 
+L 384 5062 
+L 384 3821 
+L 998 3821 
+L 998 3450 
+L 1939 3450 
+L 1939 3174 
+L 1069 3174 
+L 1069 2643 
+L 1939 2643 
+L 1939 2355 
+L 371 2355 
+L 371 1728 
+L 1670 1728 
+C 1274 1421 723 1158 192 1011 
+C 346 870 570 595 672 422 
+C 1043 544 1408 730 1741 954 
+L 1741 589 
+L 2848 589 
+L 2848 179 
+L 742 179 
+L 742 -442 
+L 5677 -442 
+L 5677 179 
+L 3578 179 
+L 3578 589 
+L 4717 589 
+L 4717 947 
+C 5030 736 5376 563 5728 448 
+C 5837 634 6061 909 6221 1062 
+C 5683 1190 5146 1434 4755 1728 
+L 6042 1728 
+L 6042 2355 
+L 4486 2355 
+L 4486 2643 
+L 5350 2643 
+L 5350 3174 
+L 4486 3174 
+L 4486 3450 
+L 5389 3450 
+L 5389 3821 
+L 6016 3821 
+L 6016 5062 
+L 3744 5062 
+L 3482 5523 
+L 2650 5370 
+z
+M 2848 1568 
+L 2848 1171 
+L 2035 1171 
+C 2246 1344 2438 1530 2598 1728 
+L 3846 1728 
+C 4006 1530 4198 1344 4410 1171 
+L 3578 1171 
+L 3578 1568 
+L 2848 1568 
+z
+M 3750 4288 
+L 3750 3994 
+L 2662 3994 
+L 2662 4288 
+L 1939 4288 
+L 1939 3994 
+L 1139 3994 
+L 1139 4410 
+L 5229 4410 
+L 5229 3994 
+L 4486 3994 
+L 4486 4288 
+L 3750 4288 
+z
+M 2662 3450 
+L 3750 3450 
+L 3750 3174 
+L 2662 3174 
+L 2662 3450 
+z
+M 2662 2643 
+L 3750 2643 
+L 3750 2355 
+L 2662 2355 
+L 2662 2643 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-35a2" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-2548"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-4450"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-59b0"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-9dfa"></use>
+<use transform="translate(400 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-a862"></use>
+<use transform="translate(500 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-35a2"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_63">
+<!-- 外周气道阻塞 -->
+<g style="fill: #1e1918" transform="translate(305.244 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 1280 5440 
+C 1082 4339 698 3270 141 2630 
+C 320 2515 653 2272 787 2144 
+C 1114 2566 1395 3136 1626 3776 
+L 2592 3776 
+C 2502 3232 2374 2758 2202 2336 
+C 1971 2515 1702 2714 1498 2861 
+L 1037 2336 
+C 1286 2138 1619 1875 1862 1651 
+C 1446 960 870 467 160 141 
+C 352 6 672 -314 800 -506 
+C 2253 224 3206 1779 3514 4371 
+L 2963 4531 
+L 2816 4506 
+L 1862 4506 
+C 1933 4768 1997 5037 2054 5306 
+L 1280 5440 
+z
+M 3770 5434 
+L 3770 -576 
+L 4576 -576 
+L 4576 2726 
+C 4966 2310 5395 1843 5613 1523 
+L 6266 2042 
+C 5958 2445 5306 3072 4864 3507 
+L 4576 3296 
+L 4576 5434 
+L 3770 5434 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-36da" transform="scale(0.015625)"></path>
+<path d="M 813 5133 
+L 813 2899 
+C 813 1965 762 723 147 -115 
+C 314 -205 640 -461 768 -602 
+C 1466 326 1574 1850 1574 2899 
+L 1574 4422 
+L 5005 4422 
+L 5005 282 
+C 5005 173 4966 134 4851 134 
+C 4742 134 4365 128 4032 147 
+C 4134 -45 4243 -365 4269 -563 
+C 4826 -563 5190 -557 5440 -442 
+C 5690 -314 5773 -122 5773 275 
+L 5773 5133 
+L 813 5133 
+z
+M 2874 4326 
+L 2874 3898 
+L 1914 3898 
+L 1914 3315 
+L 2874 3315 
+L 2874 2912 
+L 1779 2912 
+L 1779 2304 
+L 4736 2304 
+L 4736 2912 
+L 3603 2912 
+L 3603 3315 
+L 4608 3315 
+L 4608 3898 
+L 3603 3898 
+L 3603 4326 
+L 2874 4326 
+z
+M 2016 1939 
+L 2016 -160 
+L 2707 -160 
+L 2707 192 
+L 4493 192 
+L 4493 1939 
+L 2016 1939 
+z
+M 2707 1357 
+L 3782 1357 
+L 3782 774 
+L 2707 774 
+L 2707 1357 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-2f3d" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-36da"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-2f3d"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-59b0"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-9dfa"></use>
+<use transform="translate(400 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-a862"></use>
+<use transform="translate(500 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-35a2"></use>
+</g>
+</g>
+<g id="fig8_ios_patterns-m-text_64">
+<!-- 限制性肺疾病 -->
+<g style="fill: #1e1918" transform="translate(434.844 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 493 5184 
+L 493 -550 
+L 1158 -550 
+L 1158 4499 
+L 1779 4499 
+C 1677 4083 1542 3565 1421 3168 
+C 1786 2720 1862 2304 1862 1997 
+C 1862 1811 1830 1670 1754 1613 
+C 1709 1574 1645 1562 1581 1562 
+C 1504 1555 1414 1562 1299 1568 
+C 1408 1382 1466 1094 1466 909 
+C 1619 902 1773 902 1888 922 
+C 2029 947 2150 986 2253 1062 
+C 2458 1216 2541 1498 2541 1914 
+C 2541 2291 2458 2739 2074 3251 
+C 2253 3744 2464 4390 2630 4928 
+L 2125 5216 
+L 2016 5184 
+L 493 5184 
+z
+M 4979 3405 
+L 4979 2893 
+L 3565 2893 
+L 3565 3405 
+L 4979 3405 
+z
+M 4979 4026 
+L 3565 4026 
+L 3565 4518 
+L 4979 4518 
+L 4979 4026 
+z
+M 2842 -589 
+C 2995 -493 3238 -397 4493 -83 
+C 4467 90 4461 397 4461 614 
+L 3565 422 
+L 3565 2227 
+L 3949 2227 
+C 4250 966 4774 -26 5728 -550 
+C 5837 -339 6074 -38 6240 115 
+C 5811 307 5472 602 5197 979 
+C 5485 1158 5818 1402 6099 1626 
+L 5600 2170 
+C 5414 1971 5133 1728 4877 1530 
+C 4768 1747 4685 1984 4614 2227 
+L 5728 2227 
+L 5728 5178 
+L 2816 5178 
+L 2816 570 
+C 2816 269 2650 96 2515 13 
+C 2630 -122 2790 -422 2842 -589 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-a87f" transform="scale(0.015625)"></path>
+<path d="M 4115 4909 
+L 4115 1286 
+L 4832 1286 
+L 4832 4909 
+L 4115 4909 
+z
+M 5267 5325 
+L 5267 333 
+C 5267 230 5229 205 5126 198 
+C 5018 198 4685 198 4352 211 
+C 4448 -13 4557 -352 4582 -563 
+C 5082 -563 5453 -538 5690 -416 
+C 5926 -288 6003 -77 6003 333 
+L 6003 5325 
+L 5267 5325 
+z
+M 723 5318 
+C 614 4710 403 4058 134 3648 
+C 288 3597 538 3494 710 3411 
+L 237 3411 
+L 237 2714 
+L 1696 2714 
+L 1696 2253 
+L 486 2253 
+L 486 -58 
+L 1171 -58 
+L 1171 1568 
+L 1696 1568 
+L 1696 -570 
+L 2426 -570 
+L 2426 1568 
+L 2989 1568 
+L 2989 627 
+C 2989 570 2970 550 2912 550 
+C 2854 550 2688 550 2509 557 
+C 2592 378 2682 102 2701 -90 
+C 3021 -96 3264 -90 3450 19 
+C 3635 134 3680 320 3680 614 
+L 3680 2253 
+L 2426 2253 
+L 2426 2714 
+L 3827 2714 
+L 3827 3411 
+L 2426 3411 
+L 2426 3891 
+L 3578 3891 
+L 3578 4582 
+L 2426 4582 
+L 2426 5395 
+L 1696 5395 
+L 1696 4582 
+L 1286 4582 
+C 1344 4774 1395 4973 1434 5171 
+L 723 5318 
+z
+M 1696 3411 
+L 826 3411 
+C 902 3552 979 3712 1050 3891 
+L 1696 3891 
+L 1696 3411 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-2bc6" transform="scale(0.015625)"></path>
+<path d="M 2163 358 
+L 2163 -371 
+L 6170 -371 
+L 6170 358 
+L 4659 358 
+L 4659 1645 
+L 5830 1645 
+L 5830 2362 
+L 4659 2362 
+L 4659 3418 
+L 5971 3418 
+L 5971 4141 
+L 4659 4141 
+L 4659 5402 
+L 3891 5402 
+L 3891 4141 
+L 3373 4141 
+C 3437 4429 3488 4730 3533 5030 
+L 2784 5146 
+C 2720 4595 2611 4045 2451 3571 
+C 2355 3827 2221 4134 2093 4378 
+L 1722 4224 
+L 1722 5440 
+L 954 5440 
+L 954 4128 
+L 416 4205 
+C 371 3674 256 2957 102 2528 
+L 672 2323 
+C 806 2784 922 3475 954 4013 
+L 954 -570 
+L 1722 -570 
+L 1722 3821 
+C 1830 3552 1926 3277 1965 3085 
+L 2323 3251 
+C 2266 3117 2202 2989 2131 2880 
+C 2317 2803 2662 2630 2816 2528 
+C 2950 2771 3072 3078 3181 3418 
+L 3891 3418 
+L 3891 2362 
+L 2643 2362 
+L 2643 1645 
+L 3891 1645 
+L 3891 358 
+L 2163 358 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-44ea" transform="scale(0.015625)"></path>
+<path d="M 550 5210 
+L 550 2867 
+C 550 1926 531 634 147 -256 
+C 320 -320 621 -480 755 -595 
+C 1005 -6 1126 781 1178 1542 
+L 1754 1542 
+L 1754 256 
+C 1754 179 1728 154 1658 154 
+C 1587 154 1376 147 1171 160 
+C 1261 -32 1350 -371 1363 -563 
+C 1754 -563 2010 -544 2202 -422 
+C 2394 -301 2445 -83 2445 250 
+L 2445 5210 
+L 550 5210 
+z
+M 1222 4512 
+L 1754 4512 
+L 1754 3744 
+L 1222 3744 
+L 1222 4512 
+z
+M 1222 3053 
+L 1754 3053 
+L 1754 2253 
+L 1216 2253 
+L 1222 2874 
+L 1222 3053 
+z
+M 2771 3450 
+L 2771 390 
+L 3462 390 
+L 3462 2746 
+L 3987 2746 
+L 3987 -582 
+L 4717 -582 
+L 4717 2746 
+L 5325 2746 
+L 5325 1165 
+C 5325 1101 5306 1082 5242 1082 
+C 5184 1082 5005 1082 4813 1088 
+C 4909 877 4998 550 5018 333 
+C 5350 333 5600 339 5798 467 
+C 5990 595 6035 826 6035 1139 
+L 6035 3450 
+L 4717 3450 
+L 4717 3968 
+L 6195 3968 
+L 6195 4685 
+L 4717 4685 
+L 4717 5370 
+L 3987 5370 
+L 3987 4685 
+L 2573 4685 
+L 2573 3968 
+L 3987 3968 
+L 3987 3450 
+L 2771 3450 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-f4d8" transform="scale(0.015625)"></path>
+<path d="M 2797 4077 
+C 2637 3475 2355 2867 1990 2483 
+C 2163 2394 2477 2189 2618 2074 
+C 2771 2259 2925 2496 3059 2758 
+L 3680 2758 
+L 3680 2074 
+L 3680 2042 
+L 2125 2042 
+L 2125 1344 
+L 3558 1344 
+C 3379 858 2925 352 1837 -13 
+C 2022 -160 2259 -429 2355 -589 
+C 3347 -211 3878 282 4160 800 
+C 4518 179 5037 -275 5766 -531 
+C 5862 -339 6080 -51 6234 90 
+C 5453 294 4909 736 4589 1344 
+L 6099 1344 
+L 6099 2042 
+L 4454 2042 
+L 4454 2067 
+L 4454 2758 
+L 5901 2758 
+L 5901 3437 
+L 3360 3437 
+C 3424 3597 3475 3757 3520 3917 
+L 2797 4077 
+z
+M 3245 5331 
+C 3302 5165 3373 4966 3430 4781 
+L 1152 4781 
+L 1152 3539 
+C 1030 3776 883 4032 762 4243 
+L 154 3994 
+C 352 3622 589 3136 685 2835 
+L 1152 3046 
+L 1152 2829 
+L 1146 2323 
+C 762 2125 403 1939 147 1824 
+L 371 1120 
+L 1075 1555 
+C 986 941 787 326 365 -154 
+C 550 -243 883 -480 1024 -621 
+C 1805 288 1926 1779 1926 2822 
+L 1926 4083 
+L 6182 4083 
+L 6182 4781 
+L 4275 4781 
+C 4211 4992 4109 5267 4019 5485 
+L 3245 5331 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-6a9c" transform="scale(0.015625)"></path>
+<path d="M 2157 2605 
+L 2157 -563 
+L 2842 -563 
+L 2842 717 
+C 2982 589 3168 384 3251 243 
+C 3648 480 3910 774 4077 1094 
+C 4346 838 4621 550 4774 358 
+L 5248 781 
+C 5043 1030 4621 1421 4294 1690 
+L 4333 1952 
+L 5248 1952 
+L 5248 192 
+C 5248 122 5222 96 5133 96 
+C 5050 90 4774 90 4518 102 
+C 4621 -77 4730 -365 4762 -570 
+C 5171 -570 5466 -557 5696 -448 
+C 5914 -333 5978 -141 5978 186 
+L 5978 2605 
+L 4352 2605 
+L 4352 3059 
+L 6112 3059 
+L 6112 3706 
+L 2112 3706 
+L 2112 3059 
+L 3648 3059 
+L 3648 2605 
+L 2157 2605 
+z
+M 2842 781 
+L 2842 1952 
+L 3629 1952 
+C 3578 1523 3398 1069 2842 781 
+z
+M 3251 5318 
+L 3405 4749 
+L 1216 4749 
+L 1216 3213 
+C 1133 3520 960 3910 781 4224 
+L 230 3955 
+C 422 3565 608 3053 666 2726 
+L 1216 3027 
+L 1216 2842 
+C 1216 2650 1216 2451 1203 2246 
+C 813 2054 442 1882 173 1766 
+L 397 1043 
+C 627 1171 864 1312 1101 1453 
+C 992 915 774 384 358 -38 
+C 506 -128 800 -403 909 -550 
+C 1798 333 1946 1805 1946 2835 
+L 1946 4064 
+L 6176 4064 
+L 6176 4749 
+L 4320 4749 
+C 4256 4979 4166 5254 4083 5478 
+L 3251 5318 
+z
+" id="fig8_ios_patterns-m-NotoSansCJKsc-Bold-6aab" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-a87f"></use>
+<use transform="translate(100 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-2bc6"></use>
+<use transform="translate(200 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-44ea"></use>
+<use transform="translate(300 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-f4d8"></use>
+<use transform="translate(400 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-6a9c"></use>
+<use transform="translate(500 0)" xlink:href="#fig8_ios_patterns-m-NotoSansCJKsc-Bold-6aab"></use>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clippath id="fig8_ios_patterns-m-p3f8da11ecf">
+<rect height="299.52" width="539.28" x="7.2" y="7.2"></rect>
+</clippath>
+</defs>
+</svg>

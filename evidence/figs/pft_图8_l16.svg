@@ -1,0 +1,955 @@
+<svg aria-label="图8 儿童一口气法 FeNO50 分级标准（ppb）" class="fx-w" data-n="283.1" role="img" version="1.1" viewbox="19.200 20.640 802.560 140.160" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:rdf xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<cc:work>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+<dc:date>2026-12-22T16:48:43.609992</dc:date>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:agent>
+<dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+</cc:agent>
+</dc:creator>
+</cc:work>
+</rdf:rdf>
+</metadata>
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="fig9_feno_grade-figure_1">
+<g id="fig9_feno_grade-patch_1">
+<path d="M 0 181.44 
+L 840.888 181.44 
+L 840.888 0 
+L 0 0 
+z
+" style="fill: none"></path>
+</g>
+<g id="fig9_feno_grade-axes_1">
+<g id="fig9_feno_grade-patch_2">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 20.16 159.84 
+L 227.016 159.84 
+L 227.016 126.72 
+L 20.16 126.72 
+z
+" style="fill: #b31920; stroke: #8c1419; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_3">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 229.536 159.84 
+L 523.872 159.84 
+L 523.872 126.72 
+L 229.536 126.72 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_4">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 526.392 159.84 
+L 820.728 159.84 
+L 820.728 126.72 
+L 526.392 126.72 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_5">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 20.16 126.72 
+L 227.016 126.72 
+L 227.016 93.6 
+L 20.16 93.6 
+z
+" style="fill: #fd6a62; stroke: #c5534c; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_6">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 229.536 126.72 
+L 523.872 126.72 
+L 523.872 93.6 
+L 229.536 93.6 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_7">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 526.392 126.72 
+L 820.728 126.72 
+L 820.728 93.6 
+L 526.392 93.6 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_8">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 20.16 93.6 
+L 227.016 93.6 
+L 227.016 60.48 
+L 20.16 60.48 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_9">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 229.536 93.6 
+L 523.872 93.6 
+L 523.872 60.48 
+L 229.536 60.48 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_10">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 526.392 93.6 
+L 820.728 93.6 
+L 820.728 60.48 
+L 526.392 60.48 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_11">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 20.16 53.28 
+L 227.016 53.28 
+L 227.016 21.6 
+L 20.16 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_12">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 229.536 53.28 
+L 523.872 53.28 
+L 523.872 21.6 
+L 229.536 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-patch_13">
+<path clip-path="url(#fig9_feno_grade-pd489656877)" d="M 526.392 53.28 
+L 820.728 53.28 
+L 820.728 21.6 
+L 526.392 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig9_feno_grade-text_1">
+<!-- -->
+<g style="fill: #fdf9f5" transform="translate(122.339328 143.28) scale(0.11 -0.11)">
+<defs>
+<path id="fig9_feno_grade-NotoSansCJKsc-Bold-1" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_2">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(375.455328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_3">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(672.311328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_4">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(122.339328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_5">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(375.455328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_6">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(672.311328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_7">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(122.339328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_8">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(375.455328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_9">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(672.311328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_10">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(122.396086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_11">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(375.512086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_12">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(672.368086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_13">
+<!-- 高水平 -->
+<g style="fill: #fdf9f5" transform="translate(107.052 147.46) scale(0.11 -0.11)">
+<defs>
+<path d="M 1971 3437 
+L 4461 3437 
+L 4461 3085 
+L 1971 3085 
+L 1971 3437 
+z
+M 1203 3949 
+L 1203 2573 
+L 5267 2573 
+L 5267 3949 
+L 1203 3949 
+z
+M 2669 5293 
+L 2822 4838 
+L 352 4838 
+L 352 4192 
+L 6029 4192 
+L 6029 4838 
+L 3718 4838 
+L 3462 5485 
+L 2669 5293 
+z
+M 1760 1453 
+L 1760 -243 
+L 2470 -243 
+L 2470 19 
+L 4307 19 
+C 4397 -134 4493 -358 4525 -525 
+C 4979 -525 5318 -525 5555 -442 
+C 5798 -346 5882 -205 5882 128 
+L 5882 2317 
+L 525 2317 
+L 525 -570 
+L 1274 -570 
+L 1274 1690 
+L 5107 1690 
+L 5107 134 
+C 5107 51 5069 26 4979 26 
+L 4557 26 
+L 4557 1453 
+L 1760 1453 
+z
+M 2470 922 
+L 3885 922 
+L 3885 550 
+L 2470 550 
+L 2470 922 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-b0d6" transform="scale(0.015625)"></path>
+<path d="M 365 3866 
+L 365 3091 
+L 1715 3091 
+C 1434 1971 883 1088 141 582 
+C 326 467 634 166 762 -6 
+C 1664 666 2355 1965 2643 3706 
+L 2131 3898 
+L 1990 3866 
+L 365 3866 
+z
+M 5120 4314 
+C 4832 3910 4390 3424 3987 3046 
+C 3853 3309 3731 3584 3635 3866 
+L 3635 5434 
+L 2816 5434 
+L 2816 410 
+C 2816 301 2778 262 2669 262 
+C 2547 262 2202 262 1850 275 
+C 1971 45 2106 -346 2138 -582 
+C 2656 -582 3040 -544 3296 -410 
+C 3552 -269 3635 -38 3635 403 
+L 3635 2246 
+C 4141 1286 4819 506 5722 26 
+C 5850 250 6112 576 6291 736 
+C 5491 1088 4832 1696 4339 2438 
+C 4794 2803 5363 3334 5830 3814 
+L 5120 4314 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-59e2" transform="scale(0.015625)"></path>
+<path d="M 1018 3866 
+C 1229 3437 1427 2874 1491 2528 
+L 2240 2765 
+C 2163 3123 1939 3661 1722 4077 
+L 1018 3866 
+z
+M 4666 4096 
+C 4544 3674 4314 3110 4109 2739 
+L 4781 2541 
+C 4998 2874 5261 3392 5491 3885 
+L 4666 4096 
+z
+M 294 2330 
+L 294 1555 
+L 2797 1555 
+L 2797 -570 
+L 3597 -570 
+L 3597 1555 
+L 6125 1555 
+L 6125 2330 
+L 3597 2330 
+L 3597 4282 
+L 5754 4282 
+L 5754 5043 
+L 634 5043 
+L 634 4282 
+L 2797 4282 
+L 2797 2330 
+L 294 2330 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-41d6" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-b0d6"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-59e2"></use>
+<use transform="translate(200 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-41d6"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_14">
+<!-- ＞35 -->
+<g style="fill: #1e1918" transform="translate(365.099 147.46) scale(0.11 -0.11)">
+<defs>
+<path d="M 5728 2419 
+L 941 4883 
+L 742 4493 
+L 4806 2413 
+L 4806 2394 
+L 742 314 
+L 941 -77 
+L 5728 2394 
+L 5728 2419 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Regular-e6c4" transform="scale(0.015625)"></path>
+<path d="M 1683 -83 
+C 2522 -83 3194 416 3194 1254 
+C 3194 1901 2752 2310 2202 2445 
+L 2202 2477 
+C 2701 2650 3034 3034 3034 3603 
+C 3034 4346 2458 4774 1664 4774 
+C 1126 4774 710 4538 358 4218 
+L 672 3846 
+C 941 4115 1267 4301 1645 4301 
+C 2138 4301 2438 4006 2438 3558 
+C 2438 3053 2112 2662 1139 2662 
+L 1139 2214 
+C 2227 2214 2598 1843 2598 1274 
+C 2598 736 2208 403 1645 403 
+C 1114 403 762 659 486 941 
+L 186 563 
+C 493 224 954 -83 1683 -83 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Regular-14" transform="scale(0.015625)"></path>
+<path d="M 1677 -83 
+C 2464 -83 3213 499 3213 1523 
+C 3213 2560 2573 3021 1798 3021 
+C 1517 3021 1306 2950 1094 2835 
+L 1216 4192 
+L 2982 4192 
+L 2982 4691 
+L 704 4691 
+L 550 2502 
+L 864 2304 
+C 1133 2483 1331 2579 1645 2579 
+C 2234 2579 2618 2182 2618 1510 
+C 2618 826 2176 403 1619 403 
+C 1075 403 730 653 467 922 
+L 173 538 
+C 493 224 941 -83 1677 -83 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Regular-16" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-e6c4"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-14"></use>
+<use transform="translate(155.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-16"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_15">
+<!-- ＞50 -->
+<g style="fill: #1e1918" transform="translate(662.027 147.46) scale(0.11 -0.11)">
+<defs>
+<path d="M 1779 -83 
+C 2669 -83 3238 723 3238 2362 
+C 3238 3987 2669 4774 1779 4774 
+C 883 4774 320 3987 320 2362 
+C 320 723 883 -83 1779 -83 
+z
+M 1779 390 
+C 1248 390 883 986 883 2362 
+C 883 3731 1248 4314 1779 4314 
+C 2310 4314 2675 3731 2675 2362 
+C 2675 986 2310 390 1779 390 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Regular-11" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-e6c4"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-16"></use>
+<use transform="translate(155.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-11"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_16">
+<!-- 中水平 -->
+<g style="fill: #1e1918" transform="translate(107.052 114.34) scale(0.11 -0.11)">
+<defs>
+<path d="M 2778 5440 
+L 2778 4326 
+L 563 4326 
+L 563 1082 
+L 1331 1082 
+L 1331 1434 
+L 2778 1434 
+L 2778 -570 
+L 3590 -570 
+L 3590 1434 
+L 5043 1434 
+L 5043 1114 
+L 5850 1114 
+L 5850 4326 
+L 3590 4326 
+L 3590 5440 
+L 2778 5440 
+z
+M 1331 2189 
+L 1331 3571 
+L 2778 3571 
+L 2778 2189 
+L 1331 2189 
+z
+M 5043 2189 
+L 3590 2189 
+L 3590 3571 
+L 5043 3571 
+L 5043 2189 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-2548" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-2548"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-59e2"></use>
+<use transform="translate(200 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-41d6"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_17">
+<!-- 20～35 -->
+<g style="fill: #1e1918" transform="translate(358.994 114.34) scale(0.11 -0.11)">
+<defs>
+<path d="M 282 0 
+L 3232 0 
+L 3232 506 
+L 1933 506 
+C 1696 506 1408 480 1165 461 
+C 2266 1504 3008 2458 3008 3398 
+C 3008 4230 2477 4774 1638 4774 
+C 1043 4774 634 4506 256 4090 
+L 595 3757 
+C 858 4070 1184 4301 1568 4301 
+C 2150 4301 2432 3910 2432 3373 
+C 2432 2566 1754 1632 282 346 
+L 282 0 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Regular-13" transform="scale(0.015625)"></path>
+<path d="M 3021 2253 
+C 3469 1805 3878 1568 4461 1568 
+C 5139 1568 5728 1958 6131 2688 
+L 5677 2931 
+C 5414 2426 4973 2086 4467 2086 
+C 4006 2086 3725 2285 3379 2611 
+C 2931 3059 2522 3296 1939 3296 
+C 1261 3296 672 2906 269 2176 
+L 723 1933 
+C 986 2438 1427 2778 1933 2778 
+C 2400 2778 2675 2579 3021 2253 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Regular-590" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-13"></use>
+<use transform="translate(55.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-11"></use>
+<use transform="translate(111 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-590"></use>
+<use transform="translate(211 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-14"></use>
+<use transform="translate(266.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-16"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_18">
+<!-- 25～50 -->
+<g style="fill: #1e1918" transform="translate(655.922 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-13"></use>
+<use transform="translate(55.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-16"></use>
+<use transform="translate(111 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-590"></use>
+<use transform="translate(211 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-16"></use>
+<use transform="translate(266.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-11"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_19">
+<!-- 低水平 -->
+<g style="fill: #1e1918" transform="translate(107.052 81.22) scale(0.11 -0.11)">
+<defs>
+<path d="M 3622 890 
+C 3821 448 4064 -141 4160 -493 
+L 4736 -282 
+C 4621 58 4365 634 4166 1056 
+L 3622 890 
+z
+M 1530 5414 
+C 1222 4448 698 3482 134 2861 
+C 269 2669 474 2240 544 2054 
+C 698 2227 845 2426 992 2637 
+L 992 -563 
+L 1728 -563 
+L 1728 3930 
+C 1926 4346 2106 4774 2253 5197 
+L 1530 5414 
+z
+M 2349 -608 
+C 2477 -518 2688 -435 3757 -147 
+C 3738 13 3731 314 3744 512 
+L 3072 365 
+L 3072 2349 
+L 4301 2349 
+C 4486 602 4858 -512 5555 -518 
+C 5811 -525 6125 -275 6278 768 
+C 6157 832 5862 1030 5741 1184 
+C 5702 678 5645 397 5562 403 
+C 5363 410 5165 1197 5037 2349 
+L 6118 2349 
+L 6118 3059 
+L 4966 3059 
+C 4934 3514 4909 4006 4896 4512 
+C 5299 4602 5683 4710 6029 4826 
+L 5408 5446 
+C 4666 5165 3462 4909 2355 4755 
+L 2362 4749 
+L 2355 429 
+C 2355 173 2221 64 2099 6 
+C 2195 -128 2310 -429 2349 -608 
+z
+M 4237 3059 
+L 3072 3059 
+L 3072 4173 
+C 3430 4224 3802 4288 4166 4358 
+C 4186 3898 4211 3469 4237 3059 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-26e6" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-26e6"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-59e2"></use>
+<use transform="translate(200 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-41d6"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_20">
+<!-- ＜20 -->
+<g style="fill: #1e1918" transform="translate(365.099 81.22) scale(0.11 -0.11)">
+<defs>
+<path d="M 5658 4493 
+L 5459 4883 
+L 672 2419 
+L 672 2394 
+L 5459 -77 
+L 5658 314 
+L 1594 2394 
+L 1594 2413 
+L 5658 4493 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Regular-e6c2" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-e6c2"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-13"></use>
+<use transform="translate(155.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-11"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_21">
+<!-- ＜25 -->
+<g style="fill: #1e1918" transform="translate(662.027 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-e6c2"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-13"></use>
+<use transform="translate(155.5 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Regular-16"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_22">
+<!-- FeNO50 分级 -->
+<g style="fill: #1e1918" transform="translate(91.668914 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 582 0 
+L 1530 0 
+L 1530 1920 
+L 3213 1920 
+L 3213 2714 
+L 1530 2714 
+L 1530 3949 
+L 3501 3949 
+L 3501 4742 
+L 582 4742 
+L 582 0 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-27" transform="scale(0.015625)"></path>
+<path d="M 2067 -90 
+C 2509 -90 2963 64 3315 307 
+L 2995 883 
+C 2733 723 2483 640 2195 640 
+C 1658 640 1274 941 1197 1523 
+L 3405 1523 
+C 3430 1613 3450 1786 3450 1958 
+C 3450 2957 2938 3674 1952 3674 
+C 1101 3674 282 2950 282 1792 
+C 282 608 1062 -90 2067 -90 
+z
+M 1178 2157 
+C 1254 2675 1587 2944 1965 2944 
+C 2432 2944 2643 2637 2643 2157 
+L 1178 2157 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-46" transform="scale(0.015625)"></path>
+<path d="M 582 0 
+L 1485 0 
+L 1485 1901 
+C 1485 2445 1402 3040 1363 3552 
+L 1395 3552 
+L 1875 2534 
+L 3238 0 
+L 4205 0 
+L 4205 4742 
+L 3309 4742 
+L 3309 2848 
+C 3309 2310 3386 1683 3437 1190 
+L 3405 1190 
+L 2925 2214 
+L 1549 4742 
+L 582 4742 
+L 582 0 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-2f" transform="scale(0.015625)"></path>
+<path d="M 2464 -90 
+C 3718 -90 4582 851 4582 2394 
+C 4582 3930 3718 4826 2464 4826 
+C 1210 4826 346 3930 346 2394 
+C 346 851 1210 -90 2464 -90 
+z
+M 2464 730 
+C 1760 730 1318 1382 1318 2394 
+C 1318 3405 1760 4013 2464 4013 
+C 3168 4013 3616 3405 3616 2394 
+C 3616 1382 3168 730 2464 730 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-30" transform="scale(0.015625)"></path>
+<path d="M 1773 -90 
+C 2637 -90 3424 518 3424 1574 
+C 3424 2605 2765 3072 1965 3072 
+C 1747 3072 1581 3034 1395 2944 
+L 1485 3949 
+L 3206 3949 
+L 3206 4742 
+L 672 4742 
+L 544 2438 
+L 973 2163 
+C 1254 2342 1408 2406 1683 2406 
+C 2157 2406 2483 2099 2483 1549 
+C 2483 992 2138 678 1645 678 
+C 1210 678 870 896 602 1158 
+L 166 557 
+C 525 205 1018 -90 1773 -90 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-16" transform="scale(0.015625)"></path>
+<path d="M 1888 -90 
+C 2854 -90 3494 755 3494 2394 
+C 3494 4019 2854 4826 1888 4826 
+C 922 4826 282 4026 282 2394 
+C 282 755 922 -90 1888 -90 
+z
+M 1888 646 
+C 1478 646 1171 1056 1171 2394 
+C 1171 3712 1478 4102 1888 4102 
+C 2298 4102 2598 3712 2598 2394 
+C 2598 1056 2298 646 1888 646 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-11" transform="scale(0.015625)"></path>
+<path d="M 4403 5370 
+L 3686 5088 
+C 4026 4403 4493 3680 4986 3085 
+L 1587 3085 
+C 2067 3667 2496 4378 2797 5120 
+L 1965 5357 
+C 1606 4390 954 3488 205 2950 
+C 390 2816 717 2502 858 2342 
+C 992 2451 1120 2573 1248 2707 
+L 1248 2330 
+L 2278 2330 
+C 2144 1402 1798 557 365 90 
+C 544 -77 762 -390 851 -589 
+C 2502 19 2925 1114 3091 2330 
+L 4429 2330 
+C 4378 1024 4314 467 4179 326 
+C 4109 262 4038 243 3923 243 
+C 3763 243 3430 243 3078 275 
+C 3213 58 3315 -269 3328 -499 
+C 3706 -512 4077 -512 4301 -480 
+C 4544 -454 4723 -384 4883 -179 
+C 5107 90 5184 845 5248 2752 
+L 5248 2771 
+C 5370 2637 5491 2515 5606 2400 
+C 5747 2605 6035 2906 6227 3053 
+C 5562 3603 4794 4550 4403 5370 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-2b87" transform="scale(0.015625)"></path>
+<path d="M 250 480 
+L 435 -282 
+C 1024 -38 1773 275 2477 589 
+C 2342 320 2182 77 1997 -128 
+C 2182 -230 2547 -474 2669 -595 
+C 3142 6 3443 787 3642 1715 
+C 3802 1395 3987 1094 4192 819 
+C 3885 474 3520 205 3117 0 
+C 3283 -115 3546 -403 3661 -576 
+C 4032 -371 4378 -96 4685 243 
+C 5005 -77 5363 -346 5766 -550 
+C 5875 -358 6106 -70 6272 70 
+C 5856 256 5478 518 5146 845 
+C 5562 1485 5882 2285 6067 3245 
+L 5600 3424 
+L 5466 3398 
+L 5101 3398 
+C 5242 3910 5402 4512 5530 5043 
+L 2573 5043 
+L 2573 4326 
+L 3200 4326 
+C 3136 2912 2976 1677 2560 755 
+L 2432 1286 
+C 1632 973 794 653 250 480 
+z
+M 3949 4326 
+L 4589 4326 
+C 4454 3757 4294 3162 4154 2739 
+L 5210 2739 
+C 5075 2240 4883 1798 4646 1414 
+C 4301 1875 4032 2406 3834 2970 
+C 3885 3398 3923 3853 3949 4326 
+z
+M 358 2643 
+C 461 2694 621 2739 1216 2810 
+C 986 2477 787 2221 685 2112 
+C 474 1869 333 1728 160 1690 
+C 243 1504 358 1165 397 1024 
+C 563 1139 832 1248 2477 1722 
+C 2451 1882 2438 2170 2445 2368 
+L 1510 2118 
+C 1914 2624 2304 3194 2624 3763 
+L 2003 4154 
+C 1894 3923 1766 3686 1632 3469 
+L 1062 3418 
+C 1434 3930 1786 4557 2035 5146 
+L 1338 5478 
+C 1101 4723 653 3923 506 3718 
+C 365 3514 256 3373 115 3341 
+C 205 3142 320 2790 358 2643 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-7bd2" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-27"></use>
+<use transform="translate(56.59375 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-46"></use>
+<use transform="translate(114.6875 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-2f"></use>
+<use transform="translate(189.59375 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-30"></use>
+<use transform="translate(266.59375 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-16"></use>
+<use transform="translate(325.59375 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-11"></use>
+<use transform="translate(384.59375 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+<use transform="translate(407.296875 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-2b87"></use>
+<use transform="translate(507.296875 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-7bd2"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_23">
+<!-- ≤12 岁（ppb） -->
+<g style="fill: #1e1918" transform="translate(338.173102 40.93125) scale(0.105 -0.105)">
+<defs>
+<path d="M 5606 339 
+L 851 2259 
+L 627 1702 
+L 5389 -218 
+L 5606 339 
+z
+M 2362 3187 
+L 2362 3206 
+L 5638 4525 
+L 5389 5133 
+L 634 3206 
+L 634 3187 
+L 5389 1261 
+L 5638 1869 
+L 2362 3187 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-f6a3" transform="scale(0.015625)"></path>
+<path d="M 525 0 
+L 3373 0 
+L 3373 768 
+L 2483 768 
+L 2483 4742 
+L 1786 4742 
+C 1485 4550 1165 4429 685 4346 
+L 685 3757 
+L 1549 3757 
+L 1549 768 
+L 525 768 
+L 525 0 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-12" transform="scale(0.015625)"></path>
+<path d="M 275 0 
+L 3450 0 
+L 3450 794 
+L 2426 794 
+C 2202 794 1888 768 1645 736 
+C 2509 1587 3226 2509 3226 3366 
+C 3226 4250 2630 4826 1734 4826 
+C 1088 4826 666 4576 224 4102 
+L 749 3597 
+C 986 3859 1267 4083 1613 4083 
+C 2067 4083 2323 3789 2323 3322 
+C 2323 2586 1568 1696 275 544 
+L 275 0 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-13" transform="scale(0.015625)"></path>
+<path d="M 768 5152 
+L 768 3507 
+L 2310 3507 
+C 1946 2963 1235 2387 493 2080 
+C 646 1933 877 1645 992 1466 
+C 1408 1658 1811 1920 2170 2227 
+L 4474 2227 
+C 4186 1760 3782 1376 3302 1069 
+C 3021 1357 2630 1683 2317 1920 
+L 1728 1549 
+C 2029 1306 2374 992 2630 717 
+C 2003 442 1286 250 512 134 
+C 672 -32 896 -384 973 -582 
+C 3002 -192 4787 730 5574 2605 
+L 5037 2925 
+L 4896 2899 
+L 2842 2899 
+C 2970 3046 3085 3206 3187 3360 
+L 2752 3507 
+L 5702 3507 
+L 5702 5152 
+L 4870 5152 
+L 4870 4186 
+L 3616 4186 
+L 3616 5446 
+L 2822 5446 
+L 2822 4186 
+L 1562 4186 
+L 1562 5152 
+L 768 5152 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-3e31" transform="scale(0.015625)"></path>
+<path d="M 4243 2432 
+C 4243 1062 4813 38 5504 -640 
+L 6112 -371 
+C 5472 320 4966 1203 4966 2432 
+C 4966 3661 5472 4544 6112 5235 
+L 5504 5504 
+C 4813 4826 4243 3802 4243 2432 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-e6ae" transform="scale(0.015625)"></path>
+<path d="M 506 -1376 
+L 1446 -1376 
+L 1446 -282 
+L 1414 301 
+C 1683 51 1990 -90 2304 -90 
+C 3091 -90 3827 621 3827 1850 
+C 3827 2950 3296 3674 2419 3674 
+C 2029 3674 1664 3469 1363 3213 
+L 1344 3213 
+L 1274 3584 
+L 506 3584 
+L 506 -1376 
+z
+M 2099 685 
+C 1901 685 1677 755 1446 954 
+L 1446 2534 
+C 1690 2778 1907 2899 2150 2899 
+C 2643 2899 2861 2522 2861 1837 
+C 2861 1056 2522 685 2099 685 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-51" transform="scale(0.015625)"></path>
+<path d="M 2304 -90 
+C 3091 -90 3827 621 3827 1856 
+C 3827 2950 3296 3674 2413 3674 
+C 2061 3674 1702 3501 1414 3245 
+L 1446 3821 
+L 1446 5107 
+L 506 5107 
+L 506 0 
+L 1242 0 
+L 1318 378 
+L 1350 378 
+C 1638 77 1984 -90 2304 -90 
+z
+M 2099 685 
+C 1901 685 1664 755 1446 954 
+L 1446 2534 
+C 1690 2778 1907 2899 2150 2899 
+C 2643 2899 2861 2522 2861 1837 
+C 2861 1056 2522 685 2099 685 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-43" transform="scale(0.015625)"></path>
+<path d="M 2157 2432 
+C 2157 3802 1587 4826 896 5504 
+L 288 5235 
+C 928 4544 1434 3661 1434 2432 
+C 1434 1203 928 320 288 -371 
+L 896 -640 
+C 1587 38 2157 1062 2157 2432 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-e6af" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-f6a3"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-12"></use>
+<use transform="translate(159 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-13"></use>
+<use transform="translate(218 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+<use transform="translate(240.703125 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-3e31"></use>
+<use transform="translate(340.703125 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-e6ae"></use>
+<use transform="translate(440.703125 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-51"></use>
+<use transform="translate(505.109375 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-51"></use>
+<use transform="translate(569.515625 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-43"></use>
+<use transform="translate(633.921875 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-e6af"></use>
+</g>
+</g>
+<g id="fig9_feno_grade-text_24">
+<!-- ＞12 岁（ppb） -->
+<g style="fill: #1e1918" transform="translate(635.101102 40.93125) scale(0.105 -0.105)">
+<defs>
+<path d="M 5754 2438 
+L 1018 4922 
+L 710 4346 
+L 4378 2438 
+L 4378 2413 
+L 710 506 
+L 1018 -70 
+L 5754 2413 
+L 5754 2438 
+z
+" id="fig9_feno_grade-NotoSansCJKsc-Bold-e6c4" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-e6c4"></use>
+<use transform="translate(100 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-12"></use>
+<use transform="translate(159 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-13"></use>
+<use transform="translate(218 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-1"></use>
+<use transform="translate(240.703125 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-3e31"></use>
+<use transform="translate(340.703125 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-e6ae"></use>
+<use transform="translate(440.703125 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-51"></use>
+<use transform="translate(505.109375 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-51"></use>
+<use transform="translate(569.515625 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-43"></use>
+<use transform="translate(633.921875 0)" xlink:href="#fig9_feno_grade-NotoSansCJKsc-Bold-e6af"></use>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clippath id="fig9_feno_grade-pd489656877">
+<rect height="167.04" width="826.488" x="7.2" y="7.2"></rect>
+</clippath>
+</defs>
+</svg>

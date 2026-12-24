@@ -1,0 +1,3610 @@
+<svg aria-label="图9 肺容量与气道阻力指标在常见疾病中的表现" class="fx-w" data-n="283.1" role="img" version="1.1" viewbox="19.200 20.640 802.560 227.760" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:rdf xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<cc:work>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+<dc:date>2026-12-22T16:48:54.783702</dc:date>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:agent>
+<dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+</cc:agent>
+</dc:creator>
+</cc:work>
+</rdf:rdf>
+</metadata>
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="fig14_lung_patterns-figure_1">
+<g id="fig14_lung_patterns-patch_1">
+<path d="M 0 270.051875 
+L 840.96 270.051875 
+L 840.96 0 
+L 0 0 
+z
+" style="fill: none"></path>
+</g>
+<g id="fig14_lung_patterns-axes_1">
+<g id="fig14_lung_patterns-patch_2">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 20.16 226.08 
+L 224.424 226.08 
+L 224.424 192.96 
+L 20.16 192.96 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_3">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 226.944 226.08 
+L 352.728 226.08 
+L 352.728 192.96 
+L 226.944 192.96 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_4">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 355.176 226.08 
+L 450.864 226.08 
+L 450.864 192.96 
+L 355.176 192.96 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_5">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 453.384 226.08 
+L 549.072 226.08 
+L 549.072 192.96 
+L 453.384 192.96 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_6">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 551.592 226.08 
+L 647.28 226.08 
+L 647.28 192.96 
+L 551.592 192.96 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_7">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 649.8 226.08 
+L 735.48 226.08 
+L 735.48 192.96 
+L 649.8 192.96 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_8">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 738.072 226.08 
+L 820.8 226.08 
+L 820.8 192.96 
+L 738.072 192.96 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_9">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 20.16 192.96 
+L 224.424 192.96 
+L 224.424 159.84 
+L 20.16 159.84 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_10">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 226.944 192.96 
+L 352.728 192.96 
+L 352.728 159.84 
+L 226.944 159.84 
+z
+" style="fill: #ece0cb; stroke: #b8af9e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_11">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 355.176 192.96 
+L 450.864 192.96 
+L 450.864 159.84 
+L 355.176 159.84 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_12">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 453.384 192.96 
+L 549.072 192.96 
+L 549.072 159.84 
+L 453.384 159.84 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_13">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 551.592 192.96 
+L 647.28 192.96 
+L 647.28 159.84 
+L 551.592 159.84 
+z
+" style="fill: #ece0cb; stroke: #b8af9e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_14">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 649.8 192.96 
+L 735.48 192.96 
+L 735.48 159.84 
+L 649.8 159.84 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_15">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 738.072 192.96 
+L 820.8 192.96 
+L 820.8 159.84 
+L 738.072 159.84 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_16">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 20.16 159.84 
+L 224.424 159.84 
+L 224.424 126.72 
+L 20.16 126.72 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_17">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 226.944 159.84 
+L 352.728 159.84 
+L 352.728 126.72 
+L 226.944 126.72 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_18">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 355.176 159.84 
+L 450.864 159.84 
+L 450.864 126.72 
+L 355.176 126.72 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_19">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 453.384 159.84 
+L 549.072 159.84 
+L 549.072 126.72 
+L 453.384 126.72 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_20">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 551.592 159.84 
+L 647.28 159.84 
+L 647.28 126.72 
+L 551.592 126.72 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_21">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 649.8 159.84 
+L 735.48 159.84 
+L 735.48 126.72 
+L 649.8 126.72 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_22">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 738.072 159.84 
+L 820.8 159.84 
+L 820.8 126.72 
+L 738.072 126.72 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_23">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 20.16 126.72 
+L 224.424 126.72 
+L 224.424 93.6 
+L 20.16 93.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_24">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 226.944 126.72 
+L 352.728 126.72 
+L 352.728 93.6 
+L 226.944 93.6 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_25">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 355.176 126.72 
+L 450.864 126.72 
+L 450.864 93.6 
+L 355.176 93.6 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_26">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 453.384 126.72 
+L 549.072 126.72 
+L 549.072 93.6 
+L 453.384 93.6 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_27">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 551.592 126.72 
+L 647.28 126.72 
+L 647.28 93.6 
+L 551.592 93.6 
+z
+" style="fill: #e1e3d2; stroke: #b0b1a4; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_28">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 649.8 126.72 
+L 735.48 126.72 
+L 735.48 93.6 
+L 649.8 93.6 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_29">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 738.072 126.72 
+L 820.8 126.72 
+L 820.8 93.6 
+L 738.072 93.6 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_30">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 20.16 93.6 
+L 224.424 93.6 
+L 224.424 60.48 
+L 20.16 60.48 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_31">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 226.944 93.6 
+L 352.728 93.6 
+L 352.728 60.48 
+L 226.944 60.48 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_32">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 355.176 93.6 
+L 450.864 93.6 
+L 450.864 60.48 
+L 355.176 60.48 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_33">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 453.384 93.6 
+L 549.072 93.6 
+L 549.072 60.48 
+L 453.384 60.48 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_34">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 551.592 93.6 
+L 647.28 93.6 
+L 647.28 60.48 
+L 551.592 60.48 
+z
+" style="fill: #f4d2cb; stroke: #bea49e; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_35">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 649.8 93.6 
+L 735.48 93.6 
+L 735.48 60.48 
+L 649.8 60.48 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_36">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 738.072 93.6 
+L 820.8 93.6 
+L 820.8 60.48 
+L 738.072 60.48 
+z
+" style="fill: #fef6ec; stroke: #c6c0b8; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_37">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 20.16 53.28 
+L 224.424 53.28 
+L 224.424 21.6 
+L 20.16 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_38">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 226.944 53.28 
+L 352.728 53.28 
+L 352.728 21.6 
+L 226.944 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_39">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 355.176 53.28 
+L 450.864 53.28 
+L 450.864 21.6 
+L 355.176 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_40">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 453.384 53.28 
+L 549.072 53.28 
+L 549.072 21.6 
+L 453.384 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_41">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 551.592 53.28 
+L 647.28 53.28 
+L 647.28 21.6 
+L 551.592 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_42">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 649.8 53.28 
+L 735.48 53.28 
+L 735.48 21.6 
+L 649.8 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-patch_43">
+<path clip-path="url(#fig14_lung_patterns-p4eb62977d8)" d="M 738.072 53.28 
+L 820.8 53.28 
+L 820.8 21.6 
+L 738.072 21.6 
+z
+" style="fill: #eee7dd; stroke: #bab4ac; stroke-width: 1.2; stroke-linejoin: miter"></path>
+</g>
+<g id="fig14_lung_patterns-text_1">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(121.043328 209.52) scale(0.11 -0.11)">
+<defs>
+<path id="fig14_lung_patterns-NotoSansCJKsc-Bold-1" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_2">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(288.587328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_3">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(401.771328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_4">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(499.979328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_5">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(598.187328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_6">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(691.391328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_7">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(778.187328 209.52) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_8">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(121.043328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_9">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(288.587328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_10">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(401.771328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_11">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(499.979328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_12">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(598.187328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_13">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(691.391328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_14">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(778.187328 176.4) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_15">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(121.043328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_16">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(288.587328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_17">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(401.771328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_18">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(499.979328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_19">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(598.187328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_20">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(691.391328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_21">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(778.187328 143.28) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_22">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(121.043328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_23">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(288.587328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_24">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(401.771328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_25">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(499.979328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_26">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(598.187328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_27">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(691.391328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_28">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(778.187328 110.16) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_29">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(121.043328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_30">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(288.587328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_31">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(401.771328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_32">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(499.979328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_33">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(598.187328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_34">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(691.391328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_35">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(778.187328 77.04) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_36">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(121.100086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_37">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(288.644086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_38">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(401.828086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_39">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(500.036086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_40">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(598.244086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_41">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(691.448086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_42">
+<!-- -->
+<g style="fill: #1e1918" transform="translate(778.244086 37.44) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_43">
+<!-- 间质性肺疾病 -->
+<g style="fill: #1e1918" transform="translate(89.256 213.7) scale(0.11 -0.11)">
+<defs>
+<path d="M 454 3898 
+L 454 -563 
+L 1248 -563 
+L 1248 3898 
+L 454 3898 
+z
+M 544 5024 
+C 838 4717 1165 4294 1299 4013 
+L 1946 4429 
+C 1798 4717 1446 5114 1152 5395 
+L 544 5024 
+z
+M 2586 1805 
+L 3821 1805 
+L 3821 1190 
+L 2586 1190 
+L 2586 1805 
+z
+M 2586 3027 
+L 3821 3027 
+L 3821 2419 
+L 2586 2419 
+L 2586 3027 
+z
+M 1901 3642 
+L 1901 576 
+L 4538 576 
+L 4538 3642 
+L 1901 3642 
+z
+M 2170 5120 
+L 2170 4403 
+L 5210 4403 
+L 5210 256 
+C 5210 179 5184 147 5101 147 
+C 5030 147 4787 141 4589 154 
+C 4678 -32 4774 -333 4806 -531 
+C 5210 -531 5510 -518 5728 -403 
+C 5939 -282 6003 -102 6003 256 
+L 6003 5120 
+L 2170 5120 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-a811" transform="scale(0.015625)"></path>
+<path d="M 3853 269 
+C 4448 38 5210 -320 5632 -570 
+L 6176 -58 
+C 5728 160 4979 499 4384 717 
+L 3853 269 
+z
+M 3424 2042 
+L 3424 1555 
+C 3424 1133 3296 467 1338 19 
+C 1523 -134 1760 -410 1862 -570 
+C 3942 13 4230 896 4230 1536 
+L 4230 2042 
+L 3424 2042 
+z
+M 1882 2963 
+L 1882 717 
+L 2650 717 
+L 2650 2259 
+L 4941 2259 
+L 4941 666 
+L 5754 666 
+L 5754 2963 
+L 3994 2963 
+L 4058 3418 
+L 6131 3418 
+L 6131 4090 
+L 4122 4090 
+L 4160 4602 
+C 4742 4672 5286 4762 5766 4864 
+L 5165 5478 
+C 4122 5235 2349 5082 800 5024 
+L 800 3200 
+C 800 2221 755 832 147 -115 
+C 333 -186 672 -378 819 -499 
+C 1459 518 1555 2125 1555 3200 
+L 1555 3418 
+L 3290 3418 
+L 3251 2963 
+L 1882 2963 
+z
+M 3328 4090 
+L 1555 4090 
+L 1555 4390 
+C 2138 4416 2746 4454 3341 4512 
+L 3328 4090 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-984f" transform="scale(0.015625)"></path>
+<path d="M 2163 358 
+L 2163 -371 
+L 6170 -371 
+L 6170 358 
+L 4659 358 
+L 4659 1645 
+L 5830 1645 
+L 5830 2362 
+L 4659 2362 
+L 4659 3418 
+L 5971 3418 
+L 5971 4141 
+L 4659 4141 
+L 4659 5402 
+L 3891 5402 
+L 3891 4141 
+L 3373 4141 
+C 3437 4429 3488 4730 3533 5030 
+L 2784 5146 
+C 2720 4595 2611 4045 2451 3571 
+C 2355 3827 2221 4134 2093 4378 
+L 1722 4224 
+L 1722 5440 
+L 954 5440 
+L 954 4128 
+L 416 4205 
+C 371 3674 256 2957 102 2528 
+L 672 2323 
+C 806 2784 922 3475 954 4013 
+L 954 -570 
+L 1722 -570 
+L 1722 3821 
+C 1830 3552 1926 3277 1965 3085 
+L 2323 3251 
+C 2266 3117 2202 2989 2131 2880 
+C 2317 2803 2662 2630 2816 2528 
+C 2950 2771 3072 3078 3181 3418 
+L 3891 3418 
+L 3891 2362 
+L 2643 2362 
+L 2643 1645 
+L 3891 1645 
+L 3891 358 
+L 2163 358 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-44ea" transform="scale(0.015625)"></path>
+<path d="M 550 5210 
+L 550 2867 
+C 550 1926 531 634 147 -256 
+C 320 -320 621 -480 755 -595 
+C 1005 -6 1126 781 1178 1542 
+L 1754 1542 
+L 1754 256 
+C 1754 179 1728 154 1658 154 
+C 1587 154 1376 147 1171 160 
+C 1261 -32 1350 -371 1363 -563 
+C 1754 -563 2010 -544 2202 -422 
+C 2394 -301 2445 -83 2445 250 
+L 2445 5210 
+L 550 5210 
+z
+M 1222 4512 
+L 1754 4512 
+L 1754 3744 
+L 1222 3744 
+L 1222 4512 
+z
+M 1222 3053 
+L 1754 3053 
+L 1754 2253 
+L 1216 2253 
+L 1222 2874 
+L 1222 3053 
+z
+M 2771 3450 
+L 2771 390 
+L 3462 390 
+L 3462 2746 
+L 3987 2746 
+L 3987 -582 
+L 4717 -582 
+L 4717 2746 
+L 5325 2746 
+L 5325 1165 
+C 5325 1101 5306 1082 5242 1082 
+C 5184 1082 5005 1082 4813 1088 
+C 4909 877 4998 550 5018 333 
+C 5350 333 5600 339 5798 467 
+C 5990 595 6035 826 6035 1139 
+L 6035 3450 
+L 4717 3450 
+L 4717 3968 
+L 6195 3968 
+L 6195 4685 
+L 4717 4685 
+L 4717 5370 
+L 3987 5370 
+L 3987 4685 
+L 2573 4685 
+L 2573 3968 
+L 3987 3968 
+L 3987 3450 
+L 2771 3450 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-f4d8" transform="scale(0.015625)"></path>
+<path d="M 2797 4077 
+C 2637 3475 2355 2867 1990 2483 
+C 2163 2394 2477 2189 2618 2074 
+C 2771 2259 2925 2496 3059 2758 
+L 3680 2758 
+L 3680 2074 
+L 3680 2042 
+L 2125 2042 
+L 2125 1344 
+L 3558 1344 
+C 3379 858 2925 352 1837 -13 
+C 2022 -160 2259 -429 2355 -589 
+C 3347 -211 3878 282 4160 800 
+C 4518 179 5037 -275 5766 -531 
+C 5862 -339 6080 -51 6234 90 
+C 5453 294 4909 736 4589 1344 
+L 6099 1344 
+L 6099 2042 
+L 4454 2042 
+L 4454 2067 
+L 4454 2758 
+L 5901 2758 
+L 5901 3437 
+L 3360 3437 
+C 3424 3597 3475 3757 3520 3917 
+L 2797 4077 
+z
+M 3245 5331 
+C 3302 5165 3373 4966 3430 4781 
+L 1152 4781 
+L 1152 3539 
+C 1030 3776 883 4032 762 4243 
+L 154 3994 
+C 352 3622 589 3136 685 2835 
+L 1152 3046 
+L 1152 2829 
+L 1146 2323 
+C 762 2125 403 1939 147 1824 
+L 371 1120 
+L 1075 1555 
+C 986 941 787 326 365 -154 
+C 550 -243 883 -480 1024 -621 
+C 1805 288 1926 1779 1926 2822 
+L 1926 4083 
+L 6182 4083 
+L 6182 4781 
+L 4275 4781 
+C 4211 4992 4109 5267 4019 5485 
+L 3245 5331 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-6a9c" transform="scale(0.015625)"></path>
+<path d="M 2157 2605 
+L 2157 -563 
+L 2842 -563 
+L 2842 717 
+C 2982 589 3168 384 3251 243 
+C 3648 480 3910 774 4077 1094 
+C 4346 838 4621 550 4774 358 
+L 5248 781 
+C 5043 1030 4621 1421 4294 1690 
+L 4333 1952 
+L 5248 1952 
+L 5248 192 
+C 5248 122 5222 96 5133 96 
+C 5050 90 4774 90 4518 102 
+C 4621 -77 4730 -365 4762 -570 
+C 5171 -570 5466 -557 5696 -448 
+C 5914 -333 5978 -141 5978 186 
+L 5978 2605 
+L 4352 2605 
+L 4352 3059 
+L 6112 3059 
+L 6112 3706 
+L 2112 3706 
+L 2112 3059 
+L 3648 3059 
+L 3648 2605 
+L 2157 2605 
+z
+M 2842 781 
+L 2842 1952 
+L 3629 1952 
+C 3578 1523 3398 1069 2842 781 
+z
+M 3251 5318 
+L 3405 4749 
+L 1216 4749 
+L 1216 3213 
+C 1133 3520 960 3910 781 4224 
+L 230 3955 
+C 422 3565 608 3053 666 2726 
+L 1216 3027 
+L 1216 2842 
+C 1216 2650 1216 2451 1203 2246 
+C 813 2054 442 1882 173 1766 
+L 397 1043 
+C 627 1171 864 1312 1101 1453 
+C 992 915 774 384 358 -38 
+C 506 -128 800 -403 909 -550 
+C 1798 333 1946 1805 1946 2835 
+L 1946 4064 
+L 6176 4064 
+L 6176 4749 
+L 4320 4749 
+C 4256 4979 4166 5254 4083 5478 
+L 3251 5318 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-6aab" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-a811"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-984f"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-44ea"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-f4d8"></use>
+<use transform="translate(400 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-6a9c"></use>
+<use transform="translate(500 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-6aab"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_44">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(284.882656 213.7) scale(0.11 -0.11)">
+<defs>
+<path d="M 294 1600 
+L 5421 1600 
+L 5421 1997 
+L 294 1997 
+L 294 1600 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-2d2" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_45">
+<!-- 通常不变 -->
+<g style="fill: #416c42" transform="translate(381.056 213.7) scale(0.11 -0.11)">
+<defs>
+<path d="M 294 4749 
+C 672 4416 1184 3949 1414 3648 
+L 1965 4173 
+C 1715 4461 1190 4902 813 5210 
+L 294 4749 
+z
+M 1754 2989 
+L 211 2989 
+L 211 2278 
+L 1018 2278 
+L 1018 749 
+C 742 621 442 384 160 102 
+L 627 -544 
+C 902 -154 1210 230 1414 230 
+C 1549 230 1760 32 2016 -115 
+C 2464 -371 2989 -442 3782 -442 
+C 4467 -442 5536 -403 6035 -378 
+C 6048 -179 6157 166 6240 358 
+C 5568 269 4499 211 3808 211 
+C 3110 211 2534 250 2118 499 
+C 1965 589 1850 672 1754 736 
+L 1754 2989 
+z
+M 2368 5235 
+L 2368 4653 
+L 4653 4653 
+C 4486 4525 4307 4403 4128 4301 
+C 3834 4422 3533 4538 3283 4627 
+L 2790 4218 
+C 3072 4109 3398 3968 3706 3827 
+L 2310 3827 
+L 2310 512 
+L 3027 512 
+L 3027 1478 
+L 3763 1478 
+L 3763 538 
+L 4448 538 
+L 4448 1478 
+L 5210 1478 
+L 5210 1190 
+C 5210 1120 5184 1094 5114 1094 
+C 5043 1094 4819 1088 4621 1101 
+C 4698 934 4781 678 4813 493 
+C 5197 493 5478 499 5677 602 
+C 5882 704 5939 864 5939 1178 
+L 5939 3827 
+L 5082 3827 
+L 5094 3840 
+L 4755 4013 
+C 5184 4275 5600 4595 5920 4909 
+L 5466 5274 
+L 5318 5235 
+L 2368 5235 
+z
+M 5210 3277 
+L 5210 2931 
+L 4448 2931 
+L 4448 3277 
+L 5210 3277 
+z
+M 3027 2394 
+L 3763 2394 
+L 3763 2035 
+L 3027 2035 
+L 3027 2394 
+z
+M 3027 2931 
+L 3027 3277 
+L 3763 3277 
+L 3763 2931 
+L 3027 2931 
+z
+M 5210 2394 
+L 5210 2035 
+L 4448 2035 
+L 4448 2394 
+L 5210 2394 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-9d60" transform="scale(0.015625)"></path>
+<path d="M 2227 3053 
+L 4141 3053 
+L 4141 2650 
+L 2227 2650 
+L 2227 3053 
+z
+M 877 1728 
+L 877 -288 
+L 1658 -288 
+L 1658 1043 
+L 2874 1043 
+L 2874 -576 
+L 3667 -576 
+L 3667 1043 
+L 4819 1043 
+L 4819 422 
+C 4819 346 4794 326 4691 326 
+C 4602 326 4262 326 3974 339 
+C 4077 141 4186 -154 4224 -358 
+C 4678 -358 5024 -358 5286 -250 
+C 5542 -134 5613 58 5613 410 
+L 5613 1728 
+L 3667 1728 
+L 3667 2112 
+L 4922 2112 
+L 4922 3590 
+L 1491 3590 
+L 1491 2112 
+L 2874 2112 
+L 2874 1728 
+L 877 1728 
+z
+M 4704 5389 
+C 4602 5184 4403 4883 4243 4685 
+L 4589 4563 
+L 3590 4563 
+L 3590 5440 
+L 2797 5440 
+L 2797 4563 
+L 1792 4563 
+L 2125 4710 
+C 2035 4909 1850 5197 1664 5402 
+L 960 5126 
+C 1088 4960 1222 4742 1318 4563 
+L 454 4563 
+L 454 3014 
+L 1190 3014 
+L 1190 3898 
+L 5210 3898 
+L 5210 3014 
+L 5978 3014 
+L 5978 4563 
+L 5005 4563 
+C 5165 4723 5350 4928 5536 5146 
+L 4704 5389 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-417b" transform="scale(0.015625)"></path>
+<path d="M 416 5011 
+L 416 4224 
+L 2982 4224 
+C 2387 3238 1382 2246 211 1690 
+C 378 1517 621 1203 742 998 
+C 1517 1402 2202 1952 2784 2579 
+L 2784 -563 
+L 3622 -563 
+L 3622 2771 
+C 4314 2240 5184 1510 5587 1024 
+L 6240 1619 
+C 5773 2125 4787 2867 4102 3360 
+L 3622 2957 
+L 3622 3629 
+C 3757 3821 3878 4026 3994 4224 
+L 5997 4224 
+L 5997 5011 
+L 416 5011 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2518" transform="scale(0.015625)"></path>
+<path d="M 1203 3994 
+C 1037 3590 730 3181 384 2918 
+C 550 2829 845 2630 979 2515 
+C 1318 2829 1683 3322 1894 3808 
+L 1203 3994 
+z
+M 2643 5338 
+C 2726 5184 2822 4986 2899 4819 
+L 422 4819 
+L 422 4147 
+L 2035 4147 
+L 2035 2368 
+L 2810 2368 
+L 2810 4147 
+L 3571 4147 
+L 3571 2374 
+L 4346 2374 
+L 4346 3610 
+C 4723 3302 5178 2835 5402 2515 
+L 5984 2938 
+C 5754 3232 5293 3680 4883 3987 
+L 4346 3648 
+L 4346 4147 
+L 5984 4147 
+L 5984 4819 
+L 3763 4819 
+C 3674 5018 3520 5306 3392 5510 
+L 2643 5338 
+z
+M 787 2227 
+L 787 1555 
+L 1280 1555 
+C 1587 1139 1958 794 2394 499 
+C 1747 294 1011 166 243 90 
+C 378 -70 550 -397 608 -589 
+C 1523 -461 2400 -262 3181 64 
+C 3904 -262 4762 -474 5734 -589 
+C 5830 -390 6016 -77 6170 83 
+C 5376 154 4646 288 4019 493 
+C 4614 858 5101 1325 5440 1926 
+L 4947 2253 
+L 4826 2227 
+L 787 2227 
+z
+M 2157 1555 
+L 4262 1555 
+C 3981 1261 3622 1018 3206 813 
+C 2790 1018 2438 1267 2157 1555 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2e69" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-9d60"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-417b"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2518"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2e69"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_46">
+<!-- 明显下降 -->
+<g style="fill: #b9121f" transform="translate(479.264 213.7) scale(0.11 -0.11)">
+<defs>
+<path d="M 1978 2803 
+L 1978 1856 
+L 1152 1856 
+L 1152 2803 
+L 1978 2803 
+z
+M 1978 3488 
+L 1152 3488 
+L 1152 4390 
+L 1978 4390 
+L 1978 3488 
+z
+M 442 5088 
+L 442 602 
+L 1152 602 
+L 1152 1158 
+L 2688 1158 
+L 2688 5088 
+L 442 5088 
+z
+M 5267 4467 
+L 5267 3654 
+L 3885 3654 
+L 3885 4467 
+L 5267 4467 
+z
+M 3130 5178 
+L 3130 2861 
+C 3130 1882 3034 685 1946 -109 
+C 2112 -205 2413 -474 2528 -621 
+C 3251 -90 3597 678 3757 1446 
+L 5267 1446 
+L 5267 314 
+C 5267 205 5222 166 5107 166 
+C 4998 160 4608 154 4262 173 
+C 4378 -19 4499 -358 4531 -570 
+C 5069 -570 5440 -550 5690 -429 
+C 5939 -301 6029 -96 6029 307 
+L 6029 5178 
+L 3130 5178 
+z
+M 5267 2963 
+L 5267 2138 
+L 3853 2138 
+C 3878 2387 3885 2630 3885 2854 
+L 3885 2963 
+L 5267 2963 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-4f3a" transform="scale(0.015625)"></path>
+<path d="M 1773 3571 
+L 4595 3571 
+L 4595 3136 
+L 1773 3136 
+L 1773 3571 
+z
+M 1773 4557 
+L 4595 4557 
+L 4595 4128 
+L 1773 4128 
+L 1773 4557 
+z
+M 1018 5146 
+L 1018 2541 
+L 5382 2541 
+L 5382 5146 
+L 1018 5146 
+z
+M 5139 2234 
+C 4973 1837 4653 1306 4403 979 
+L 4992 710 
+C 5242 1030 5542 1504 5792 1952 
+L 5139 2234 
+z
+M 666 1939 
+C 877 1542 1146 998 1261 678 
+L 1882 973 
+C 1754 1286 1472 1805 1254 2189 
+L 666 1939 
+z
+M 3558 2342 
+L 3558 448 
+L 2816 448 
+L 2816 2342 
+L 2086 2342 
+L 2086 448 
+L 192 448 
+L 192 -288 
+L 6208 -288 
+L 6208 448 
+L 4282 448 
+L 4282 2342 
+L 3558 2342 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-4f81" transform="scale(0.015625)"></path>
+<path d="M 333 4966 
+L 333 4192 
+L 2656 4192 
+L 2656 -557 
+L 3482 -557 
+L 3482 2502 
+C 4134 2131 4864 1664 5235 1325 
+L 5805 2029 
+C 5312 2432 4314 2989 3616 3334 
+L 3482 3174 
+L 3482 4192 
+L 6074 4192 
+L 6074 4966 
+L 333 4966 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2516" transform="scale(0.015625)"></path>
+<path d="M 4826 4301 
+C 4666 4090 4474 3904 4250 3731 
+C 4026 3898 3840 4077 3693 4282 
+L 3706 4301 
+L 4826 4301 
+z
+M 3654 5427 
+C 3392 4947 2931 4390 2266 3981 
+C 2419 3866 2650 3610 2752 3450 
+C 2925 3571 3091 3699 3238 3834 
+C 3366 3667 3507 3514 3667 3373 
+C 3226 3149 2720 2976 2195 2874 
+C 2330 2726 2496 2438 2566 2259 
+C 3181 2413 3757 2630 4262 2931 
+C 4717 2656 5242 2458 5837 2336 
+C 5939 2528 6131 2816 6291 2963 
+C 5766 3040 5286 3181 4877 3366 
+C 5286 3725 5626 4166 5850 4698 
+L 5376 4928 
+L 5254 4896 
+L 4173 4896 
+C 4256 5024 4333 5152 4410 5280 
+L 3654 5427 
+z
+M 2682 2246 
+L 2682 1587 
+L 4019 1587 
+L 4019 960 
+L 3322 960 
+L 3430 1370 
+L 2739 1453 
+C 2656 1075 2522 614 2406 301 
+L 2714 301 
+L 4019 294 
+L 4019 -570 
+L 4755 -570 
+L 4755 294 
+L 6074 294 
+L 6074 960 
+L 4755 960 
+L 4755 1587 
+L 5920 1587 
+L 5920 2246 
+L 4755 2246 
+L 4755 2611 
+L 4019 2611 
+L 4019 2246 
+L 2682 2246 
+z
+M 416 5184 
+L 416 -550 
+L 1088 -550 
+L 1088 4499 
+L 1619 4499 
+C 1498 4077 1344 3558 1197 3174 
+C 1619 2720 1728 2304 1728 1997 
+C 1734 1805 1696 1670 1606 1613 
+C 1555 1574 1485 1555 1408 1555 
+C 1325 1555 1222 1555 1094 1568 
+C 1203 1382 1261 1094 1267 909 
+C 1427 902 1587 902 1715 922 
+C 1869 947 1990 986 2099 1062 
+C 2310 1216 2406 1504 2406 1914 
+C 2406 2298 2317 2746 1869 3258 
+C 2074 3744 2310 4384 2496 4928 
+L 1990 5216 
+L 1882 5184 
+L 416 5184 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-a879" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4f3a"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4f81"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2516"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-a879"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_47">
+<!-- 通常增加 -->
+<g style="fill: #b9121f" transform="translate(577.472 213.7) scale(0.11 -0.11)">
+<defs>
+<path d="M 3021 3770 
+C 3187 3488 3341 3110 3379 2861 
+L 3802 3027 
+C 3757 3270 3590 3635 3418 3910 
+L 3021 3770 
+z
+M 179 966 
+L 422 205 
+C 966 422 1638 691 2259 954 
+L 2118 1632 
+L 1581 1440 
+L 1581 3206 
+L 2150 3206 
+L 2150 3910 
+L 1581 3910 
+L 1581 5350 
+L 877 5350 
+L 877 3910 
+L 288 3910 
+L 288 3206 
+L 877 3206 
+L 877 1190 
+C 614 1101 378 1024 179 966 
+z
+M 2362 4512 
+L 2362 2285 
+L 5926 2285 
+L 5926 4512 
+L 5184 4512 
+L 5683 5210 
+L 4883 5453 
+C 4774 5171 4576 4781 4410 4512 
+L 3418 4512 
+L 3846 4710 
+C 3750 4922 3565 5229 3386 5446 
+L 2733 5184 
+C 2880 4979 3027 4717 3123 4512 
+L 2362 4512 
+z
+M 2970 4013 
+L 3840 4013 
+L 3840 2790 
+L 2970 2790 
+L 2970 4013 
+z
+M 4403 4013 
+L 5280 4013 
+L 5280 2790 
+L 4403 2790 
+L 4403 4013 
+z
+M 3360 589 
+L 4928 589 
+L 4928 294 
+L 3360 294 
+L 3360 589 
+z
+M 3360 1114 
+L 3360 1459 
+L 4928 1459 
+L 4928 1114 
+L 3360 1114 
+z
+M 2669 2016 
+L 2669 -570 
+L 3360 -570 
+L 3360 -262 
+L 4928 -262 
+L 4928 -570 
+L 5658 -570 
+L 5658 2016 
+L 2669 2016 
+z
+M 4813 3898 
+C 4730 3635 4563 3251 4429 3014 
+L 4787 2867 
+C 4934 3091 5107 3437 5280 3738 
+L 4813 3898 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-360d" transform="scale(0.015625)"></path>
+<path d="M 3578 4704 
+L 3578 -442 
+L 4314 -442 
+L 4314 6 
+L 5139 6 
+L 5139 -397 
+L 5907 -397 
+L 5907 4704 
+L 3578 4704 
+z
+M 4314 742 
+L 4314 3962 
+L 5139 3962 
+L 5139 742 
+L 4314 742 
+z
+M 1082 5344 
+L 1075 4288 
+L 320 4288 
+L 320 3539 
+L 1069 3539 
+C 1024 2029 851 806 128 -13 
+C 320 -128 576 -390 691 -576 
+C 1523 378 1747 1818 1811 3539 
+L 2464 3539 
+C 2419 1389 2368 595 2240 422 
+C 2176 326 2118 301 2022 301 
+C 1907 301 1677 307 1421 326 
+C 1549 109 1632 -224 1638 -442 
+C 1939 -454 2221 -454 2413 -416 
+C 2624 -371 2765 -301 2912 -83 
+C 3117 211 3162 1203 3213 3936 
+C 3219 4038 3219 4288 3219 4288 
+L 1830 4288 
+L 1837 5344 
+L 1082 5344 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2c76" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-9d60"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-417b"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2c76"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_48">
+<!-- 通常增加 -->
+<g style="fill: #b9121f" transform="translate(670.64 213.7) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-9d60"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-417b"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2c76"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_49">
+<!-- 明显下降 -->
+<g style="fill: #b9121f" transform="translate(757.4 213.7) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4f3a"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4f81"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2516"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-a879"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_50">
+<!-- 感染后 BO -->
+<g style="fill: #1e1918" transform="translate(96.527172 180.58) scale(0.11 -0.11)">
+<defs>
+<path d="M 1581 3942 
+L 1581 3430 
+L 3558 3430 
+L 3558 3942 
+L 1581 3942 
+z
+M 1613 1235 
+L 1613 301 
+C 1613 -301 1850 -480 2746 -480 
+C 2925 -480 3770 -480 3962 -480 
+C 4710 -480 4928 -269 5024 595 
+C 4813 634 4480 736 4320 838 
+C 4282 198 4230 115 3910 115 
+C 3693 115 2989 115 2822 115 
+C 2451 115 2394 134 2394 314 
+L 2394 1235 
+L 1613 1235 
+z
+M 2643 1286 
+C 2912 992 3264 595 3424 346 
+L 4064 666 
+C 3885 902 3514 1293 3245 1555 
+L 2643 1286 
+z
+M 4794 1043 
+C 5030 640 5318 96 5434 -224 
+L 6170 26 
+C 6022 352 5715 877 5478 1261 
+L 4794 1043 
+z
+M 826 1146 
+C 685 762 442 288 211 -32 
+L 934 -320 
+C 1133 13 1350 518 1510 902 
+L 826 1146 
+z
+M 2208 2650 
+L 2906 2650 
+L 2906 2176 
+L 2208 2176 
+L 2208 2650 
+z
+M 1594 3162 
+L 1594 1670 
+L 3494 1670 
+L 3494 1888 
+C 3642 1760 3853 1542 3949 1427 
+C 4122 1536 4288 1658 4448 1798 
+C 4685 1517 4992 1357 5370 1357 
+C 5907 1357 6131 1587 6227 2496 
+C 6048 2547 5792 2675 5638 2816 
+C 5606 2266 5555 2042 5402 2042 
+C 5235 2042 5088 2131 4960 2304 
+C 5344 2752 5670 3296 5894 3898 
+L 5203 4064 
+C 5069 3680 4877 3322 4640 3008 
+C 4544 3347 4474 3763 4429 4230 
+L 6099 4230 
+L 6099 4845 
+L 5517 4845 
+L 5683 4966 
+C 5530 5114 5242 5325 5024 5466 
+L 4576 5152 
+C 4698 5062 4838 4954 4966 4845 
+L 4390 4845 
+L 4384 5440 
+L 3661 5440 
+L 3674 4845 
+L 717 4845 
+L 717 3872 
+C 717 3226 666 2330 186 1683 
+C 339 1606 640 1350 755 1216 
+C 1312 1952 1427 3078 1427 3859 
+L 1427 4230 
+L 3718 4230 
+C 3782 3520 3898 2893 4096 2413 
+C 3910 2246 3706 2106 3494 1984 
+L 3494 3162 
+L 1594 3162 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-468a" transform="scale(0.015625)"></path>
+<path d="M 198 4019 
+C 570 3904 1062 3699 1306 3558 
+L 1626 4115 
+C 1363 4250 864 4429 506 4525 
+L 198 4019 
+z
+M 685 4915 
+C 1056 4800 1555 4602 1811 4461 
+L 2106 5005 
+C 1837 5139 1331 5318 966 5408 
+L 685 4915 
+z
+M 339 2534 
+L 902 2035 
+C 1267 2400 1658 2810 2029 3213 
+L 1562 3674 
+C 1146 3238 672 2797 339 2534 
+z
+M 3200 5434 
+C 3200 5190 3194 4966 3174 4762 
+L 2214 4762 
+L 2214 4083 
+L 3053 4083 
+C 2867 3430 2483 2995 1786 2726 
+C 1939 2605 2227 2298 2317 2157 
+C 2496 2246 2656 2342 2803 2445 
+L 2803 1894 
+L 346 1894 
+L 346 1216 
+L 2246 1216 
+C 1715 742 941 333 179 115 
+C 346 -38 570 -320 685 -506 
+C 1453 -224 2227 269 2803 864 
+L 2803 -570 
+L 3584 -570 
+L 3584 870 
+C 4160 288 4941 -198 5715 -467 
+C 5830 -275 6054 26 6227 179 
+C 5472 384 4704 762 4173 1216 
+L 6061 1216 
+L 6061 1894 
+L 3584 1894 
+L 3584 2483 
+L 2854 2483 
+C 3354 2867 3654 3379 3814 4083 
+L 4390 4083 
+L 4390 3200 
+C 4390 2771 4442 2624 4563 2502 
+C 4685 2394 4877 2342 5043 2342 
+C 5152 2342 5325 2342 5446 2342 
+C 5568 2342 5741 2362 5837 2413 
+C 5958 2470 6048 2560 6106 2701 
+C 6157 2829 6182 3136 6202 3418 
+C 5990 3488 5696 3629 5549 3763 
+C 5542 3482 5536 3264 5530 3162 
+C 5517 3059 5491 3021 5466 3002 
+C 5440 2989 5408 2982 5370 2982 
+C 5331 2982 5274 2982 5242 2982 
+C 5203 2982 5178 2995 5158 3008 
+C 5139 3034 5139 3098 5139 3206 
+L 5139 4762 
+L 3923 4762 
+C 3949 4973 3962 5203 3968 5446 
+L 3200 5434 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-520c" transform="scale(0.015625)"></path>
+<path d="M 883 4896 
+L 883 3136 
+C 883 2176 826 845 134 -64 
+C 307 -160 640 -429 774 -589 
+C 1510 352 1664 1869 1683 2944 
+L 6195 2944 
+L 6195 3674 
+L 1683 3674 
+L 1683 4256 
+C 3098 4333 4627 4506 5792 4794 
+L 5171 5421 
+C 4134 5152 2419 4979 883 4896 
+z
+M 2022 2234 
+L 2022 -570 
+L 2797 -570 
+L 2797 -282 
+L 4947 -282 
+L 4947 -550 
+L 5766 -550 
+L 5766 2234 
+L 2022 2234 
+z
+M 2797 429 
+L 2797 1523 
+L 4947 1523 
+L 4947 429 
+L 2797 429 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2eb5" transform="scale(0.015625)"></path>
+<path d="M 582 0 
+L 2272 0 
+C 3315 0 4102 442 4102 1395 
+C 4102 2029 3731 2394 3219 2515 
+L 3219 2541 
+C 3622 2688 3866 3130 3866 3571 
+C 3866 4454 3123 4742 2150 4742 
+L 582 4742 
+L 582 0 
+z
+M 1530 2810 
+L 1530 4013 
+L 2093 4013 
+C 2662 4013 2944 3846 2944 3430 
+C 2944 3053 2688 2810 2086 2810 
+L 1530 2810 
+z
+M 1530 730 
+L 1530 2112 
+L 2189 2112 
+C 2842 2112 3181 1914 3181 1453 
+C 3181 960 2829 730 2189 730 
+L 1530 730 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-23" transform="scale(0.015625)"></path>
+<path d="M 2464 -90 
+C 3718 -90 4582 851 4582 2394 
+C 4582 3930 3718 4826 2464 4826 
+C 1210 4826 346 3930 346 2394 
+C 346 851 1210 -90 2464 -90 
+z
+M 2464 730 
+C 1760 730 1318 1382 1318 2394 
+C 1318 3405 1760 4013 2464 4013 
+C 3168 4013 3616 3405 3616 2394 
+C 3616 1382 3168 730 2464 730 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-30" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-468a"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-520c"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2eb5"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+<use transform="translate(322.703125 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-23"></use>
+<use transform="translate(390.796875 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-30"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_51">
+<!-- 逐年改善 -->
+<g style="fill: #7c601e" transform="translate(267.8 180.58) scale(0.11 -0.11)">
+<defs>
+<path d="M 282 4813 
+C 627 4499 1043 4045 1216 3744 
+L 1843 4211 
+C 1645 4518 1210 4934 864 5229 
+L 282 4813 
+z
+M 1696 3142 
+L 243 3142 
+L 243 2432 
+L 960 2432 
+L 960 710 
+C 698 582 416 371 147 122 
+L 621 -538 
+C 909 -173 1229 198 1459 198 
+C 1613 198 1830 26 2138 -122 
+C 2611 -365 3174 -435 3949 -435 
+C 4589 -435 5626 -397 6048 -365 
+C 6067 -160 6182 192 6259 390 
+C 5632 294 4640 243 3974 243 
+C 3290 243 2688 282 2253 499 
+C 2003 621 1843 736 1696 800 
+L 1696 3142 
+z
+M 5344 4186 
+C 5133 3904 4800 3546 4499 3270 
+C 4346 3565 4141 3846 3878 4083 
+C 4032 4218 4179 4358 4307 4506 
+L 6016 4506 
+L 6016 5133 
+L 1984 5133 
+L 1984 4506 
+L 3354 4506 
+C 2918 4154 2336 3866 1747 3680 
+C 1901 3552 2150 3270 2259 3123 
+C 2637 3277 3027 3482 3392 3718 
+C 3462 3648 3526 3571 3590 3494 
+C 3174 3130 2490 2771 1914 2573 
+C 2054 2451 2259 2214 2355 2067 
+C 2861 2272 3437 2624 3891 3008 
+C 3936 2906 3981 2803 4013 2707 
+C 3533 2163 2637 1683 1792 1446 
+C 1933 1306 2138 1056 2234 896 
+C 2912 1120 3603 1517 4147 1990 
+C 4154 1658 4090 1389 3974 1267 
+C 3885 1126 3776 1107 3635 1107 
+C 3501 1107 3322 1114 3142 1139 
+C 3264 941 3302 653 3315 461 
+C 3482 454 3648 448 3782 454 
+C 4090 454 4307 525 4518 755 
+C 4768 992 4896 1504 4845 2086 
+C 5171 1786 5459 1478 5626 1222 
+L 6170 1709 
+C 5920 2054 5440 2496 4960 2867 
+C 5286 3117 5658 3462 5990 3776 
+L 5344 4186 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-9d44" transform="scale(0.015625)"></path>
+<path d="M 256 1536 
+L 256 800 
+L 3155 800 
+L 3155 -576 
+L 3949 -576 
+L 3949 800 
+L 6144 800 
+L 6144 1536 
+L 3949 1536 
+L 3949 2502 
+L 5645 2502 
+L 5645 3219 
+L 3949 3219 
+L 3949 3994 
+L 5798 3994 
+L 5798 4736 
+L 2163 4736 
+C 2240 4909 2310 5082 2374 5261 
+L 1587 5466 
+C 1312 4627 813 3808 237 3315 
+C 429 3200 755 2950 902 2816 
+C 1210 3123 1510 3533 1779 3994 
+L 3155 3994 
+L 3155 3219 
+L 1274 3219 
+L 1274 1536 
+L 256 1536 
+z
+M 2042 1536 
+L 2042 2502 
+L 3155 2502 
+L 3155 1536 
+L 2042 1536 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-41d7" transform="scale(0.015625)"></path>
+<path d="M 4032 3584 
+L 5056 3584 
+C 4954 2925 4800 2355 4570 1862 
+C 4326 2368 4147 2944 4019 3558 
+L 4032 3584 
+z
+M 422 5037 
+L 422 4282 
+L 2042 4282 
+L 2042 3206 
+L 486 3206 
+L 486 813 
+C 486 576 378 467 250 403 
+C 371 211 493 -173 531 -390 
+C 723 -237 1030 -90 2886 608 
+C 2842 774 2797 1101 2797 1331 
+L 1261 800 
+L 1261 2445 
+L 2803 2445 
+L 2803 2547 
+C 2957 2394 3149 2189 3238 2074 
+C 3347 2221 3456 2381 3558 2554 
+C 3706 2029 3885 1555 4115 1133 
+C 3770 698 3315 358 2733 109 
+C 2874 -58 3098 -416 3174 -602 
+C 3744 -326 4205 19 4576 442 
+C 4896 45 5286 -288 5760 -531 
+C 5875 -333 6106 -32 6278 122 
+C 5779 346 5376 678 5050 1101 
+C 5440 1773 5696 2592 5856 3584 
+L 6144 3584 
+L 6144 4294 
+L 4269 4294 
+C 4358 4621 4442 4960 4512 5306 
+L 3750 5440 
+C 3571 4448 3264 3482 2803 2829 
+L 2803 5037 
+L 422 5037 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-4dca" transform="scale(0.015625)"></path>
+<path d="M 1075 1210 
+L 1075 -576 
+L 1830 -576 
+L 1830 -378 
+L 4576 -378 
+L 4576 -550 
+L 5363 -550 
+L 5363 1210 
+L 1075 1210 
+z
+M 1830 211 
+L 1830 627 
+L 4576 627 
+L 4576 211 
+L 1830 211 
+z
+M 4141 5453 
+C 4077 5248 3942 4979 3840 4774 
+L 2214 4774 
+L 2490 4851 
+C 2438 5018 2317 5267 2189 5440 
+L 1491 5274 
+C 1574 5120 1664 4928 1715 4774 
+L 678 4774 
+L 678 4218 
+L 2784 4218 
+L 2784 3949 
+L 1094 3949 
+L 1094 3411 
+L 2784 3411 
+L 2784 3136 
+L 499 3136 
+L 499 2573 
+L 1581 2573 
+L 1120 2477 
+C 1197 2355 1274 2202 1325 2061 
+L 288 2061 
+L 288 1472 
+L 6118 1472 
+L 6118 2061 
+L 5043 2061 
+L 5261 2490 
+L 4691 2573 
+L 5920 2573 
+L 5920 3136 
+L 3578 3136 
+L 3578 3411 
+L 5312 3411 
+L 5312 3949 
+L 3578 3949 
+L 3578 4218 
+L 5728 4218 
+L 5728 4774 
+L 4621 4774 
+C 4723 4928 4838 5114 4954 5325 
+L 4141 5453 
+z
+M 2784 2573 
+L 2784 2061 
+L 2125 2061 
+C 2067 2214 1971 2413 1862 2573 
+L 2784 2573 
+z
+M 3578 2573 
+L 4461 2573 
+C 4410 2419 4326 2227 4250 2061 
+L 3578 2061 
+L 3578 2573 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-30e4" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-9d44"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-41d7"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4dca"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-30e4"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_52">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(398.138656 180.58) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_53">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(496.346656 180.58) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_54">
+<!-- 逐年改善 -->
+<g style="fill: #7c601e" transform="translate(577.472 180.58) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-9d44"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-41d7"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4dca"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-30e4"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_55">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(687.722656 180.58) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_56">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(774.482656 180.58) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_57">
+<!-- BO（急性期） -->
+<g style="fill: #1e1918" transform="translate(86.775844 147.46) scale(0.11 -0.11)">
+<defs>
+<path d="M 4243 2432 
+C 4243 1062 4813 38 5504 -640 
+L 6112 -371 
+C 5472 320 4966 1203 4966 2432 
+C 4966 3661 5472 4544 6112 5235 
+L 5504 5504 
+C 4813 4826 4243 3802 4243 2432 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-e6ae" transform="scale(0.015625)"></path>
+<path d="M 1613 1171 
+L 1613 397 
+C 1613 -269 1843 -474 2752 -474 
+C 2938 -474 3795 -474 3987 -474 
+C 4691 -474 4909 -282 5005 538 
+C 4794 576 4467 691 4307 806 
+C 4269 275 4224 198 3923 198 
+C 3699 198 2995 198 2829 198 
+C 2458 198 2394 224 2394 403 
+L 2394 1171 
+L 1613 1171 
+z
+M 4826 1114 
+C 5094 666 5370 70 5459 -307 
+L 6189 -13 
+C 6080 378 5779 947 5498 1382 
+L 4826 1114 
+z
+M 813 1222 
+C 666 813 422 320 192 -19 
+L 909 -371 
+C 1107 -13 1331 518 1485 922 
+L 813 1222 
+z
+M 2598 1229 
+C 2906 954 3270 550 3418 282 
+L 4038 698 
+C 3891 941 3597 1248 3309 1498 
+L 5318 1498 
+L 5318 3936 
+L 4224 3936 
+C 4416 4179 4602 4448 4730 4678 
+L 4205 5011 
+L 4083 4979 
+L 2624 4979 
+L 2842 5306 
+L 2022 5472 
+C 1702 4934 1133 4346 282 3923 
+C 454 3802 704 3533 813 3354 
+L 1088 3520 
+L 1088 3322 
+L 4557 3322 
+L 4557 3014 
+L 1203 3014 
+L 1203 2445 
+L 4557 2445 
+L 4557 2118 
+L 979 2118 
+L 979 1498 
+L 2995 1498 
+L 2598 1229 
+z
+M 1651 3936 
+C 1824 4077 1978 4224 2125 4378 
+L 3648 4378 
+C 3552 4224 3437 4070 3322 3936 
+L 1651 3936 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-44e7" transform="scale(0.015625)"></path>
+<path d="M 986 909 
+C 806 525 480 122 141 -134 
+C 314 -237 614 -454 755 -589 
+C 1101 -275 1478 224 1715 698 
+L 986 909 
+z
+M 5261 4454 
+L 5261 3706 
+L 4339 3706 
+L 4339 4454 
+L 5261 4454 
+z
+M 1939 621 
+C 2189 320 2502 -96 2630 -352 
+L 3155 -51 
+L 3098 -154 
+C 3264 -224 3584 -454 3706 -589 
+C 4051 -13 4211 787 4288 1555 
+L 5261 1555 
+L 5261 282 
+C 5261 186 5222 154 5133 154 
+C 5037 154 4723 147 4454 166 
+C 4550 -26 4646 -365 4672 -563 
+C 5152 -570 5478 -550 5702 -429 
+C 5926 -307 5997 -102 5997 275 
+L 5997 5152 
+L 3616 5152 
+L 3616 2797 
+C 3616 1958 3584 877 3213 70 
+C 3046 326 2758 678 2522 941 
+L 1939 621 
+z
+M 5261 3027 
+L 5261 2240 
+L 4326 2240 
+L 4339 2797 
+L 4339 3027 
+L 5261 3027 
+z
+M 2259 5363 
+L 2259 4685 
+L 1459 4685 
+L 1459 5363 
+L 768 5363 
+L 768 4685 
+L 269 4685 
+L 269 4013 
+L 768 4013 
+L 768 1626 
+L 192 1626 
+L 192 954 
+L 3360 954 
+L 3360 1626 
+L 2963 1626 
+L 2963 4013 
+L 3405 4013 
+L 3405 4685 
+L 2963 4685 
+L 2963 5363 
+L 2259 5363 
+z
+M 1459 4013 
+L 2259 4013 
+L 2259 3635 
+L 1459 3635 
+L 1459 4013 
+z
+M 1459 3053 
+L 2259 3053 
+L 2259 2643 
+L 1459 2643 
+L 1459 3053 
+z
+M 1459 2054 
+L 2259 2054 
+L 2259 1626 
+L 1459 1626 
+L 1459 2054 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-50ff" transform="scale(0.015625)"></path>
+<path d="M 2157 2432 
+C 2157 3802 1587 4826 896 5504 
+L 288 5235 
+C 928 4544 1434 3661 1434 2432 
+C 1434 1203 928 320 288 -371 
+L 896 -640 
+C 1587 38 2157 1062 2157 2432 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-e6af" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-23"></use>
+<use transform="translate(68.09375 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-30"></use>
+<use transform="translate(145.09375 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-e6ae"></use>
+<use transform="translate(245.09375 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-44e7"></use>
+<use transform="translate(345.09375 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-44ea"></use>
+<use transform="translate(445.09375 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-50ff"></use>
+<use transform="translate(545.09375 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-e6af"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_58">
+<!-- 增加 -->
+<g style="fill: #b9121f" transform="translate(278.8 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2c76"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_59">
+<!-- 增加 -->
+<g style="fill: #b9121f" transform="translate(392.056 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2c76"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_60">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(496.346656 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_61">
+<!-- 增加 -->
+<g style="fill: #b9121f" transform="translate(588.472 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-360d"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2c76"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_62">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(687.722656 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_63">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(774.482656 147.46) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_64">
+<!-- 哮喘（缓解期） -->
+<g style="fill: #1e1918" transform="translate(83.756 114.34) scale(0.11 -0.11)">
+<defs>
+<path d="M 320 4883 
+L 320 538 
+L 986 538 
+L 986 1101 
+L 2099 1101 
+L 2099 1165 
+C 2170 1075 2234 992 2272 928 
+L 2554 1075 
+L 2554 698 
+L 3955 698 
+L 3955 205 
+C 3955 128 3930 115 3840 115 
+C 3744 109 3411 109 3123 122 
+C 3219 -70 3328 -371 3360 -576 
+C 3802 -576 4134 -570 4384 -461 
+C 4640 -352 4704 -166 4704 186 
+L 4704 698 
+L 6144 698 
+L 6144 1350 
+L 4704 1350 
+L 4704 1523 
+C 5075 1747 5446 2022 5734 2278 
+L 5299 2643 
+L 5158 2605 
+L 4538 2605 
+L 4851 2950 
+L 6099 2950 
+L 6099 3610 
+L 5357 3610 
+C 5658 4038 5920 4499 6150 4992 
+L 5446 5222 
+C 5331 4960 5203 4710 5062 4467 
+L 5062 4794 
+L 4198 4794 
+L 4198 5434 
+L 3450 5434 
+L 3450 4794 
+L 2547 4794 
+L 2547 4147 
+L 3450 4147 
+L 3450 3610 
+L 2298 3610 
+L 2298 2950 
+L 3866 2950 
+C 3744 2829 3616 2714 3482 2605 
+L 2861 2605 
+L 2861 2138 
+C 2618 1978 2362 1830 2099 1702 
+L 2099 4883 
+L 320 4883 
+z
+M 4198 4147 
+L 4864 4147 
+C 4736 3962 4608 3782 4467 3610 
+L 4198 3610 
+L 4198 4147 
+z
+M 3955 1702 
+L 3955 1350 
+L 3014 1350 
+C 3315 1542 3603 1754 3878 1984 
+L 4410 1984 
+C 4262 1875 4102 1779 3955 1702 
+z
+M 986 4179 
+L 1414 4179 
+L 1414 1811 
+L 986 1811 
+L 986 4179 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2ffa" transform="scale(0.015625)"></path>
+<path d="M 397 4883 
+L 397 538 
+L 1062 538 
+L 1062 1101 
+L 2093 1101 
+L 2093 4883 
+L 397 4883 
+z
+M 1062 4179 
+L 1446 4179 
+L 1446 1811 
+L 1062 1811 
+L 1062 4179 
+z
+M 2413 2112 
+L 2413 -576 
+L 3072 -576 
+L 3072 1536 
+L 3418 1536 
+L 3418 -493 
+L 4000 -493 
+L 4000 1536 
+L 4384 1536 
+L 4384 -493 
+L 4960 -493 
+L 4960 1536 
+L 5363 1536 
+L 5363 102 
+C 5363 45 5350 32 5306 32 
+C 5254 32 5139 32 5011 38 
+C 5094 -128 5184 -390 5203 -576 
+C 5472 -576 5670 -563 5830 -461 
+C 6003 -352 6035 -179 6035 90 
+L 6035 2112 
+L 4416 2112 
+L 4570 2547 
+L 6202 2547 
+L 6202 3194 
+L 2259 3194 
+L 2259 2547 
+L 3782 2547 
+L 3712 2112 
+L 2413 2112 
+z
+M 2451 5114 
+L 2451 3514 
+L 5978 3514 
+L 5978 5114 
+L 5254 5114 
+L 5254 4096 
+L 4531 4096 
+L 4531 5440 
+L 3808 5440 
+L 3808 4096 
+L 3136 4096 
+L 3136 5114 
+L 2451 5114 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-3107" transform="scale(0.015625)"></path>
+<path d="M 160 435 
+L 333 -326 
+C 934 -77 1690 237 2406 544 
+L 2285 1139 
+C 1491 864 678 589 160 435 
+z
+M 5632 5408 
+C 4838 5242 3520 5139 2394 5101 
+C 2458 4947 2541 4698 2560 4531 
+C 3706 4550 5088 4640 6061 4845 
+L 5632 5408 
+z
+M 5267 4710 
+C 5152 4403 4947 3987 4768 3686 
+L 3981 3686 
+L 4557 3814 
+C 4531 4013 4454 4346 4384 4595 
+L 3789 4486 
+C 3846 4237 3904 3891 3923 3686 
+L 3206 3686 
+L 3546 3795 
+C 3488 3987 3360 4301 3258 4538 
+L 2675 4378 
+C 2758 4166 2848 3891 2906 3686 
+L 2528 3686 
+L 2547 3718 
+L 1926 4109 
+C 1824 3891 1709 3674 1587 3462 
+L 1088 3430 
+C 1421 3942 1754 4570 1990 5165 
+L 1248 5459 
+C 1030 4717 627 3936 493 3731 
+C 358 3526 250 3392 115 3354 
+C 205 3162 326 2803 365 2650 
+C 467 2701 621 2739 1171 2797 
+C 960 2496 781 2259 685 2163 
+C 493 1933 352 1792 192 1754 
+C 269 1568 384 1229 422 1088 
+C 582 1184 845 1261 2368 1562 
+C 2349 1709 2349 1971 2362 2163 
+L 3104 2163 
+C 2970 1344 2656 525 1856 -6 
+C 2035 -134 2240 -371 2342 -544 
+C 2560 -390 2752 -224 2912 -38 
+C 3046 -166 3238 -435 3309 -589 
+C 3757 -474 4166 -314 4525 -83 
+C 4915 -307 5370 -474 5882 -582 
+C 5978 -390 6176 -102 6330 45 
+C 5875 115 5459 230 5101 390 
+C 5427 742 5677 1190 5837 1760 
+L 5421 1926 
+L 5299 1907 
+L 3789 1907 
+L 3840 2163 
+L 6125 2163 
+L 6125 2784 
+L 3917 2784 
+L 3942 3085 
+L 6054 3085 
+L 6054 3686 
+L 5446 3686 
+C 5613 3930 5798 4230 5971 4506 
+L 5267 4710 
+z
+M 2266 2784 
+L 2266 2195 
+L 1402 2048 
+C 1811 2541 2202 3104 2515 3661 
+L 2515 3085 
+L 3206 3085 
+L 3181 2784 
+L 2266 2784 
+z
+M 3866 1357 
+L 4992 1357 
+C 4864 1107 4704 896 4512 717 
+C 4250 896 4032 1114 3866 1357 
+z
+M 3942 326 
+C 3648 179 3309 64 2931 -13 
+C 3155 250 3328 538 3462 838 
+C 3610 653 3763 480 3942 326 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-7c3e" transform="scale(0.015625)"></path>
+<path d="M 1606 3226 
+L 1606 2675 
+L 1261 2675 
+L 1261 3226 
+L 1606 3226 
+z
+M 2112 3226 
+L 2477 3226 
+L 2477 2675 
+L 2112 2675 
+L 2112 3226 
+z
+M 1178 3789 
+C 1261 3942 1331 4096 1402 4262 
+L 2035 4262 
+C 1984 4096 1920 3930 1856 3789 
+L 1178 3789 
+z
+M 1075 5440 
+C 896 4678 563 3930 122 3456 
+C 256 3373 493 3174 627 3046 
+L 627 2093 
+C 627 1376 589 422 154 -243 
+C 307 -314 589 -486 704 -595 
+C 979 -186 1120 365 1190 915 
+L 1606 915 
+L 1606 -173 
+L 2112 -173 
+L 2112 51 
+C 2182 -122 2240 -346 2253 -493 
+C 2541 -493 2739 -480 2906 -365 
+C 3066 -256 3104 -64 3104 211 
+L 3104 1542 
+C 3258 1472 3520 1338 3642 1254 
+C 3738 1395 3821 1562 3904 1754 
+L 4506 1754 
+L 4506 1171 
+L 3290 1171 
+L 3290 512 
+L 4506 512 
+L 4506 -570 
+L 5235 -570 
+L 5235 512 
+L 6189 512 
+L 6189 1171 
+L 5235 1171 
+L 5235 1754 
+L 6054 1754 
+L 6054 2400 
+L 5235 2400 
+L 5235 2906 
+L 4506 2906 
+L 4506 2400 
+L 4122 2400 
+C 4154 2534 4186 2669 4211 2803 
+L 3648 2918 
+C 4288 3277 4525 3814 4634 4480 
+L 5344 4480 
+C 5318 3949 5286 3731 5229 3661 
+C 5184 3603 5133 3597 5056 3597 
+C 4973 3597 4800 3603 4595 3622 
+C 4691 3456 4755 3194 4768 3002 
+C 5030 2995 5274 2995 5421 3021 
+C 5581 3040 5702 3098 5811 3226 
+C 5952 3398 6003 3840 6035 4864 
+C 6042 4947 6048 5114 6048 5114 
+L 3226 5114 
+L 3226 4480 
+L 3942 4480 
+C 3853 4006 3661 3622 3104 3373 
+L 3104 3789 
+L 2522 3789 
+C 2656 4051 2790 4339 2880 4589 
+L 2426 4870 
+L 2323 4845 
+L 1619 4845 
+C 1670 4992 1715 5146 1754 5293 
+L 1075 5440 
+z
+M 1606 2125 
+L 1606 1478 
+L 1242 1478 
+C 1254 1690 1261 1901 1261 2086 
+L 1261 2125 
+L 1606 2125 
+z
+M 2112 2125 
+L 2477 2125 
+L 2477 1478 
+L 2112 1478 
+L 2112 2125 
+z
+M 2112 915 
+L 2477 915 
+L 2477 224 
+C 2477 160 2464 141 2406 141 
+L 2112 147 
+L 2112 915 
+z
+M 3104 1574 
+L 3104 3302 
+C 3245 3174 3386 2970 3456 2822 
+L 3584 2886 
+C 3494 2400 3328 1914 3104 1574 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-926f" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2ffa"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-3107"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-e6ae"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-7c3e"></use>
+<use transform="translate(400 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-926f"></use>
+<use transform="translate(500 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-50ff"></use>
+<use transform="translate(600 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-e6af"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_65">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(284.882656 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_66">
+<!-- 可恢复正常 -->
+<g style="fill: #416c42" transform="translate(375.556 114.34) scale(0.11 -0.11)">
+<defs>
+<path d="M 307 5011 
+L 307 4230 
+L 4557 4230 
+L 4557 410 
+C 4557 275 4506 230 4358 230 
+C 4205 230 3642 224 3181 250 
+C 3302 38 3462 -339 3507 -563 
+C 4166 -563 4634 -550 4947 -422 
+C 5254 -294 5363 -64 5363 397 
+L 5363 4230 
+L 6106 4230 
+L 6106 5011 
+L 307 5011 
+z
+M 1645 2784 
+L 2874 2784 
+L 2874 1754 
+L 1645 1754 
+L 1645 2784 
+z
+M 902 3514 
+L 902 538 
+L 1645 538 
+L 1645 1024 
+L 3629 1024 
+L 3629 3514 
+L 902 3514 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2e8e" transform="scale(0.015625)"></path>
+<path d="M 3699 3149 
+C 3629 2605 3514 2048 3302 1677 
+C 3437 1606 3667 1472 3776 1389 
+C 3994 1798 4154 2432 4243 3053 
+L 3699 3149 
+z
+M 5472 3181 
+C 5382 2637 5216 2029 5037 1632 
+C 5184 1574 5453 1466 5574 1389 
+C 5747 1805 5939 2464 6048 3053 
+L 5472 3181 
+z
+M 3085 5446 
+C 3059 5139 3034 4838 2995 4544 
+L 2278 4544 
+L 2278 3891 
+C 2221 4058 2150 4224 2080 4378 
+L 1696 4237 
+L 1696 5440 
+L 986 5440 
+L 986 4102 
+L 448 4173 
+C 422 3629 326 2912 160 2496 
+L 723 2285 
+C 870 2714 960 3347 986 3885 
+L 986 -570 
+L 1696 -570 
+L 1696 3846 
+C 1811 3501 1907 3130 1933 2874 
+L 2490 3091 
+C 2464 3302 2387 3584 2285 3866 
+L 2899 3866 
+C 2701 2637 2368 1594 1766 883 
+C 1920 762 2214 493 2317 352 
+C 2989 1210 3373 2432 3603 3866 
+L 6093 3866 
+L 6093 4544 
+L 3706 4544 
+C 3738 4819 3770 5101 3795 5389 
+L 3085 5446 
+z
+M 4467 3674 
+C 4384 1734 4109 486 2669 19 
+C 2816 -122 3002 -403 3078 -589 
+C 3840 -301 4307 154 4602 800 
+C 4877 218 5267 -250 5773 -538 
+C 5875 -358 6086 -102 6240 26 
+C 5594 326 5126 941 4877 1664 
+C 4998 2227 5056 2886 5094 3654 
+L 4467 3674 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-4544" transform="scale(0.015625)"></path>
+<path d="M 2035 2746 
+L 4666 2746 
+L 4666 2477 
+L 2035 2477 
+L 2035 2746 
+z
+M 2035 3482 
+L 4666 3482 
+L 4666 3213 
+L 2035 3213 
+L 2035 3482 
+z
+M 1568 5440 
+C 1293 4838 781 4269 243 3917 
+C 384 3782 634 3482 730 3341 
+C 909 3475 1094 3635 1267 3814 
+L 1267 1971 
+L 1946 1971 
+C 1581 1568 1050 1203 518 960 
+C 672 845 928 608 1050 474 
+C 1274 595 1504 749 1728 922 
+C 1926 723 2150 550 2394 397 
+C 1702 237 934 141 154 96 
+C 269 -77 390 -384 435 -576 
+C 1427 -486 2413 -320 3270 -26 
+C 4000 -294 4864 -448 5824 -512 
+C 5914 -314 6086 -13 6234 147 
+C 5485 173 4794 243 4173 371 
+C 4685 646 5114 998 5421 1440 
+L 4941 1741 
+L 4826 1709 
+L 2586 1709 
+L 2771 1933 
+L 2662 1971 
+L 5472 1971 
+L 5472 3987 
+L 1427 3987 
+L 1664 4269 
+L 5901 4269 
+L 5901 4890 
+L 2086 4890 
+C 2150 4998 2208 5114 2266 5229 
+L 1568 5440 
+z
+M 4211 1152 
+C 3936 947 3597 781 3219 640 
+C 2848 781 2534 947 2278 1152 
+L 4211 1152 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-36c4" transform="scale(0.015625)"></path>
+<path d="M 1075 3277 
+L 1075 416 
+L 282 416 
+L 282 -333 
+L 6131 -333 
+L 6131 416 
+L 3802 416 
+L 3802 2112 
+L 5626 2112 
+L 5626 2861 
+L 3802 2861 
+L 3802 4275 
+L 5952 4275 
+L 5952 5024 
+L 499 5024 
+L 499 4275 
+L 2989 4275 
+L 2989 416 
+L 1875 416 
+L 1875 3277 
+L 1075 3277 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-585c" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2e8e"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4544"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-36c4"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(400 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_67">
+<!-- 可恢复正常 -->
+<g style="fill: #416c42" transform="translate(473.764 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2e8e"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4544"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-36c4"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(400 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_68">
+<!-- 可恢复正常 -->
+<g style="fill: #416c42" transform="translate(571.972 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2e8e"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-4544"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-36c4"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-585c"></use>
+<use transform="translate(400 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-417b"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_69">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(687.722656 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_70">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(774.482656 114.34) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_71">
+<!-- 哮喘（发作期） -->
+<g style="fill: #1e1918" transform="translate(83.756 81.22) scale(0.11 -0.11)">
+<defs>
+<path d="M 4275 5062 
+C 4518 4774 4858 4371 5018 4134 
+L 5645 4538 
+C 5472 4768 5120 5152 4870 5414 
+L 4275 5062 
+z
+M 858 3206 
+C 915 3302 1184 3347 1530 3347 
+L 2368 3347 
+C 1952 2112 1267 1152 122 544 
+C 307 397 582 90 685 -77 
+C 1466 352 2048 909 2490 1587 
+C 2688 1261 2918 966 3174 710 
+C 2688 429 2125 224 1517 96 
+C 1664 -77 1837 -378 1926 -582 
+C 2618 -403 3258 -154 3808 198 
+C 4352 -160 5005 -422 5786 -582 
+C 5888 -371 6099 -51 6266 115 
+C 5568 230 4966 429 4461 698 
+C 4986 1184 5402 1805 5658 2605 
+L 5120 2854 
+L 4979 2822 
+L 3098 2822 
+C 3162 2995 3219 3168 3277 3347 
+L 6048 3347 
+L 6054 4083 
+L 3462 4083 
+C 3552 4480 3622 4902 3680 5344 
+L 2816 5485 
+C 2758 4992 2682 4525 2579 4083 
+L 1696 4083 
+C 1862 4410 2029 4806 2138 5178 
+L 1331 5306 
+C 1203 4800 960 4294 883 4166 
+C 794 4019 704 3930 608 3898 
+C 685 3712 806 3366 858 3206 
+z
+M 3795 1146 
+C 3469 1414 3200 1728 2989 2080 
+L 4563 2080 
+C 4365 1722 4102 1408 3795 1146 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2e60" transform="scale(0.015625)"></path>
+<path d="M 3302 5376 
+C 3008 4454 2502 3526 1933 2950 
+C 2099 2829 2400 2554 2522 2413 
+C 2816 2746 3104 3181 3366 3661 
+L 3603 3661 
+L 3603 -570 
+L 4397 -570 
+L 4397 851 
+L 6144 851 
+L 6144 1568 
+L 4397 1568 
+L 4397 2291 
+L 6061 2291 
+L 6061 2989 
+L 4397 2989 
+L 4397 3661 
+L 6221 3661 
+L 6221 4390 
+L 3725 4390 
+C 3840 4653 3949 4922 4038 5184 
+L 3302 5376 
+z
+M 1606 5414 
+C 1280 4499 723 3584 141 3008 
+C 275 2816 493 2374 563 2189 
+C 698 2330 832 2483 960 2650 
+L 960 -563 
+L 1734 -563 
+L 1734 3840 
+C 1971 4275 2182 4730 2349 5178 
+L 1606 5414 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-26fc" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2ffa"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-3107"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-e6ae"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2e60"></use>
+<use transform="translate(400 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-26fc"></use>
+<use transform="translate(500 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-50ff"></use>
+<use transform="translate(600 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-e6af"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_72">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(284.882656 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_73">
+<!-- 升高 -->
+<g style="fill: #b9121f" transform="translate(392.056 81.22) scale(0.11 -0.11)">
+<defs>
+<path d="M 3053 5408 
+C 2374 5011 1306 4640 307 4410 
+C 410 4237 531 3962 570 3776 
+C 922 3853 1293 3949 1658 4051 
+L 1658 2906 
+L 269 2906 
+L 269 2170 
+L 1632 2170 
+C 1562 1370 1261 576 205 13 
+C 384 -122 646 -403 762 -582 
+C 2016 115 2342 1139 2406 2170 
+L 4051 2170 
+L 4051 -570 
+L 4838 -570 
+L 4838 2170 
+L 6144 2170 
+L 6144 2906 
+L 4838 2906 
+L 4838 5338 
+L 4051 5338 
+L 4051 2906 
+L 2426 2906 
+L 2426 4288 
+C 2848 4429 3245 4582 3597 4762 
+L 3053 5408 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2d8d" transform="scale(0.015625)"></path>
+<path d="M 1971 3437 
+L 4461 3437 
+L 4461 3085 
+L 1971 3085 
+L 1971 3437 
+z
+M 1203 3949 
+L 1203 2573 
+L 5267 2573 
+L 5267 3949 
+L 1203 3949 
+z
+M 2669 5293 
+L 2822 4838 
+L 352 4838 
+L 352 4192 
+L 6029 4192 
+L 6029 4838 
+L 3718 4838 
+L 3462 5485 
+L 2669 5293 
+z
+M 1760 1453 
+L 1760 -243 
+L 2470 -243 
+L 2470 19 
+L 4307 19 
+C 4397 -134 4493 -358 4525 -525 
+C 4979 -525 5318 -525 5555 -442 
+C 5798 -346 5882 -205 5882 128 
+L 5882 2317 
+L 525 2317 
+L 525 -570 
+L 1274 -570 
+L 1274 1690 
+L 5107 1690 
+L 5107 134 
+C 5107 51 5069 26 4979 26 
+L 4557 26 
+L 4557 1453 
+L 1760 1453 
+z
+M 2470 922 
+L 3885 922 
+L 3885 550 
+L 2470 550 
+L 2470 922 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-b0d6" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2d8d"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_74">
+<!-- 升高 -->
+<g style="fill: #b9121f" transform="translate(490.264 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2d8d"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_75">
+<!-- 升高 -->
+<g style="fill: #b9121f" transform="translate(588.472 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2d8d"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-b0d6"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_76">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(687.722656 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_77">
+<!-- — -->
+<g style="fill: #5e6b7a" transform="translate(774.482656 81.22) scale(0.11 -0.11)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d2"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_78">
+<!-- 疾病 -->
+<g style="fill: #1e1918" transform="translate(111.756 41.43) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-6a9c"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-6aab"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_79">
+<!-- Raw 或阻力指标 -->
+<g style="fill: #1e1918" transform="translate(251.18625 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 1530 2541 
+L 1530 3987 
+L 2144 3987 
+C 2752 3987 3085 3814 3085 3302 
+C 3085 2797 2752 2541 2144 2541 
+L 1530 2541 
+z
+M 3162 0 
+L 4218 0 
+L 3110 1939 
+C 3654 2150 4013 2592 4013 3302 
+C 4013 4390 3226 4742 2227 4742 
+L 582 4742 
+L 582 0 
+L 1530 0 
+L 1530 1792 
+L 2189 1792 
+L 3162 0 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-33" transform="scale(0.015625)"></path>
+<path d="M 1382 -90 
+C 1798 -90 2157 109 2464 384 
+L 2496 384 
+L 2560 0 
+L 3328 0 
+L 3328 2093 
+C 3328 3130 2861 3674 1952 3674 
+C 1389 3674 877 3456 461 3200 
+L 794 2573 
+C 1126 2771 1446 2918 1779 2918 
+C 2221 2918 2374 2650 2387 2298 
+C 947 2144 326 1741 326 979 
+C 326 365 742 -90 1382 -90 
+z
+M 1696 646 
+C 1421 646 1222 768 1222 1050 
+C 1222 1376 1510 1613 2387 1715 
+L 2387 998 
+C 2163 774 1965 646 1696 646 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-42" transform="scale(0.015625)"></path>
+<path d="M 1101 0 
+L 2176 0 
+L 2541 1562 
+C 2611 1894 2669 2227 2733 2611 
+L 2765 2611 
+C 2835 2227 2899 1901 2976 1562 
+L 3354 0 
+L 4461 0 
+L 5344 3584 
+L 4467 3584 
+L 4083 1818 
+C 4019 1466 3968 1120 3904 768 
+L 3878 768 
+C 3795 1120 3731 1466 3648 1818 
+L 3200 3584 
+L 2368 3584 
+L 1933 1818 
+C 1843 1472 1779 1120 1709 768 
+L 1677 768 
+C 1619 1120 1568 1466 1510 1818 
+L 1114 3584 
+L 179 3584 
+L 1101 0 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-58" transform="scale(0.015625)"></path>
+<path d="M 1350 2688 
+L 2304 2688 
+L 2304 1952 
+L 1350 1952 
+L 1350 2688 
+z
+M 646 3334 
+L 646 1306 
+L 3053 1306 
+L 3053 3334 
+L 646 3334 
+z
+M 314 563 
+L 461 -224 
+C 1222 -64 2246 160 3194 371 
+C 3014 224 2816 90 2611 -32 
+C 2784 -166 3098 -467 3219 -621 
+C 3584 -378 3917 -83 4224 250 
+C 4486 -269 4826 -582 5235 -582 
+C 5837 -582 6099 -294 6221 909 
+C 6003 992 5722 1184 5555 1363 
+C 5517 557 5446 224 5312 224 
+C 5133 224 4954 499 4787 954 
+C 5248 1613 5613 2387 5882 3245 
+L 5107 3424 
+C 4954 2906 4755 2419 4512 1971 
+C 4403 2496 4320 3098 4262 3738 
+L 6074 3738 
+L 6074 4493 
+L 5594 4493 
+L 5926 4845 
+C 5709 5050 5280 5299 4941 5453 
+L 4480 4979 
+C 4736 4851 5037 4666 5254 4493 
+L 4218 4493 
+C 4205 4800 4198 5114 4205 5421 
+L 3379 5421 
+C 3379 5114 3392 4806 3405 4493 
+L 346 4493 
+L 346 3738 
+L 3456 3738 
+C 3533 2758 3680 1824 3904 1075 
+C 3706 832 3488 614 3251 416 
+L 3181 1114 
+C 2157 902 1043 685 314 563 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-485d" transform="scale(0.015625)"></path>
+<path d="M 2829 5114 
+L 2829 333 
+L 2182 333 
+L 2182 -378 
+L 6208 -378 
+L 6208 333 
+L 5709 333 
+L 5709 5114 
+L 2829 5114 
+z
+M 3552 333 
+L 3552 1261 
+L 4947 1261 
+L 4947 333 
+L 3552 333 
+z
+M 3552 2854 
+L 4947 2854 
+L 4947 1952 
+L 3552 1952 
+L 3552 2854 
+z
+M 3552 3539 
+L 3552 4403 
+L 4947 4403 
+L 4947 3539 
+L 3552 3539 
+z
+M 474 5184 
+L 474 -550 
+L 1190 -550 
+L 1190 4499 
+L 1792 4499 
+C 1683 4083 1542 3558 1408 3168 
+C 1792 2720 1875 2304 1875 1997 
+C 1875 1811 1843 1670 1766 1613 
+C 1715 1574 1651 1562 1581 1562 
+C 1504 1555 1408 1555 1293 1568 
+C 1395 1382 1459 1094 1459 909 
+C 1613 902 1766 902 1888 922 
+C 2029 947 2157 986 2259 1062 
+C 2470 1222 2554 1498 2554 1914 
+C 2554 2291 2470 2746 2061 3251 
+C 2253 3744 2470 4384 2643 4928 
+L 2138 5216 
+L 2029 5184 
+L 474 5184 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-a862" transform="scale(0.015625)"></path>
+<path d="M 2445 5427 
+L 2445 4102 
+L 480 4102 
+L 480 3315 
+L 2413 3315 
+C 2304 2195 1875 883 282 19 
+C 467 -122 755 -416 883 -608 
+C 2682 410 3136 1984 3238 3315 
+L 5037 3315 
+C 4941 1402 4813 557 4608 358 
+C 4525 275 4448 256 4314 256 
+C 4141 256 3763 256 3360 288 
+C 3507 70 3616 -275 3622 -506 
+C 4013 -518 4416 -525 4653 -486 
+C 4934 -454 5120 -384 5312 -141 
+C 5600 205 5722 1171 5856 3738 
+C 5862 3840 5869 4102 5869 4102 
+L 3264 4102 
+L 3264 5427 
+L 2445 5427 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2c71" transform="scale(0.015625)"></path>
+<path d="M 5248 5158 
+C 4826 4960 4179 4755 3539 4595 
+L 3539 5434 
+L 2771 5434 
+L 2771 3686 
+C 2771 2950 3008 2733 3904 2733 
+C 4083 2733 4954 2733 5146 2733 
+C 5882 2733 6106 2976 6202 3885 
+C 5990 3923 5670 4045 5504 4160 
+C 5459 3526 5408 3424 5094 3424 
+C 4877 3424 4147 3424 3974 3424 
+C 3603 3424 3539 3456 3539 3693 
+L 3539 3968 
+C 4307 4122 5165 4339 5818 4602 
+L 5248 5158 
+z
+M 3488 742 
+L 5126 742 
+L 5126 320 
+L 3488 320 
+L 3488 742 
+z
+M 3488 1338 
+L 3488 1734 
+L 5126 1734 
+L 5126 1338 
+L 3488 1338 
+z
+M 2758 2362 
+L 2758 -570 
+L 3488 -570 
+L 3488 -294 
+L 5126 -294 
+L 5126 -538 
+L 5888 -538 
+L 5888 2362 
+L 2758 2362 
+z
+M 1037 5440 
+L 1037 4230 
+L 237 4230 
+L 237 3520 
+L 1037 3520 
+L 1037 2374 
+L 141 2170 
+L 320 1434 
+L 1037 1619 
+L 1037 250 
+C 1037 160 998 134 915 128 
+C 832 128 570 128 320 141 
+C 410 -58 506 -371 531 -563 
+C 986 -563 1286 -544 1504 -429 
+C 1722 -307 1786 -122 1786 256 
+L 1786 1824 
+L 2547 2029 
+L 2451 2733 
+L 1786 2560 
+L 1786 3520 
+L 2445 3520 
+L 2445 4230 
+L 1786 4230 
+L 1786 5440 
+L 1037 5440 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-49d7" transform="scale(0.015625)"></path>
+<path d="M 2989 5043 
+L 2989 4326 
+L 5811 4326 
+L 5811 5043 
+L 2989 5043 
+z
+M 4947 2016 
+C 5222 1357 5478 499 5542 -26 
+L 6234 224 
+C 6150 762 5869 1587 5581 2234 
+L 4947 2016 
+z
+M 2976 2208 
+C 2822 1542 2554 845 2227 403 
+C 2394 320 2694 115 2829 6 
+C 3162 506 3482 1299 3667 2048 
+L 2976 2208 
+z
+M 2694 3514 
+L 2694 2797 
+L 3949 2797 
+L 3949 346 
+C 3949 262 3923 243 3840 243 
+C 3757 243 3488 237 3232 250 
+C 3334 26 3430 -314 3450 -538 
+C 3885 -538 4198 -525 4435 -397 
+C 4678 -269 4730 -51 4730 326 
+L 4730 2797 
+L 6170 2797 
+L 6170 3514 
+L 2694 3514 
+z
+M 1107 5440 
+L 1107 4173 
+L 218 4173 
+L 218 3462 
+L 960 3462 
+C 794 2746 474 1907 102 1446 
+C 237 1248 422 909 493 698 
+C 723 1030 934 1523 1107 2054 
+L 1107 -570 
+L 1869 -570 
+L 1869 2464 
+C 2042 2189 2214 1894 2304 1702 
+L 2714 2310 
+C 2598 2464 2054 3130 1869 3328 
+L 1869 3462 
+L 2618 3462 
+L 2618 4173 
+L 1869 4173 
+L 1869 5440 
+L 1107 5440 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-525d" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(67.40625 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-42"></use>
+<use transform="translate(126.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-58"></use>
+<use transform="translate(212.796875 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-1"></use>
+<use transform="translate(235.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-485d"></use>
+<use transform="translate(335.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-a862"></use>
+<use transform="translate(435.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2c71"></use>
+<use transform="translate(535.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-49d7"></use>
+<use transform="translate(635.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-525d"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_80">
+<!-- RV -->
+<g style="fill: #1e1918" transform="translate(396.272836 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 1414 0 
+L 2547 0 
+L 3994 4742 
+L 3034 4742 
+L 2419 2432 
+C 2272 1907 2170 1434 2016 902 
+L 1984 902 
+C 1837 1434 1734 1907 1587 2432 
+L 966 4742 
+L -32 4742 
+L 1414 0 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-37" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(67.296875 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-37"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_81">
+<!-- TLC -->
+<g style="fill: #1e1918" transform="translate(491.704078 41.43) scale(0.105 -0.105)">
+<defs>
+<path d="M 1523 0 
+L 2470 0 
+L 2470 3949 
+L 3808 3949 
+L 3808 4742 
+L 192 4742 
+L 192 3949 
+L 1523 3949 
+L 1523 0 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-35" transform="scale(0.015625)"></path>
+<path d="M 582 0 
+L 3456 0 
+L 3456 794 
+L 1530 794 
+L 1530 4742 
+L 582 4742 
+L 582 0 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-2d" transform="scale(0.015625)"></path>
+<path d="M 2509 -90 
+C 3130 -90 3635 154 4026 608 
+L 3520 1197 
+C 3270 922 2957 730 2547 730 
+C 1798 730 1318 1350 1318 2381 
+C 1318 3398 1850 4013 2566 4013 
+C 2925 4013 3200 3846 3443 3616 
+L 3936 4218 
+C 3629 4538 3155 4826 2547 4826 
+C 1350 4826 346 3910 346 2349 
+C 346 768 1318 -90 2509 -90 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-24" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-35"></use>
+<use transform="translate(62.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2d"></use>
+<use transform="translate(116.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-24"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_82">
+<!-- RV/TLC -->
+<g style="fill: #1e1918" transform="translate(581.291414 41.110078) scale(0.105 -0.105)">
+<defs>
+<path d="M 90 -1158 
+L 717 -1158 
+L 2304 5158 
+L 1683 5158 
+L 90 -1158 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-10" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(67.296875 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-37"></use>
+<use transform="translate(125.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-10"></use>
+<use transform="translate(164.203125 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-35"></use>
+<use transform="translate(226.703125 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2d"></use>
+<use transform="translate(280.703125 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-24"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_83">
+<!-- FRC/TLC -->
+<g style="fill: #1e1918" transform="translate(670.952578 41.110078) scale(0.105 -0.105)">
+<defs>
+<path d="M 582 0 
+L 1530 0 
+L 1530 1920 
+L 3213 1920 
+L 3213 2714 
+L 1530 2714 
+L 1530 3949 
+L 3501 3949 
+L 3501 4742 
+L 582 4742 
+L 582 0 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Bold-27" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-27"></use>
+<use transform="translate(58.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-33"></use>
+<use transform="translate(126.703125 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-24"></use>
+<use transform="translate(192.296875 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-10"></use>
+<use transform="translate(231 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-35"></use>
+<use transform="translate(293.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-2d"></use>
+<use transform="translate(347.5 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-24"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_84">
+<!-- VC -->
+<g style="fill: #1e1918" transform="translate(772.769414 41.43) scale(0.105 -0.105)">
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-37"></use>
+<use transform="translate(60.703125 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Bold-24"></use>
+</g>
+</g>
+<g id="fig14_lung_patterns-text_85">
+<!-- —：原文未述及 -->
+<g style="fill: #5e6b7a" transform="translate(20.16 247.16) scale(0.1 -0.1)">
+<defs>
+<path d="M 5939 2566 
+L 461 2566 
+L 461 2298 
+L 5939 2298 
+L 5939 2566 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-2d3" transform="scale(0.015625)"></path>
+<path d="M 1600 3110 
+C 1856 3110 2086 3296 2086 3584 
+C 2086 3878 1856 4070 1600 4070 
+C 1344 4070 1114 3878 1114 3584 
+C 1114 3296 1344 3110 1600 3110 
+z
+M 1600 -26 
+C 1856 -26 2086 166 2086 454 
+C 2086 749 1856 934 1600 934 
+C 1344 934 1114 749 1114 454 
+C 1114 166 1344 -26 1600 -26 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-f6ae" transform="scale(0.015625)"></path>
+<path d="M 2362 2573 
+L 5043 2573 
+L 5043 1971 
+L 2362 1971 
+L 2362 2573 
+z
+M 2362 3533 
+L 5043 3533 
+L 5043 2938 
+L 2362 2938 
+L 2362 3533 
+z
+M 4474 1056 
+C 4858 640 5363 70 5606 -269 
+L 6016 -26 
+C 5754 307 5235 864 4851 1261 
+L 4474 1056 
+z
+M 2374 1274 
+C 2086 845 1664 358 1280 26 
+C 1402 -38 1600 -166 1690 -237 
+C 2048 109 2496 653 2829 1120 
+L 2374 1274 
+z
+M 838 5024 
+L 838 3206 
+C 838 2221 787 845 224 -134 
+C 339 -179 544 -307 634 -384 
+C 1229 646 1312 2163 1312 3206 
+L 1312 4576 
+L 6035 4576 
+L 6035 5024 
+L 838 5024 
+z
+M 3392 4506 
+C 3341 4339 3245 4109 3149 3910 
+L 1888 3910 
+L 1888 1587 
+L 3462 1587 
+L 3462 26 
+C 3462 -51 3437 -83 3334 -83 
+C 3238 -90 2912 -90 2534 -77 
+C 2592 -205 2662 -378 2682 -506 
+C 3174 -506 3488 -506 3686 -435 
+C 3872 -365 3930 -230 3930 19 
+L 3930 1587 
+L 5530 1587 
+L 5530 3910 
+L 3667 3910 
+C 3763 4070 3859 4250 3949 4422 
+L 3392 4506 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-2e0a" transform="scale(0.015625)"></path>
+<path d="M 2707 5267 
+C 2899 4954 3104 4525 3181 4262 
+L 3712 4435 
+C 3622 4698 3398 5114 3206 5421 
+L 2707 5267 
+z
+M 320 4250 
+L 320 3776 
+L 1318 3776 
+C 1696 2803 2202 1965 2861 1280 
+C 2157 691 1293 256 230 -45 
+C 326 -160 480 -384 531 -499 
+C 1600 -154 2490 307 3213 934 
+C 3936 294 4806 -179 5856 -467 
+C 5939 -333 6080 -128 6189 -26 
+C 5165 230 4294 685 3584 1286 
+C 4230 1946 4723 2765 5094 3776 
+L 6106 3776 
+L 6106 4250 
+L 320 4250 
+z
+M 3226 1619 
+C 2624 2227 2150 2957 1818 3776 
+L 4550 3776 
+C 4230 2912 3789 2202 3226 1619 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-4e44" transform="scale(0.015625)"></path>
+<path d="M 2938 5370 
+L 2938 4326 
+L 851 4326 
+L 851 3853 
+L 2938 3853 
+L 2938 2746 
+L 397 2746 
+L 397 2272 
+L 2662 2272 
+C 2086 1446 1114 646 218 250 
+C 326 154 486 -32 570 -154 
+C 1414 282 2317 1043 2938 1894 
+L 2938 -512 
+L 3443 -512 
+L 3443 1920 
+C 4070 1062 4979 269 5830 -160 
+C 5914 -32 6074 160 6182 256 
+C 5286 646 4307 1446 3718 2272 
+L 6029 2272 
+L 6029 2746 
+L 3443 2746 
+L 3443 3853 
+L 5594 3853 
+L 5594 4326 
+L 3443 4326 
+L 3443 5370 
+L 2938 5370 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-5114" transform="scale(0.015625)"></path>
+<path d="M 4550 5018 
+C 4838 4781 5197 4435 5363 4218 
+L 5734 4474 
+C 5562 4691 5197 5018 4909 5242 
+L 4550 5018 
+z
+M 435 4883 
+C 781 4518 1203 4026 1389 3706 
+L 1792 3962 
+C 1594 4282 1165 4762 813 5107 
+L 435 4883 
+z
+M 3789 5312 
+L 3789 4128 
+L 2048 4128 
+L 2048 3674 
+L 3552 3674 
+C 3187 2714 2573 1760 1933 1267 
+C 2042 1184 2195 1018 2272 909 
+C 2848 1402 3398 2253 3789 3174 
+L 3789 429 
+L 4262 429 
+L 4262 3142 
+C 4832 2483 5402 1715 5664 1184 
+L 6048 1459 
+C 5722 2067 4992 2982 4339 3674 
+L 6010 3674 
+L 6010 4128 
+L 4262 4128 
+L 4262 5312 
+L 3789 5312 
+z
+M 1702 3091 
+L 307 3091 
+L 307 2643 
+L 1242 2643 
+L 1242 704 
+C 947 602 608 333 262 6 
+L 570 -397 
+C 909 -6 1242 333 1478 333 
+C 1626 333 1824 147 2093 -6 
+C 2541 -262 3085 -326 3840 -326 
+C 4448 -326 5562 -288 6022 -256 
+C 6029 -128 6106 102 6157 224 
+C 5536 154 4589 109 3853 109 
+C 3168 109 2611 154 2202 384 
+C 1978 506 1830 621 1702 685 
+L 1702 3091 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-9cee" transform="scale(0.015625)"></path>
+<path d="M 576 5030 
+L 576 4550 
+L 1702 4550 
+L 1702 4019 
+C 1702 2874 1600 1261 224 -13 
+C 333 -102 512 -294 582 -422 
+C 1690 621 2048 1869 2157 2963 
+C 2496 2074 2957 1325 3578 742 
+C 3040 352 2426 83 1773 -77 
+C 1869 -179 1990 -378 2048 -499 
+C 2746 -301 3392 0 3962 422 
+C 4480 26 5101 -269 5843 -467 
+C 5914 -326 6061 -122 6170 -19 
+C 5466 147 4870 410 4365 755 
+C 5037 1382 5549 2234 5818 3366 
+L 5498 3501 
+L 5408 3475 
+L 4179 3475 
+C 4301 3955 4429 4538 4538 5030 
+L 576 5030 
+z
+M 3974 1062 
+C 3085 1830 2534 2912 2202 4237 
+L 2202 4550 
+L 3942 4550 
+C 3821 4013 3674 3424 3539 3021 
+L 5210 3021 
+C 4954 2208 4518 1555 3974 1062 
+z
+" id="fig14_lung_patterns-NotoSansCJKsc-Regular-2e56" transform="scale(0.015625)"></path>
+</defs>
+<use xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2d3"></use>
+<use transform="translate(100 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-f6ae"></use>
+<use transform="translate(200 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2e0a"></use>
+<use transform="translate(300 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-4e44"></use>
+<use transform="translate(400 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-5114"></use>
+<use transform="translate(500 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-9cee"></use>
+<use transform="translate(600 0)" xlink:href="#fig14_lung_patterns-NotoSansCJKsc-Regular-2e56"></use>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clippath id="fig14_lung_patterns-p4eb62977d8">
+<rect height="255.651875" width="826.56" x="7.2" y="7.2"></rect>
+</clippath>
+</defs>
+</svg>
