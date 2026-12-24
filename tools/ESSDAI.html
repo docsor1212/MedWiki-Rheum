@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html data-share-url="https://docsor.cn/tools/ESSDAI.html" lang="zh-CN">
+<head>
+<meta content="no-cache, no-store, must-revalidate" http-equiv="Cache-Control"/>
+<meta content="no-cache" http-equiv="Pragma"/>
+<meta content="0" http-equiv="Expires"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>干燥综合征活动度评分 ESSDAI / ESSPRI — MedWiki-Rheum</title>
+<meta name="description" content="干燥综合征疾病活动度指数 ESSDAI（2015 修订版，12 域 0-123）与患者报告指数 ESSPRI 交互式计算器：逐域选择活动级别，自动加权求和并给出低/中/高活动度分档与临床含义。条目依据 Seror et al. ESSDAI 官方使用指南（RMD Open 2015）与 Seror 2016 活动状态定义核验。"/>
+<link href="../assets/content.css?v=4" rel="stylesheet"/><link href="../assets/medwiki.css?v=30" rel="stylesheet"/><style>
+
+:root{--bg:#FCEBDB;--surface:#FEF6EF;--text:#450920;--text2:#7A2A46;--text3:#8C4A5E;--accent:#A53860;--accent-dark:#6E1B33;--gold:#DA627D;--border:#EBC5C0;--wash:#F5CDC6;--tint:#F9E0D2;--faint:#9B6B77;--green:#2E7D5B;--green-bg:#E3F0EA;--amber:#B97A2C;--amber-bg:#F7E8D2;--red:#8C3A2E;--red-bg:#F3DBD5;--radius:8px;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei','Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.5;font-size:13px;}
+.wrap{max-width:1200px;margin:0 auto;padding:20px 12px 180px;}
+.inner{max-width:760px;margin:0 auto;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:16px;}
+h1{font-size:1.5rem;font-weight:800;margin-bottom:2px;color:var(--accent-dark);}
+h1 span{color:var(--accent);}
+.sub{font-size:0.78rem;color:var(--text2);margin-bottom:12px;}
+.section-title{font-size:0.75rem;font-weight:800;color:#fff;background:var(--accent-dark);padding:4px 12px;border-radius:6px;display:inline-block;margin:12px 0 8px;text-transform:uppercase;letter-spacing:0.05em;}
+.section-title.green{background:var(--green);}
+.section-title.rose{background:var(--accent);}
+.note{font-size:12px;color:var(--text3);line-height:1.7;}
+label{display:block;font-size:0.78rem;font-weight:600;color:var(--text2);margin-bottom:3px;}
+.dom{border:1px solid var(--border);border-radius:8px;padding:12px 14px;margin-bottom:10px;background:#FFFCF9;}
+.dom-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
+.dom-h b{font-size:0.92rem;color:var(--accent-dark);}
+.dom-h .en{font-size:0.75rem;color:var(--text3);}
+.dom-h .w{margin-left:auto;font-size:0.75rem;font-weight:800;color:var(--accent);background:var(--tint);border-radius:6px;padding:2px 8px;}
+.dom-pts{font-size:0.75rem;color:var(--text3);}
+.radios{display:flex;gap:6px;flex-wrap:wrap;}
+.radios label{display:flex;align-items:center;gap:4px;border:1.5px solid var(--border);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:0.8rem;font-weight:700;color:var(--text2);background:#FFFCF9;transition:all .15s;}
+.radios input{accent-color:var(--accent);margin:0;}
+.radios label:has(input:checked){border-color:var(--accent);background:var(--tint);color:var(--accent-dark);}
+.findings{margin-top:8px;font-size:12px;line-height:1.7;color:var(--text3);}
+.findings b{color:var(--text2);}
+.result-box{background:var(--tint);border:1.5px solid var(--accent);border-radius:8px;padding:16px;text-align:center;}
+.result-label{font-size:0.75rem;color:var(--text2);font-weight:600;}
+.result-num{font-size:2.6rem;font-weight:800;color:var(--accent-dark);font-variant-numeric:tabular-nums;line-height:1.2;}
+.result-num small{font-size:1rem;color:var(--text3);font-weight:600;}
+.result-status{display:inline-block;margin-top:6px;padding:5px 16px;border-radius:8px;color:#fff;font-weight:700;font-size:0.85rem;}
+.sub-total{display:flex;gap:10px;justify-content:center;margin-top:10px;flex-wrap:wrap;}
+.sub-total .st{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:6px 12px;font-size:0.75rem;color:var(--text2);}
+.sub-total .st b{color:var(--accent-dark);font-variant-numeric:tabular-nums;}
+input[type=range]{width:100%;accent-color:var(--accent);height:6px;}
+.range-row{display:flex;justify-content:space-between;font-size:0.75rem;color:var(--text3);margin-top:2px;}
+.range-row .range-val{font-weight:800;color:var(--accent-dark);font-variant-numeric:tabular-nums;}
+table{width:100%;border-collapse:collapse;font-size:0.78rem;}
+th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--border);}
+th{color:var(--text2);font-size:0.75rem;}
+.disclaimer{margin-top:14px;font-size:0.75rem;color:var(--text3);line-height:1.8;border-top:1px dashed var(--border);padding-top:10px;}
+details.src{margin-top:10px;border:1px solid var(--border);border-radius:8px;background:#FFFCF9;}
+details.src summary{cursor:pointer;padding:9px 12px;font-size:0.78rem;font-weight:700;color:var(--accent-dark);list-style:none;}
+details.src summary::-webkit-details-marker{display:none;}
+details.src summary::before{content:"▸ ";color:var(--faint);}
+details.src .src-body{padding:4px 12px 10px;font-size:12px;line-height:1.8;color:var(--text3);}
+details.src a{color:var(--accent);font-weight:600;}
+.clin{border-left:4px solid var(--accent);background:var(--tint);border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0;font-size:12.5px;line-height:1.8;color:var(--text);}
+.clin b{color:var(--accent-dark);}
+.sticky-footer{position:fixed;left:0;right:0;bottom:0;z-index:1200;background:var(--surface);border-top:2px solid var(--accent);}
+.sticky-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px 16px;}
+.footer-path{flex:1;font-size:0.75rem;color:var(--text3);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.footer-score{display:flex;align-items:baseline;gap:6px;}
+.footer-score .lbl{font-size:0.75rem;color:var(--text3);letter-spacing:0.1em;}
+.footer-score .num{font-size:1.6rem;font-weight:800;color:var(--accent-dark);font-variant-numeric:tabular-nums;}
+.footer-status{padding:5px 14px;border-radius:8px;color:#fff;font-weight:700;font-size:0.8rem;background:#9B6B77;}
+@media (max-width:640px){.sticky-inner{gap:8px;padding:8px 10px;}.footer-path{display:none;}.result-num{font-size:2.2rem;}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}
+</style>
+<script id="mw-schema" type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "headline": "干燥综合征活动度评分 ESSDAI / ESSPRI — MedWiki-Rheum", "description": "ESSDAI（2015 修订版，12 域 0-123）与 ESSPRI 交互式计算器：逐域加权求和、低/中/高活动度分档、ClinESSDAI 与 MCII 判读。条目依据 Seror 2015 官方使用指南与 Seror 2016 活动状态定义核验。", "inLanguage": "zh-CN", "url": "https://docsor.cn/tools/ESSDAI.html", "author": {"@type": "Person", "name": "Doctor Q"}, "publisher": {"@type": "Organization", "name": "MedWiki-Rheum"}, "about": "干燥综合征 疾病活动度"}</script>
+<link rel="canonical" href="https://docsor.cn/tools/ESSDAI.html">
+</head>
+<body><nav aria-label="站点导航" class="mnav">
+<div class="mnav-in">
+<a class="home" href="../index.html">⌂ MedWiki 首页</a>
+<a class="mlink" href="../index.html#topics">疾病专题</a>
+<a class="mlink" href="../index.html#drugs">药物手册</a>
+<a class="mlink" href="../index.html#tools">临床工具</a>
+<a class="mlink" href="../index.html#cases">病例学习</a>
+<a class="mlink" href="../evidence/ev_Sjogren_01.html">干燥专论</a>
+<a class="mlink" href="../evidence/ev_Telitacicept_01.html">泰它西普</a>
+<a class="mlink" href="../index.html#skills">Skills</a>
+<span class="brand">MedWiki-Rheum</span>
+</div>
+</nav>
+<div class="cw-wrap"><div class="cw-crumb"><a href="../index.html">首页</a><span class="sep">‹</span><a href="../index.html#tools">临床工具</a><span class="sep">‹</span><span class="here">ESSDAI / ESSPRI 评分</span></div></div>
+
+<div class="wrap"><div class="inner">
+<div class="card">
+<h1>干燥综合征活动度评分 <span>ESSDAI / ESSPRI</span></h1>
+<div class="sub">EULAR Sjögren's Syndrome Disease Activity Index（2015 修订版 · 12 域 · 0-123）＋ Patient Reported Index · ⚠️ 儿童起病干燥综合征未经验证，见下方说明</div>
+<p class="note" style="margin-bottom:4px;">逐域选择<b>当前活动级别</b>（各级别的界定发现见卡片内说明），分值按 Seror et al. ESSDAI 官方使用指南的<b>加权分</b>自动累计。条目与分值依据官方使用指南核验，分级阈值依据 Seror 2016 活动状态定义；来源与参考文献见页末折叠区。</p>
+<div class="clin" style="margin-top:10px;"><b>临床含义速览：</b><b>ESSDAI ≥5</b> 为中重度活动（临床研究纳入、生物制剂适用与医保支付限定的常用阈值）；总分改善 <b>≥3 分</b> 为有临床意义的改善（MCII）。<b>ESSPRI ≥5</b> 为高症状负担。</div>
+</div>
+
+<div class="card">
+<div class="section-title">📐 第一步 · ESSDAI 12 域活动级别</div>
+<label style="display:flex;align-items:center;gap:8px;font-size:0.8rem;"><input id="clinMode" onchange="calc()" type="checkbox"/> ClinESSDAI 模式（去除血清学域 Biological，新药试验常用）</label>
+<div id="domains"></div>
+</div>
+
+<div class="card">
+<div class="section-title green">📊 第二步 · ESSDAI 计算结果</div>
+<div class="result-box">
+<div class="result-label">ESSDAI = Σ（域级别加权分）　<span id="formula"></span></div>
+<div class="result-num"><span id="score">0</span><small> / 123</small></div>
+<div class="result-status" id="status" style="background:#9B6B77">无活动度</div>
+<div class="sub-total">
+<div class="st">ClinESSDAI（去血清学域）= <b id="clinScore">0</b></div>
+<div class="st">活动域计数 = <b id="activeN">0</b> / 12</div>
+<div class="st">疾病活动性（≥5）= <b id="active5">否</b></div>
+</div>
+</div>
+<div class="clin" id="mciiLine" style="margin-top:12px;"><b>治疗应答判读：</b>随访时 ESSDAI 较基线下降 <b>≥3 分</b> 为有临床意义的改善（MCII）；基线与随访请使用同一版本逐域评估。</div>
+</div>
+
+<div class="card">
+<div class="section-title rose">🧑 第三步 · ESSPRI 患者报告指数</div>
+<div class="input-group">
+<label>干燥（dryness，0-10）</label>
+<input id="pDry" max="10" min="0" oninput="calc()" step="1" type="range" value="0"/>
+<div class="range-row"><span>0 无</span><span class="range-val" id="pDry_val">0</span><span>10 最重</span></div>
+</div>
+<div class="input-group">
+<label>乏力（fatigue，0-10）</label>
+<input id="pFat" max="10" min="0" oninput="calc()" step="1" type="range" value="0"/>
+<div class="range-row"><span>0 无</span><span class="range-val" id="pFat_val">0</span><span>10 最重</span></div>
+</div>
+<div class="input-group">
+<label>疼痛（pain，0-10）</label>
+<input id="pPain" max="10" min="0" oninput="calc()" step="1" type="range" value="0"/>
+<div class="range-row"><span>0 无</span><span class="range-val" id="pPain_val">0</span><span>10 最重</span></div>
+</div>
+<div class="result-box" style="border-color:var(--gold);">
+<div class="result-label">ESSPRI =（干燥 + 乏力 + 疼痛）÷ 3</div>
+<div class="result-num"><span id="esspri">0.0</span><small> / 10</small></div>
+<div class="result-status" id="pStatus" style="background:#9B6B77">低症状负担</div>
+</div>
+<p class="note" style="margin-top:8px;">判读：ESSPRI <b>≥5</b> 为高症状负担（未达患者可接受症状状态 PASS）；治疗应答 = 下降 <b>≥1 分或 ≥15%</b>。ESSDAI 与 ESSPRI 相关性弱——<b>活动度与症状负担分离</b>是本病核心特征，两者需分别评估、分别报告。</p>
+</div>
+
+<div class="card">
+<div class="section-title red">🎯 分级与解读</div>
+<table>
+<tr><th>ESSDAI 总分</th><th>活动度分档</th><th>临床含义</th></tr>
+<tr><td>0 – 4</td><td style="font-weight:700;color:var(--green)">低活动度</td><td>无/轻度系统受累；非生物制剂治疗目标人群</td></tr>
+<tr><td style="font-weight:700;color:var(--amber)">5 – 13</td><td style="font-weight:700;color:var(--amber)">中活动度</td><td>中重度活动（ESSDAI ≥5）；临床研究与生物制剂适用的常见阈值</td></tr>
+<tr><td style="font-weight:700;color:var(--red)">≥ 14</td><td style="font-weight:700;color:var(--red)">高活动度</td><td>高疾病活动度；需评估重度/内脏受累域</td></tr>
+</table>
+<p class="note" style="margin-top:10px;">分级依据 Seror 2016 活动状态定义（low &lt;5；moderate 5 ≤ ESSDAI &lt;14；high ≥14）。单项构成解读：<b>ESSDAI 评估医生判定的系统活动度，ESSPRI 评估患者报告的症状负担</b>——多数治疗改善系统活动度而 PRO 获益有限，解读疗效时两者必须分开陈述。</p>
+<div class="clin" style="border-left-color:var(--amber);"><b>儿童起病注意：</b>ESSDAI <b>未在儿童人群中验证</b>（原文明确声明），儿童起病干燥综合征基线 ESSDAI 反而高于成人；儿童患者使用本工具属超适应症研究用途，判读需谨慎。</div>
+</div>
+
+<div class="card">
+<div class="section-title">📚 条目依据与来源（点击展开）</div>
+<details class="src">
+<summary>ESSDAI 条目表与阈值来源 · 版本说明</div.summary>
+<div class="src-body">
+<p><b>条目与加权分值：</b>Seror R, et al. EULAR Sjögren's syndrome disease activity index (ESSDAI): a user guide. <i>RMD Open</i> 2015（PMID 26509054，PMC4613159）——本工具 12 域各级分值与该官方使用指南逐条一致（2015 修订版加权：各域满分之和 = 123）。</p>
+<p><b>分级阈值与 MCII：</b>Seror R, et al. Defining disease activity states and clinically meaningful improvement in primary Sjögren's syndrome with ESSDAI and ESSPRI. <i>Ann Rheum Dis</i> 2016（PMID 25480887）——低 &lt;5 / 中 5 至 &lt;14 / 高 ≥14；ESSDAI MCII ≥3 分；ESSPRI MCII ≥1 分或 15%。</p>
+<p><b>ESSPRI 构成：</b>Seror R, et al. ESSPRI（干燥/乏力/疼痛 0-10 均分），2011。</p>
+<p><b>站内交叉文档：</b><a href="../evidence/ev_Sjogren_01.html">干燥综合征：从基础机制到临床实践</a>（§4.7 活动度指数）；<a href="../evidence/ev_Telitacicept_01.html">泰它西普专论</a>（ESSDAI≥5 为干燥适应症的临床研究入组与医保支付限定阈值）。</p>
+<p><b>版本说明：</b>本工具采用 2015 修订版加权分值（官方使用指南版），与 2010 初版（未加权累加）分值不同；同一患者前后随访必须使用同一版本。</p>
+</div>
+</details>
+<div class="disclaimer">⚠️ 本工具仅供临床参考，不构成诊疗建议；感染、妊娠等排除/修饰判断请结合临床实际并遵循指南原文。儿童起病干燥综合征未经验证。最终决策请遵循所在医疗机构规范。</div>
+</div>
+
+<p class="toolcredit" style="text-align:center;font-size:0.75rem;color:var(--text3);margin:14px 0 4px;">方法学工具：<a href="https://skillhub.cn/skills/indiv-sorsor/cite-holmes" style="color:var(--accent);font-weight:600">Cite-holmes</a> · <a href="https://skillhub.cn/skills/indiv-sorsor/academic-figures" style="color:var(--accent);font-weight:600">Academic-figures</a> · <a href="https://skillhub.cn/skills/indiv-sorsor/aesthete-agent" style="color:var(--accent);font-weight:600">Aesthete-agent</a> ｜ 作者 Doctor Q</p>
+<div style="text-align:center;margin:0 0 6px;font-size:0.75rem;color:var(--text3);">🔗 相关工具：<a href="CDAI.html" style="color:var(--accent);font-weight:600">CDAI</a> · <a href="JADAS27.html" style="color:var(--accent);font-weight:600">JADAS-27</a> · 相关文档：<a href="../evidence/ev_Sjogren_01.html" style="color:var(--accent);font-weight:600">干燥专论</a></div>
+</div></div>
+
+<script>
+const DOMAINS=[
+{id:"constitution",cn:"全身症状",en:"Constitutional",w:3,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:3,d:"轻或间歇热 37.5-38.5°C / 盗汗，和/或非自愿体重下降 5-10%"},
+ {k:"mod",l:"中",p:6,d:"高热 >38.5°C / 盗汗，和/或非自愿体重下降 >10%"}]},
+{id:"lymph",cn:"淋巴结病与淋巴瘤",en:"Lymphadenopathy & lymphoma",w:4,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:4,d:"任一淋巴结区 ≥1 cm 或腹股沟区 ≥2 cm"},
+ {k:"mod",l:"中",p:8,d:"任一淋巴结区 ≥2 cm 或腹股沟区 ≥3 cm，和/或脾大"},
+ {k:"high",l:"高",p:12,d:"现患恶性 B 细胞增殖性疾病"}]},
+{id:"gland",cn:"腺体受累",en:"Glandular",w:2,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:2,d:"腮腺 ≤3 cm、颌下 ≤2 cm 或泪腺 ≤1 cm 的腺体肿大"},
+ {k:"mod",l:"中",p:4,d:"腮腺 >3 cm、颌下 >2 cm 或泪腺 >1 cm"}]},
+{id:"articular",cn:"关节",en:"Articular",w:2,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:2,d:"手/腕/踝/足关节痛伴晨僵 >30 分钟"},
+ {k:"mod",l:"中",p:4,d:"28 关节计数中 1-5 个滑膜炎"},
+ {k:"high",l:"高",p:6,d:"≥6 个滑膜炎"}]},
+{id:"cutaneous",cn:"皮肤",en:"Cutaneous",w:3,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:3,d:"多形红斑"},
+ {k:"mod",l:"中",p:6,d:"局限性皮肤血管炎（含荨麻疹样血管炎）、局限于足踝的紫癜、或亚急性皮肤狼疮"},
+ {k:"high",l:"高",p:9,d:"弥漫性皮肤血管炎、弥漫性紫癜或血管炎性溃疡"}]},
+{id:"pulmonary",cn:"肺",en:"Pulmonary",w:5,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现（稳定 ≥12 个月的损害及与疾病无关的呼吸受累计 0 分）"},
+ {k:"low",l:"低",p:5,d:"支气管受累所致持续咳嗽且胸片无异常；或 HRCT 示间质性肺病（ILD）但无气促且肺功能正常"},
+ {k:"mod",l:"中",p:10,d:"HRCT 示 ILD 伴活动后气促（NYHA II）；或 DLCO 40-70%、FVC 60-80%"},
+ {k:"high",l:"高",p:15,d:"静息气促（NYHA III-IV）；或 DLCO <40%、FVC <60%"}]},
+{id:"renal",cn:"肾",en:"Renal",w:5,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现（如蛋白尿 <0.5 g/day）"},
+ {k:"low",l:"低",p:5,d:"肾小管酸中毒无肾衰竭；或蛋白尿 0.5-1 g/day 无血尿/肾衰竭"},
+ {k:"mod",l:"中",p:10,d:"肾小管酸中毒伴肾衰竭；蛋白尿 1-1.5 g/day；膜性肾小球肾炎或显著间质淋巴细胞浸润"},
+ {k:"high",l:"高",p:15,d:"蛋白尿 >1.5 g/day、血尿或肾衰竭；增殖性肾小球肾炎或冷球蛋白血症性肾损害"}]},
+{id:"muscular",cn:"肌肉",en:"Muscular",w:6,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:6,d:"EMG/MRI/活检证实轻度肌炎，无肌无力，肌酸激酶 ≤2×正常上限"},
+ {k:"mod",l:"中",p:12,d:"肌无力（最高 4/5）或肌酸激酶 2-4×正常上限"},
+ {k:"high",l:"高",p:18,d:"肌无力 ≤3/5 或肌酸激酶 >4×正常上限"}]},
+{id:"pns",cn:"周围神经系统",en:"Peripheral nervous system",w:5,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:5,d:"纯感觉轴索性多神经病（神经传导证实）、三叉神经痛、或证实的小纤维神经病"},
+ {k:"mod",l:"中",p:10,d:"感觉运动轴索性神经病（运动缺陷 4/5）、伴冷球蛋白血症性血管炎的纯感觉神经病、轻中度共济失调的神经节病、轻度 CIDP、或颅神经外周受累"},
+ {k:"high",l:"高",p:15,d:"运动缺陷 ≤3/5 的感觉运动神经病、血管炎性周围神经受累、严重共济失调、重度 CIDP"}]},
+{id:"cns",cn:"中枢神经系统",en:"Central nervous system",w:5,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"mod",l:"中",p:10,d:"中枢性颅神经受累、视神经炎、纯感觉表现的多发性硬化样综合征、或证实的认知障碍"},
+ {k:"high",l:"高",p:15,d:"脑血管炎（卒中/TIA）、癫痫、横贯性脊髓炎、淋巴细胞性脑膜炎、或伴运动缺陷的多发性硬化样综合征"}]},
+{id:"hematological",cn:"血液系统",en:"Haematological",w:2,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现（仅计自身免疫性血细胞减少）"},
+ {k:"low",l:"低",p:2,d:"中性粒细胞 1000-1500/mm³、Hb 10-12 g/dL、血小板 100 000-150 000/mm³，或淋巴细胞 500-1000/mm³"},
+ {k:"mod",l:"中",p:4,d:"中性粒细胞 500-1000/mm³、Hb 8-10 g/dL、血小板 50 000-100 000/mm³，或淋巴细胞 ≤500/mm³"},
+ {k:"high",l:"高",p:6,d:"中性粒细胞 <500/mm³、Hb <8 g/dL 或血小板 <50 000/mm³"}]},
+{id:"biological",cn:"血清学",en:"Biological",w:1,levels:[
+ {k:"none",l:"无",p:0,d:"无以下发现"},
+ {k:"low",l:"低",p:1,d:"单克隆成分、低补体血症、或 IgG 16-20 g/L"},
+ {k:"mod",l:"中",p:2,d:"冷球蛋白血症、IgG >20 g/L、或近期 IgG 下降 ≥5 g/L"}]}
+];
+// 儿科/免疫自定义提示：单选分组渲染
+const root=document.getElementById("domains");
+DOMAINS.forEach((d,di)=>{
+  const div=document.createElement("div");div.className="dom";div.id="dom_"+d.id;
+  let h=`<div class="dom-h"><b>${di+1}. ${d.cn}</b><span class="en">${d.en}</span><span class="w">权重 ×${d.w}</span></div><div class="radios">`;
+  d.levels.forEach((lv,li)=>{
+    const id=`r_${d.id}_${li}`;
+    h+=`<label><input id="${id}" name="${d.id}" onchange="calc()" type="radio" value="${lv.p}" ${lv.k==="none"?"checked":""}/>${lv.l}</label>`;
+  });
+  h+=`</div><div class="findings">`;
+  d.levels.forEach(lv=>{ if(lv.d) h+=`<b>${lv.l}（${lv.p} 分）：</b>${lv.d}<br/>`; });
+  h+=`</div>`;
+  div.innerHTML=h;root.appendChild(div);
+});
+function calc(){
+  let total=0,clin=0,activeN=0;const parts=[];
+  DOMAINS.forEach(d=>{
+    const sel=document.querySelector(`input[name="${d.id}"]:checked`);
+    const p=sel?+sel.value:0;
+    const lvlIdx=d.levels.findIndex(lv=>lv.p===p&&(sel?sel.value===String(lv.p):false));
+    const lv=d.levels[Math.max(0,sel?d.levels.findIndex(lv=>String(lv.p)===sel.value):0)];
+    total+=p;
+    if(d.id!=="biological") clin+=p;
+    if(p>0) activeN++;
+    const cur=d.levels.find(lv=>String(lv.p)===(sel?sel.value:"0"));
+    if(cur&&cur.p>0) parts.push(`${d.cn} ${cur.l}（${cur.p}）`);
+    const el=document.getElementById("dom_"+d.id);
+    if(el) el.style.borderColor=p>0?"var(--accent)":"var(--border)";
+  });
+  document.getElementById("score").textContent=total;
+  document.getElementById("clinScore").textContent=clin;
+  document.getElementById("activeN").textContent=activeN;
+  document.getElementById("active5").textContent=total>=5?"是":"否";
+  document.getElementById("formula").textContent=parts.length?("＝ "+parts.join(" + ")):"（全部域均为无活动）";
+  let label,c;
+  if(total<5){label="低活动度";c="var(--green)";}
+  else if(total<14){label="中活动度";c="var(--amber)";}
+  else{label="高活动度";c="var(--red)";}
+  const st=document.getElementById("status");st.textContent=label+"（"+total+" 分）";st.style.background=c;
+  document.getElementById("mciiLine").style.display=total>=5?"block":"none";
+  const dry=+document.getElementById("pDry").value,fat=+document.getElementById("pFat").value,pain=+document.getElementById("pPain").value;
+  document.getElementById("pDry_val").textContent=dry;
+  document.getElementById("pFat_val").textContent=fat;
+  document.getElementById("pPain_val").textContent=pain;
+  const pri=(dry+fat+pain)/3;
+  document.getElementById("esspri").textContent=pri.toFixed(1);
+  const ps=document.getElementById("pStatus");
+  if(pri>=5){ps.textContent="高症状负担（≥5）";ps.style.background="var(--red)";}
+  else if(pri>0){ps.textContent="低症状负担";ps.style.background="#9B6B77";}
+  else{ps.textContent="待评估";ps.style.background="#9B6B77";}
+}
+calc();
+</script>
+<script defer src="../assets/share.js?v=8"></script>
+<script src="../assets/qrcode.min.js"></script>
+</body></html>
