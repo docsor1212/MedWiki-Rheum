@@ -1,0 +1,93 @@
+{
+ "page": "/home/ubsea/MedWiki-Rheum/tools/ESSDAI.html",
+ "palette": [
+  "FCEBDB",
+  "FEF6EF",
+  "450920",
+  "7A2A46",
+  "8C4A5E",
+  "6E1B33",
+  "A53860",
+  "DA627D",
+  "A44A5E",
+  "943D50",
+  "F5CDC6",
+  "F9E0D2",
+  "C98DA0",
+  "EBC5C0",
+  "F7E7E2",
+  "F7E3E0",
+  "F5D3D3",
+  "9B6B77",
+  "2E7D5B",
+  "E3F0EA",
+  "B97A2C",
+  "F7E8D2",
+  "8C3A2E",
+  "F3DBD5",
+  "FFFCF9"
+ ],
+ "render": null,
+ "report": {
+  "palette": [
+   "FCEBDB",
+   "FEF6EF",
+   "450920",
+   "7A2A46",
+   "8C4A5E",
+   "6E1B33",
+   "A53860",
+   "DA627D",
+   "A44A5E",
+   "943D50",
+   "F5CDC6",
+   "F9E0D2",
+   "C98DA0",
+   "EBC5C0",
+   "F7E7E2",
+   "F7E3E0",
+   "F5D3D3",
+   "9B6B77",
+   "2E7D5B",
+   "E3F0EA",
+   "B97A2C",
+   "F7E8D2",
+   "8C3A2E",
+   "F3DBD5",
+   "FFFCF9"
+  ],
+  "gates": {
+   "contrast": {
+    "pass": true,
+    "best": "15.65:1 (#450920 on #FFFCF9)",
+    "threshold": "4.5:1",
+    "detail": "判据=板内存在≥4.5:1可用文字对(非全对全查);实测最优对 #450920 on #FFFCF9 = 15.65:1"
+   },
+   "color_blind": {
+    "pass": true,
+    "detail": "A73943 FFC9CB FFDCDC D58B93 F6C1C4 FCE5E6 FDE1E2 FED0D3 A5696F 207E72 E1F0EE D76A63 FFE4E1 A33237 FAD8D9 FFFBFB  (min-separation drop +0.003)  <- COLLISION RISK"
+   },
+   "ai_slop": {
+    "pass": true,
+    "detail": "CLEAN: no known slop signature detected (taste is still yours)"
+   },
+   "score": {
+    "pass": true,
+    "detail": "re\n--------------------------------------------------------\nTOTAL 16/20  Good\n[P1] two colors collide under red-green blindness; rely on lightness or add labels"
+   }
+  },
+  "verdict": "PASS",
+  "summary": {
+   "gates_passed": "4/4",
+   "issues_caught": 0
+  },
+  "fingerprint": "fc8d66defde25ef1c4aef3311775ee94be341f5ecb9cd227983446e58efeefa3"
+ },
+ "lint": {
+  "exit": 0,
+  "output": "[INFO] 声明板来源=--palette,共 25 色\n[INFO] 字号闸: 扫描 5 条字号声明, 其中 0 条所在规则未命中本页 DOM(幽灵,降级 P2)\n[SKIP] 剂量闸 SKIP(未提供 --render evidence.json): 强调色剂量/主题/实测字号/最差对比对 本轮未测 —— 用 scripts/render_probe.js 采集后以 --render 传入\n[P2] emoji 出现 8 处(除非品牌系统使用)\n[P2] 无障碍: 缺 <main> 地标(跳读到主内容的结构锚)\n[P2] 无障碍: 有 <nav> 但无跳读链接(skip-link → #main)\n[P2] 动效: 声明时长 15000ms > 600ms 上界(默认节奏 150/300/600;长动效须有理由)\n[P2] 动效: transition:all(不可预测且拖性能;列出具体属性)\n[SUMMARY] P0=0 P1=0 P2=5 剂量闸=SKIP"
+ },
+ "verdict": "PASS",
+ "fingerprint": "546358b4704b1a1b4c47f6f4f76d2f3c35a9f209cef9854ebcb968481d6213a3",
+ "page_sha256": "e0e575df296e66247a0637017a934a46f40bb5ce0ef68043da4bcea6aa9ef304"
+}

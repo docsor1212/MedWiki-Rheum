@@ -1,0 +1,33 @@
+{
+ "file": "/home/ubsea/MedWiki-Rheum/evidence/ev_Sjogren_01.html",
+ "medium": "docsor_page",
+ "ts": "2026-12-24 02:37:09",
+ "verdict": "PASS",
+ "checks": [
+  {
+   "check": "F.字号下限",
+   "verdict": "PASS",
+   "detail": "全部 69 个 font-size ≥ 12.0px"
+  },
+  {
+   "check": "X.对比度",
+   "verdict": "PASS",
+   "detail": "2 对显式色/底对比度 ≥ 4.5"
+  },
+  {
+   "check": "V.viewport",
+   "verdict": "PASS",
+   "detail": "移动端适配声明在位"
+  },
+  {
+   "check": "P.禁用色",
+   "verdict": "PASS",
+   "detail": "17 个 hex 全部不在 banned 族（判据=profile.json 运行时读取）"
+  },
+  {
+   "check": "D.docsor五查(meddoc_standard_gate)",
+   "verdict": "PASS"
+  }
+ ],
+ "unverified": []
+}

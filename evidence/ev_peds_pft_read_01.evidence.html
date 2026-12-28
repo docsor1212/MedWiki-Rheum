@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>证据卷宗 — ev_peds_pft_read_01.html</title>
+<style>body{margin:0;font:14px/1.6 system-ui;background:#F6F2E8;color:#3D405B}
+header{padding:18px 26px;background:#3D8361;color:#fff}
+h1{margin:0;font-size:17px} table{border-collapse:collapse;width:100%;background:#fff}
+td,th{border:1px solid #E2DCCB;padding:7px 12px;text-align:left;font-size:13px}
+th{background:#EFE9D8} code{font-size:12px} pre{background:#fff;border:1px solid #E2DCCB;
+padding:12px;white-space:pre-wrap;font-size:12px}</style></head><body>
+<header><h1>证据卷宗 · ev_peds_pft_read_01.html — PASS — 四闸 + 静态审计全过</h1></header>
+<div style="padding:16px 26px">
+<p>声明色板:#EDF6F9 #FBFDFD #0E3A40 #3E666C #4E6A70 #0B4A52 #006D77 #83C5BE #FFDDD2 #E29578 #A34A2E #DCF0ED #FCEEE7 #DCE8EA #E8F4F2 #DFF0EC #F1F7F8 #6C8A94 #067B84 #06818B #38989E #5E6B7A #636F7D #6E1B33 #7A2A46 #A53860 #C7DFDE #EEE7DD #FEF6EC #FFA69E #2E7D5B #E3F0EA #B97A2C #F7E8D2 #8C3A2E #F3DBD5 #FFFCF9　页面:<code>/home/ubsea/MedWiki-Rheum/evidence/ev_peds_pft_read_01.html</code></p>
+<h3>四道机械闸</h3><table><tr><th>闸</th><th>裁决</th><th>证据</th></tr><tr><td>contrast</td><td style='color:#3D8361'>PASS</td><td><code>12.11:1 (#FBFDFD on #0E3A40)</code></td></tr><tr><td>color_blind</td><td style='color:#3D8361'>PASS</td><td><code>586E6F 5D7273 7F1823 892833 BA3545 C1E1DF F2E5E4 FFF4F3 FF9EA4 207E72 E1F0EE D76A63 FFE4E1 A33237 FAD8D9 FFFBFB  (min-separation drop -0.001)  <- COLLISION RISK</code></td></tr><tr><td>ai_slop</td><td style='color:#3D8361'>PASS</td><td><code>CLEAN: no known slop signature detected (taste is still yours)</code></td></tr><tr><td>score</td><td style='color:#3D8361'>PASS</td><td><code>re
+--------------------------------------------------------
+TOTAL 16/20  Good
+[P1] two colors collide under red-green blindness; rely on lightness or add labels</code></td></tr></table>
+<h3>静态审计(lint_page)</h3><pre>[INFO] 声明板来源=--palette,共 37 色
+[INFO] 字号闸: 扫描 7 条字号声明, 其中 0 条所在规则未命中本页 DOM(幽灵,降级 P2)
+[SKIP] 剂量闸 SKIP(未提供 --render evidence.json): 强调色剂量/主题/实测字号/最差对比对 本轮未测 —— 用 scripts/render_probe.js 采集后以 --render 传入
+[INFO] 性能 2026 闸: 命中 1 条
+[INFO] i18n 2026 闸: 命中 1 条
+[P2] 性能: 30 张 <img> 缺 width/height(CLS 风险)
+[P2] i18n: 中文文本含半角标点 90 处(用全角;混排交给 text-autospace)
+[SUMMARY] P0=0 P1=0 P2=2 剂量闸=SKIP</pre>
+<p>渲染探针未采集——用浏览器工具执行 render_probe.js 后以 --render 传入,卷宗补渲染事实。</p>
+</div></body></html>

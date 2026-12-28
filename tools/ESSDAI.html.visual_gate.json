@@ -1,0 +1,35 @@
+{
+ "file": "/home/ubsea/MedWiki-Rheum/tools/ESSDAI.html",
+ "medium": "docsor_page",
+ "ts": "2026-12-24 16:48:00",
+ "verdict": "PASS",
+ "checks": [
+  {
+   "check": "F.字号下限",
+   "verdict": "PASS",
+   "detail": "全部 32 个 font-size ≥ 12.0px"
+  },
+  {
+   "check": "X.对比度",
+   "verdict": "PASS",
+   "detail": "0 对显式色/底对比度 ≥ 4.5；另 1 处底色为渐变/变量=UNVERIFIED"
+  },
+  {
+   "check": "V.viewport",
+   "verdict": "PASS",
+   "detail": "移动端适配声明在位"
+  },
+  {
+   "check": "P.禁用色",
+   "verdict": "PASS",
+   "detail": "19 个 hex 全部不在 banned 族（判据=profile.json 运行时读取）"
+  },
+  {
+   "check": "D.docsor五查(meddoc_standard_gate)",
+   "verdict": "PASS"
+  }
+ ],
+ "unverified": [
+  "对比度：1 处底色为渐变/CSS变量，静态不可判定（视觉裁决段覆盖）"
+ ]
+}

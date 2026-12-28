@@ -1,0 +1,117 @@
+{
+ "page": "/home/ubsea/MedWiki-Rheum/evidence/ev_peds_pft_read_01.html",
+ "palette": [
+  "EDF6F9",
+  "FBFDFD",
+  "0E3A40",
+  "3E666C",
+  "4E6A70",
+  "0B4A52",
+  "006D77",
+  "83C5BE",
+  "FFDDD2",
+  "E29578",
+  "A34A2E",
+  "DCF0ED",
+  "FCEEE7",
+  "DCE8EA",
+  "E8F4F2",
+  "DFF0EC",
+  "F1F7F8",
+  "6C8A94",
+  "067B84",
+  "06818B",
+  "38989E",
+  "5E6B7A",
+  "636F7D",
+  "6E1B33",
+  "7A2A46",
+  "A53860",
+  "C7DFDE",
+  "EEE7DD",
+  "FEF6EC",
+  "FFA69E",
+  "2E7D5B",
+  "E3F0EA",
+  "B97A2C",
+  "F7E8D2",
+  "8C3A2E",
+  "F3DBD5",
+  "FFFCF9"
+ ],
+ "render": null,
+ "report": {
+  "palette": [
+   "EDF6F9",
+   "FBFDFD",
+   "0E3A40",
+   "3E666C",
+   "4E6A70",
+   "0B4A52",
+   "006D77",
+   "83C5BE",
+   "FFDDD2",
+   "E29578",
+   "A34A2E",
+   "DCF0ED",
+   "FCEEE7",
+   "DCE8EA",
+   "E8F4F2",
+   "DFF0EC",
+   "F1F7F8",
+   "6C8A94",
+   "067B84",
+   "06818B",
+   "38989E",
+   "5E6B7A",
+   "636F7D",
+   "6E1B33",
+   "7A2A46",
+   "A53860",
+   "C7DFDE",
+   "EEE7DD",
+   "FEF6EC",
+   "FFA69E",
+   "2E7D5B",
+   "E3F0EA",
+   "B97A2C",
+   "F7E8D2",
+   "8C3A2E",
+   "F3DBD5",
+   "FFFCF9"
+  ],
+  "gates": {
+   "contrast": {
+    "pass": true,
+    "best": "12.11:1 (#FBFDFD on #0E3A40)",
+    "threshold": "4.5:1",
+    "detail": "判据=板内存在≥4.5:1可用文字对(非全对全查);实测最优对 #FBFDFD on #0E3A40 = 12.11:1"
+   },
+   "color_blind": {
+    "pass": true,
+    "detail": "586E6F 5D7273 7F1823 892833 BA3545 C1E1DF F2E5E4 FFF4F3 FF9EA4 207E72 E1F0EE D76A63 FFE4E1 A33237 FAD8D9 FFFBFB  (min-separation drop -0.001)  <- COLLISION RISK"
+   },
+   "ai_slop": {
+    "pass": true,
+    "detail": "CLEAN: no known slop signature detected (taste is still yours)"
+   },
+   "score": {
+    "pass": true,
+    "detail": "re\n--------------------------------------------------------\nTOTAL 16/20  Good\n[P1] two colors collide under red-green blindness; rely on lightness or add labels"
+   }
+  },
+  "verdict": "PASS",
+  "summary": {
+   "gates_passed": "4/4",
+   "issues_caught": 0
+  },
+  "fingerprint": "baa1663beb7fe484f49f931011d22a09a7773c955e789595e163a00f98e05152"
+ },
+ "lint": {
+  "exit": 0,
+  "output": "[INFO] 声明板来源=--palette,共 37 色\n[INFO] 字号闸: 扫描 7 条字号声明, 其中 0 条所在规则未命中本页 DOM(幽灵,降级 P2)\n[SKIP] 剂量闸 SKIP(未提供 --render evidence.json): 强调色剂量/主题/实测字号/最差对比对 本轮未测 —— 用 scripts/render_probe.js 采集后以 --render 传入\n[INFO] 性能 2026 闸: 命中 1 条\n[INFO] i18n 2026 闸: 命中 1 条\n[P2] 性能: 30 张 <img> 缺 width/height(CLS 风险)\n[P2] i18n: 中文文本含半角标点 90 处(用全角;混排交给 text-autospace)\n[SUMMARY] P0=0 P1=0 P2=2 剂量闸=SKIP"
+ },
+ "verdict": "PASS",
+ "fingerprint": "559f4d0db17d5c9b83f014908430b1671f1ec522033c02c7d5a1ccda28c19264",
+ "page_sha256": "db22ac248ee82f3e99af55c9b765384c60304ed3c330f3244bc2c8976413a9c1"
+}

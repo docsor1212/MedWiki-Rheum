@@ -197,7 +197,8 @@ table.data tr.verify td:nth-child(8){color:var(--goldink);font-weight:700}
 .ctl-label{font-family:var(--sans);font-size:12.5px;color:var(--ink2);min-width:64px}
 .tool-controls input,.tool-controls select{font-family:var(--sans);font-size:13px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:2px;padding:8px 10px;min-height:38px}
 #q-years,#q-months{width:72px}
-#q-value{flex:1 1 140px;min-width:120px}
+#q-value-pct,#q-value-abs{flex:1 1 160px;min-width:140px}
+.tool-controls input:disabled{color:var(--ink3);background:var(--tint);border-style:dashed}
 .sexbtn,.casebtn,.resetbtn,.quickchips button{font-family:var(--sans);font-size:13px;min-height:38px;padding:0 12px;border:1px solid var(--rule);border-radius:2px;background:var(--paper);color:var(--navy);cursor:pointer}
 .sexbtn:hover,.casebtn:hover,.resetbtn:hover,.quickchips button:hover{border-color:var(--navy);background:var(--wash)}
 .sexbtn.active{background:var(--navy);border-color:var(--navy);color:var(--sheet);font-weight:700}
@@ -236,23 +237,6 @@ table.data tr.verify td:nth-child(8){color:var(--goldink);font-weight:700}
   figure,.table-block{break-inside:avoid}
 }
 </style>
-
-<!-- Open Graph / WeChat share card (docsor.cn) -->
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="MedWiki-Rheum">
-<meta property="og:title" content="儿童外周血淋巴细胞亚群年龄别参考区间">
-<meta property="og:description" content="汇总 Zhang 2022 与 Ding/Zhao 2018 两项中国健康儿童研究：23 个指标、44 个面板、668 个参考区间；含 3 岁 7 个月反复“肺炎”男童免疫初筛的年龄别复核、4 幅参考区间图，以及逐条标注最低值/中位数/最高值的 668 行全量速查表。">
-<meta property="og:url" content="https://docsor.cn/evidence/ev_peds_lymph_ref_01.html">
-<meta property="og:image" content="https://docsor.cn/evidence/figs/og_peds_lymph_ref_01.png">
-<meta property="og:image:width" content="900">
-<meta property="og:image:height" content="900">
-<meta property="og:image:alt" content="儿童外周血淋巴细胞亚群年龄别参考区间">
-<meta itemprop="image" content="https://docsor.cn/evidence/figs/og_peds_lymph_ref_01.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="儿童外周血淋巴细胞亚群年龄别参考区间">
-<meta name="twitter:description" content="汇总 Zhang 2022 与 Ding/Zhao 2018 两项中国健康儿童研究：23 个指标、44 个面板、668 个参考区间；含 3 岁 7 个月反复“肺炎”男童免疫初筛的年龄别复核、4 幅参考区间图，以及逐条标注最低值/中位数/最高值的 668 行全量速查表。">
-<meta name="twitter:image" content="https://docsor.cn/evidence/figs/og_peds_lymph_ref_01.png">
-<link rel="image_src" href="https://docsor.cn/evidence/figs/og_peds_lymph_ref_01.png">
 </head>
 <body>
 <a class="skip" href="#main">跳至正文</a>
@@ -295,7 +279,8 @@ table.data tr.verify td:nth-child(8){color:var(--goldink);font-weight:700}
 <div class="ctl-row"><span class="ctl-label">性别</span><button aria-pressed="true" class="sexbtn active" data-sex="M" type="button">男</button><button aria-pressed="false" class="sexbtn" data-sex="F" type="button">女</button></div>
 <div class="ctl-row"><label class="ctl-label" for="q-years">年龄</label><input id="q-years" inputmode="numeric" max="18" min="0" step="1" type="number" value="3"/><span class="ctl-unit">岁</span><input id="q-months" inputmode="numeric" max="11" min="0" step="1" type="number" value="7"/><span class="ctl-unit">月</span></div>
 <div class="ctl-row"><label class="ctl-label" for="q-ind">指标</label><select id="q-ind"></select></div>
-<div class="ctl-row"><label class="ctl-label" for="q-value">患儿结果</label><input id="q-value" placeholder="选填，用于自动判读" step="any" type="number"/><button class="casebtn" id="q-loadcase" type="button">载入本例值</button></div>
+<div class="ctl-row"><label class="ctl-label" for="q-value-pct">患儿结果：百分比/比值</label><input id="q-value-pct" placeholder="选填，仅用于百分比/比值" step="any" type="number"/><button class="casebtn" id="q-loadcase" type="button">载入本例值</button></div>
+<div class="ctl-row"><label class="ctl-label" for="q-value-abs">患儿结果：绝对计数</label><input id="q-value-abs" placeholder="选填，仅用于 cells/μL" step="any" type="number"/></div>
 <div aria-label="常用指标一键查询" class="quickchips"><button data-ind="lymphocytes" type="button">淋巴细胞</button><button data-ind="cd3" type="button">CD3</button><button data-ind="cd4" type="button">CD4</button><button data-ind="cd8" type="button">CD8</button><button data-ind="cd19" type="button">B 细胞</button><button data-ind="nk" type="button">NK</button><button data-ind="cd4_cd8_ratio" type="button">CD4/CD8</button><button data-ind="dnt" type="button">DNT</button></div>
 <button class="resetbtn" id="q-reset" type="button">重置为本例默认</button>
 </div>
@@ -531,14 +516,14 @@ table.data tr.verify td:nth-child(8){color:var(--goldink);font-weight:700}
   var DATA=window.LOOKUP_DATA||[], META=window.IND_META||[];
   var sex='M', ind='lymphocytes';
   var qYears=document.getElementById('q-years'), qMonths=document.getElementById('q-months'),
-      qInd=document.getElementById('q-ind'), qValue=document.getElementById('q-value'),
-      out=document.getElementById('tool-result');
+      qInd=document.getElementById('q-ind'), qValuePct=document.getElementById('q-value-pct'),
+      qValueAbs=document.getElementById('q-value-abs'), out=document.getElementById('tool-result');
   if(!qInd||!out) return;
   var RANGES={
     zhang2022:[{ac:'Z1',lo:0,hi:1,ag:'0–1 mo'},{ac:'Z2',lo:2,hi:12,ag:'2–12 mo'},{ac:'Z3',lo:12,hi:36,ag:'1–3 y'},{ac:'Z4',lo:48,hi:72,ag:'4–6 y'},{ac:'Z5',lo:84,hi:216,ag:'7–18 y'}],
     ding2018:[{ac:'G1',lo:0,hi:1,ag:'0–28 d'},{ac:'G2',lo:1,hi:6,ag:'1–6 mo'},{ac:'G3',lo:6,hi:12,ag:'6–12 mo'},{ac:'G4',lo:12,hi:48,ag:'1–4 y'},{ac:'G5',lo:48,hi:96,ag:'4–8 y'},{ac:'G6',lo:96,hi:144,ag:'8–12 y'},{ac:'G7',lo:144,hi:216,ag:'12–18 y'}]
   };
-  var CASE={lymphocytes:{abs:1162},cd3:{pct:71.4,abs:830},cd4:{pct:39.9,abs:464},cd8:{pct:24.0,abs:280},cd19:{pct:18.8},nk:{pct:7.8},cd4_cd8_ratio:{pct:1.66}};
+  var CASE={lymphocytes:{abs:1162},cd3:{pct:71.4,abs:830},cd4:{pct:39.9,abs:464},cd8:{pct:24.0,abs:280},cd19:{pct:18.8,absEst:218},nk:{pct:7.8,absEst:91},cd4_cd8_ratio:{pct:1.66}};
   function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
   function fnum(v){ if(Math.abs(v-Math.round(v))<1e-9) return String(Math.round(v)); return (Math.round(v*100)/100).toString(); }
   function catName(c){return c==='core'?'核心指标':c==='tcell'?'T / NK / DNT 亚群':'B 细胞亚群';}
@@ -582,12 +567,19 @@ table.data tr.verify td:nth-child(8){color:var(--goldink);font-weight:700}
     var rows=DATA.filter(function(d){return d.i===ind;});
     if(!rows.length){ out.innerHTML='<div class="caveat">未找到该指标。</div>'; return; }
     var measures=[]; rows.forEach(function(r){ if(measures.indexOf(r.m)<0)measures.push(r.m); });
+    var hasPct=measures.indexOf('pct')>=0, hasAbs=measures.indexOf('abs')>=0;
+    qValuePct.disabled=!hasPct; qValueAbs.disabled=!hasAbs;
+    qValuePct.placeholder=hasPct?'选填，仅用于百分比/比值':'本指标无百分比/比值';
+    qValueAbs.placeholder=hasAbs?'选填，仅用于 cells/μL':'本指标无绝对计数';
     var zh=matchGroups('zhang2022',m), dg=matchGroups('ding2018',m);
-    var val=parseFloat(qValue.value); if(isNaN(val)) val=null;
+    var vp=parseFloat(qValuePct.value), va=parseFloat(qValueAbs.value);
+    if(isNaN(vp)) vp=null; if(isNaN(va)) va=null;
+    var valFor=function(ms){ return ms==='abs'?va:vp; };
     var html='';
     measures.forEach(function(ms){
       var label=ms==='pct'?'百分比/比值':'绝对计数';
-      html+='<div class="tool-note"><strong>'+label+'</strong></div>';
+      var val=valFor(ms);
+      html+='<div class="tool-note"><strong>'+label+'</strong>'+(val!==null?'<span class="tool-note">　患儿值 '+fnum(val)+'</span>':'')+'</div>';
       zh.groups.forEach(function(g){
         var rr=rowsFor(ind,ms,'zhang2022','Both',g.ag)[0];
         if(rr) html+=card(rr,val,'Zhang 2022');
@@ -609,15 +601,17 @@ table.data tr.verify td:nth-child(8){color:var(--goldink);font-weight:700}
   }
   document.querySelectorAll('.sexbtn').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.sexbtn').forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});b.classList.add('active');b.setAttribute('aria-pressed','true');sex=b.dataset.sex;render();});});
   qInd.addEventListener('change',function(){ind=qInd.value;render();});
-  [qYears,qMonths,qValue].forEach(function(el){el.addEventListener('input',render);el.addEventListener('change',render);});
+  [qYears,qMonths].forEach(function(el){el.addEventListener('input',render);el.addEventListener('change',render);});
+  [qValuePct,qValueAbs].forEach(function(el){el.addEventListener('input',render);el.addEventListener('change',render);});
   document.querySelectorAll('.quickchips button').forEach(function(b){b.addEventListener('click',function(){ind=b.dataset.ind;qInd.value=ind;render();});});
   document.getElementById('q-loadcase').addEventListener('click',function(){
-    var v=CASE[ind]; if(!v){ qValue.value=''; render(); return; }
-    if(typeof v==='number'){ qValue.value=v; } else { var keys=Object.keys(v); qValue.value=v[keys[0]]; }
+    var v=CASE[ind]||{};
+    qValuePct.value=(v.pct===undefined||v.pct===null)?'':v.pct;
+    qValueAbs.value=(v.abs===undefined||v.abs===null)?'':v.abs;
     render();
   });
   document.getElementById('q-reset').addEventListener('click',function(){
-    qYears.value='3'; qMonths.value='7'; qValue.value=''; sex='M';
+    qYears.value='3'; qMonths.value='7'; qValuePct.value=''; qValueAbs.value=''; sex='M';
     document.querySelectorAll('.sexbtn').forEach(function(x){var on=x.dataset.sex==='M';x.classList.toggle('active',on);x.setAttribute('aria-pressed',String(on));});
     ind='lymphocytes'; qInd.value=ind; render();
   });
